@@ -1,4 +1,5 @@
-import { useParams, Link } from 'react-router-dom'
+import { useParams } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import { useState } from 'react'
 import useSeo from '../components/Seo.jsx'
 import NotFound from './NotFound.jsx'

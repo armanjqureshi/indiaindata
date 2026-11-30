@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import useSeo from '../components/Seo.jsx'
 import DataPanel from '../components/DataTools.jsx'
 import { IPO_COLS, ipoRow, IPO_SOURCE, IPO_SOURCE_URL } from '../components/ipo/ipoData.js'

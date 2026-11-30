@@ -1,4 +1,5 @@
-import { useParams, Link } from 'react-router-dom'
+import { useParams } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import useSeo from '../components/Seo.jsx'
 import CategoryChip from '../components/CategoryChip.jsx'
 import ChartCard from '../components/ChartCard.jsx'

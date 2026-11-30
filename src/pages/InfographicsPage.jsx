@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import useSeo from '../components/Seo.jsx'
 import { INFOGRAPHICS } from '../infographics/registry.js'
 import { fmt } from '../data/live.js'

@@ -293,7 +293,7 @@ export function getRoutes() {
     const latest = path.join(contentDir, '..', 'live', 'aqi.json')
     const dir = path.join(contentDir, '..', 'live', 'aqi')
     if (fs.existsSync(latest) && fs.existsSync(dir)) {
-      routes.push({ path: '/aqi', title: 'AQI today: air quality index of every Indian city (CPCB)', description: "Today's air quality index for about 280 Indian cities from CPCB's daily bulletin: the metros, million-plus cities and smaller towns, with the main pollutant, the change since yesterday and a year ago.", changefreq: 'daily', priority: 0.9 })
+      routes.push({ path: '/aqi', lastmod: JSON.parse(fs.readFileSync(latest, 'utf-8')).date, title: 'AQI today: air quality index of every Indian city (CPCB)', description: "Today's air quality index for about 280 Indian cities from CPCB's daily bulletin: the metros, million-plus cities and smaller towns, with the main pollutant, the change since yesterday and a year ago.", changefreq: 'daily', priority: 0.9 })
       const newest = JSON.parse(fs.readFileSync(latest, 'utf-8')).date
       for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
         const c = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf-8'))
@@ -302,7 +302,7 @@ export function getRoutes() {
         if (!last || Date.now() - Date.parse(last) > 120 * 864e5) continue
         // cities CPCB hasn't reported for a week stay live for visitors but out of Google
         const stale = newest && Date.parse(newest) - Date.parse(last) > 7 * 864e5
-        routes.push({ ...(stale ? { noindexWhy: 'aqi: no CPCB reading in the last 7 days' } : {}), path: `/aqi/${c.slug}`, title: `${c.name} AQI today: air quality index and pollution level`, description: `${c.name}'s air quality index (AQI) today from CPCB's daily bulletin, with the main pollutant, the change since yesterday and a year ago, and every day's AQI over the past year.`, changefreq: 'daily', priority: c.tier === 1 ? 0.8 : c.tier === 2 ? 0.7 : 0.6 })
+        routes.push({ ...(stale ? { noindexWhy: 'aqi: no CPCB reading in the last 7 days' } : {}), path: `/aqi/${c.slug}`, lastmod: last, title: `${c.name} AQI today: air quality index and pollution level`, description: `${c.name}'s air quality index (AQI) today from CPCB's daily bulletin, with the main pollutant, the change since yesterday and a year ago, and every day's AQI over the past year.`, changefreq: 'daily', priority: c.tier === 1 ? 0.8 : c.tier === 2 ? 0.7 : 0.6 })
       }
     }
   }

@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from './SlashLink.jsx'
 import NewsletterSignup from './NewsletterSignup.jsx'
 import StatBlock from './StatBlock.jsx'
 import { getSiteStats } from '../data/content.js'

@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import useSeo from '../components/Seo.jsx'
 import corrections from '../../content/pages/corrections.json'
 import { CONTACT_EMAIL, POLICY_UPDATED } from '../data/site.js'

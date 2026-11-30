@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from './SlashLink.jsx'
 import { sectionColorMap, getSection, getTopic } from '../data/content.js'
 
 export default function CategoryChip({ slug, small = false, asLink = true }) {

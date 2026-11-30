@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import useSeo from '../components/Seo.jsx'
 import IndicatorCard from '../components/IndicatorCard.jsx'
 import { indicatorCategories, useIndicators } from '../data/content.js'

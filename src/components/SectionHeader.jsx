@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from './SlashLink.jsx'
 import { sectionColorMap } from '../data/content.js'
 
 export default function SectionHeader({ title, description, to, linkLabel = 'View all', colorSlug }) {

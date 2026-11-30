@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from '../SlashLink.jsx'
 import IpoTable from './IpoTable.jsx'
 import { ipoStatus, fetchLive, fmt } from '../../data/live.js'
 import { median, gainClass } from './ipoUtil.js'

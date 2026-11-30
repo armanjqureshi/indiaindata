@@ -1,6 +1,7 @@
 import ThemeToggle from './ThemeToggle.jsx'
 import { useEffect, useState } from 'react'
-import { Link, NavLink, useNavigate } from 'react-router-dom'
+import { useNavigate } from 'react-router-dom'
+import { Link, NavLink } from './SlashLink.jsx'
 
 const NAV_LINKS = [
   { to: '/', label: 'Home', end: true },

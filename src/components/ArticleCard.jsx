@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from './SlashLink.jsx'
 import CategoryChip from './CategoryChip.jsx'
 import CardCover from './CardCover.jsx'
 import { formatDate, sectionColorMap } from '../data/content.js'

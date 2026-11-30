@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from '../SlashLink.jsx'
 import { fmt } from '../../data/live.js'
 import { BOARD_LABEL, STATUS_CLASS, STATUS_LABEL, priceLabel, dateRange, gainClass } from './ipoUtil.js'
 

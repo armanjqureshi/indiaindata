@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import useSeo from '../components/Seo.jsx'
 import DataPanel from '../components/DataTools.jsx'
 import { MPI, MPI_INDIA } from '../data/poverty.js'

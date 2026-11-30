@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import useSeo from '../components/Seo.jsx'
 import DataPanel from '../components/DataTools.jsx'
 import ChartCard from '../components/ChartCard.jsx'

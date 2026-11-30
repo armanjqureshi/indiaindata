@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { Link } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import { useMarket, useIntraday, withIntraday, fmt } from '../data/live.js'
 import { ResponsiveContainer, LineChart, Line, XAxis, YAxis, Tooltip, CartesianGrid } from 'recharts'
 import useSeo from '../components/Seo.jsx'

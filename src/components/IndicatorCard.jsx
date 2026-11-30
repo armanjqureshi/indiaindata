@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom'
+import { Link } from './SlashLink.jsx'
 import { sectionColorMap, getIndicatorCategory } from '../data/content.js'
 
 // A tiny inline sparkline drawn straight from the indicator's own chart data

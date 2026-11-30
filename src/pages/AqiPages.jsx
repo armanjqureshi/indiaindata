@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
-import { Link, useParams } from 'react-router-dom'
+import { useParams } from 'react-router-dom'
+import { Link } from '../components/SlashLink.jsx'
 import useSeo from '../components/Seo.jsx'
 import ChartCard from '../components/ChartCard.jsx'
 import DataPanel from '../components/DataTools.jsx'
@@ -226,6 +227,9 @@ export function AqiHub() {
   const best = [...cities].sort((a, b) => a.aqi - b.aqi).slice(0, 10)
   const bad = (d.counts['Very Poor'] || 0) + (d.counts.Severe || 0)
   const ql = q.trim().toLowerCase()
+  const byState = Object.entries(cities.reduce((a, c) => ((a[c.state || 'Other'] ||= []).push(c), a), {}))
+    .sort(([a], [b]) => a.localeCompare(b))
+    .map(([st, list]) => [st, [...list].sort((a, b) => a.name.localeCompare(b.name))])
   const rows = cities.filter((c) => (!tier || c.tier === tier) && (!ql || c.name.toLowerCase().includes(ql) || (c.state || '').toLowerCase().includes(ql)))
   return (
     <>
@@ -282,6 +286,20 @@ export function AqiHub() {
         {rows.length ? <CityTable key={`${tier}|${ql}`} rows={rows} limit={tier || ql ? undefined : 40} /> : <p className="text-sm text-ink/70">No city matches. CPCB may spell it differently, or it may not have a monitoring station.</p>}
         <p className="mt-3 text-xs text-ink/60">AQI on {longDate(d.date)}, 24-hour average to 4 pm. &quot;Since yesterday&quot; compares with the previous bulletin.</p>
         {d.absent?.length > 0 && <p className="mt-3 max-w-3xl text-sm text-ink/70">Left out of today&apos;s bulletin for lack of data: {d.absent.join(', ')}.</p>}
+
+        <H id="by-state">Every city by state</H>
+        <div className="gap-8 text-sm sm:columns-2 lg:columns-3">
+          {byState.map(([st, list]) => (
+            <div key={st} className="mb-5 break-inside-avoid">
+              <h3 className="font-semibold">{st}</h3>
+              <p className="mt-1 leading-relaxed text-ink/80">
+                {list.map((c, i) => (
+                  <span key={c.slug}>{i ? ', ' : ''}<Link to={aqiPath(c.slug)} className="hover:text-brand">{c.name}</Link> <span className="num text-ink/50">{c.aqi}</span></span>
+                ))}
+              </p>
+            </div>
+          ))}
+        </div>
 
         <DataPanel
           dataset={{
