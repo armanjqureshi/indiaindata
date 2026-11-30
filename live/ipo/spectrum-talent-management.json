@@ -1,0 +1,24 @@
+{
+ "subscription": null,
+ "lotSize": 800,
+ "faceValue": 0.1,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer of 60,77,600 Equity Shares (Including Market Maker portion of 3,04,000 Equity Shares)",
+ "issueSize": null,
+ "employeeDiscount": null,
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Sarthi Capital Advisors Private Limited"
+ ],
+ "registrar": "Skyline Financial Services Private Limited",
+ "registrarContact": "Mr. Anuj Kumar,+91 11 4045 0193, ipo@skylinerta.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://archives.nseindia.com/content/ipo/RHP_SPECTSTM.zip"
+ },
+ "fetchedAt": "2026-11-30T18:36:34.078Z",
+ "slug": "spectrum-talent-management",
+ "symbol": "SPECTSTM",
+ "board": "sme",
+ "name": "Spectrum Talent Management Limited"
+}
