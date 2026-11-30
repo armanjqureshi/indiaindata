@@ -53,7 +53,11 @@ jobs:
           grep -q '"errors": \[\]' live/aqi-log.json || git add live/aqi-log.json
           if git diff --cached --quiet; then echo "No new data."; exit 0; fi
           git add live/aqi-log.json
-          git commit -q -m "AQI $(TZ=Asia/Kolkata date +%F' '%H:%M) IST [skip netlify]"
+          # first commit of a new bulletin day triggers one site rebuild (see netlify.toml)
+          new=$(node -p "require('./live/aqi.json').date")
+          old=$(git show HEAD:live/aqi.json 2>/dev/null | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{try{console.log(JSON.parse(s).date)}catch{console.log('none')}})")
+          tag='[skip netlify]'; [ "$new" != "$old" ] && tag='[rebuild]'
+          git commit -q -m "AQI $(TZ=Asia/Kolkata date +%F' '%H:%M) IST $tag"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
       - name: Refresh CDN copy
         run: curl -fsS "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/live/aqi.json" > /dev/null || true

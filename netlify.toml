@@ -1,10 +1,11 @@
 [build]
   command = "npm run build"
   publish = "dist/client"
-  # Netlify's free plan charges credits for every production deploy. Skip the
-  # build when a commit only touches automated data (live/), CI config or data
-  # scripts: the site reads live/ at runtime, so it stays current without one.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)live' ':(exclude).github' ':(exclude)scripts/data' ':(exclude)scripts/probe' ':(exclude)data/raw' ':(exclude)README.md'"
+  # Legacy free plan: 300 build minutes a month (a build takes about a minute). Skip the
+  # build when a commit only touches automated data (live/), CI config or data scripts,
+  # except a commit tagged [rebuild]: the AQI job tags the first commit of each new bulletin
+  # day, so the prerendered HTML Google reads is refreshed once a day.
+  ignore = "git log -1 --format=%B $COMMIT_REF | grep -qF '[rebuild]' && exit 1 || git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- . ':(exclude)live' ':(exclude).github' ':(exclude)scripts/data' ':(exclude)scripts/probe' ':(exclude)data/raw' ':(exclude)README.md'"
 
 [[headers]]
   for = "/assets/*"
