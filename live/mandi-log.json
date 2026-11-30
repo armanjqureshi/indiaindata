@@ -1,10 +1,10 @@
 {
- "runAt": "2026-11-30T07:09:08.176Z",
+ "runAt": "2026-11-30T08:48:59.722Z",
  "backfillDays": 0,
  "accepted": [
-  "onion 2026-11-29: 265 markets, median 5500",
-  "potato 2026-11-29: 263 markets, median 2800",
   "tomato 2026-11-29: 291 markets, median 3250",
+  "potato 2026-11-29: 263 markets, median 2800",
+  "onion 2026-11-29: 265 markets, median 5500",
   "garlic 2026-11-29: 105 markets, median 22000",
   "ginger 2026-11-29: 160 markets, median 7750",
   "green-chilli 2026-11-29: 248 markets, median 5100",
@@ -18,9 +18,9 @@
   "tur 2026-11-29: 13 markets, median 7000"
  ],
  "notes": [
+  "onion 2026-11-30: only 0 markets, skipped",
   "tomato 2026-11-30: only 0 markets, skipped",
   "potato 2026-11-30: only 0 markets, skipped",
-  "onion 2026-11-30: only 0 markets, skipped",
   "garlic 2026-11-30: only 0 markets, skipped",
   "ginger 2026-11-30: only 0 markets, skipped",
   "green-chilli 2026-11-30: only 0 markets, skipped",
