@@ -294,12 +294,15 @@ export function getRoutes() {
     const dir = path.join(contentDir, '..', 'live', 'aqi')
     if (fs.existsSync(latest) && fs.existsSync(dir)) {
       routes.push({ path: '/aqi', title: 'AQI today: air quality index of every Indian city (CPCB)', description: "Today's air quality index for about 280 Indian cities from CPCB's daily bulletin: the metros, million-plus cities and smaller towns, with the main pollutant, the change since yesterday and a year ago.", changefreq: 'daily', priority: 0.9 })
+      const newest = JSON.parse(fs.readFileSync(latest, 'utf-8')).date
       for (const f of fs.readdirSync(dir).filter((n) => n.endsWith('.json'))) {
         const c = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf-8'))
         // only cities with a reading in the last 120 days get a page
         const last = c.history?.[c.history.length - 1]?.[0]
         if (!last || Date.now() - Date.parse(last) > 120 * 864e5) continue
-        routes.push({ path: `/aqi/${c.slug}`, title: `${c.name} AQI today: air quality index and pollution level`, description: `${c.name}'s air quality index (AQI) today from CPCB's daily bulletin, with the main pollutant, the change since yesterday and a year ago, and every day's AQI over the past year.`, changefreq: 'daily', priority: c.tier === 1 ? 0.8 : c.tier === 2 ? 0.7 : 0.6 })
+        // cities CPCB hasn't reported for a week stay live for visitors but out of Google
+        const stale = newest && Date.parse(newest) - Date.parse(last) > 7 * 864e5
+        routes.push({ ...(stale ? { noindexWhy: 'aqi: no CPCB reading in the last 7 days' } : {}), path: `/aqi/${c.slug}`, title: `${c.name} AQI today: air quality index and pollution level`, description: `${c.name}'s air quality index (AQI) today from CPCB's daily bulletin, with the main pollutant, the change since yesterday and a year ago, and every day's AQI over the past year.`, changefreq: 'daily', priority: c.tier === 1 ? 0.8 : c.tier === 2 ? 0.7 : 0.6 })
       }
     }
   }
@@ -388,7 +391,7 @@ export function getRoutes() {
   })
 
   for (const r of routes) {
-    const why = noindexReason(r.path)
+    const why = r.noindexWhy || noindexReason(r.path)
     if (why) { r.noindex = why; r.noSitemap = true }
   }
   return routes
@@ -400,15 +403,13 @@ export function getRoutes() {
 // week, some thin or stale. Remove a rule here to put a set back in the index.
 //  - districts: Census 2011 figures in one template per district (the /districts hub stays)
 //  - gold and silver city pages: one national IBJA price repeated per city (hubs stay)
-//  - aqi: back in the index in batches now that it updates daily on GitHub again (26 Nov 2026: CPCB's
-//    expired certificate, not a block, had frozen it). Batch 1 = the hub plus the major cities that
-//    have gold-rate pages; the other ~240 towns stay out until batch 1 has held for 2-3 weeks.
+//  - aqi: back in the index from 30 Nov 2026 now that it updates daily on GitHub again (CPCB's expired
+//    certificate, not a block, had frozen it). A city page with no CPCB reading for 7 days is kept out
+//    (set where the AQI routes are built).
 //  - mandi: data still depends on the PC runner and goes stale when it is off
-const AQI_BATCH_1 = new Set(GOLD_CITIES.map((c) => c.aqi).filter(Boolean))
 const NOINDEX_RULES = [
   [/^\/districts\/.+/, 'districts: Census 2011 template pages'],
   [/^\/(gold|silver)-rate-today\/.+/, 'gold/silver city pages repeat the national rate'],
-  [(p) => /^\/aqi\/.+/.test(p) && !AQI_BATCH_1.has(p.slice(5).replace(/\/$/, '')), 'aqi: town pages held back until batch 1 has held'],
   [/^\/mandi-price(\/|$)/, 'mandi: data depends on the PC runner'],
 ]
 export function noindexReason(p) {
