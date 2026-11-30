@@ -35,18 +35,18 @@
     "key": "retail",
     "label": "Retail",
     "offered": 1944311,
-    "bid": 13801398,
+    "bid": 13811382,
     "times": 7.1
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 10474048,
-    "bid": 32246916,
+    "bid": 32256900,
     "times": 3.08
    }
   ],
-  "asOf": "30-Nov-2026 18:00:00",
+  "asOf": "30-Nov-2026 18:57:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 78,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_FOODLINK.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_FOODLINK.zip"
  },
- "fetchedAt": "2026-11-30T12:35:40.980Z",
+ "fetchedAt": "2026-11-30T15:35:36.256Z",
  "slug": "foodlink-f-and-b-holdings-india",
  "symbol": "FOODLINK",
  "board": "mainboard",
