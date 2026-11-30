@@ -3,29 +3,29 @@
   "name": "GDP Growth",
   "category": "growth",
   "unit": "%",
-  "currentValue": "7.8%",
-  "previousValue": "6.9%",
-  "change": "+0.9pp",
+  "currentValue": "7.9%",
+  "previousValue": "7.8%",
+  "change": "+0.1pp",
   "direction": "up",
-  "asOf": "2026-06-30",
+  "asOf": "2026-09-30",
   "frequency": "Quarterly",
-  "description": "Real GDP growth (base 2022-23) measures the year-on-year expansion of India's economy at constant prices. The latest reading compares April-June 2026 with April-June 2025.",
+  "description": "Real GDP growth (base 2022-23) measures the year-on-year expansion of India's economy at constant prices. The latest reading compares July-September 2026 with July-September 2025; the previous value is April-June 2026.",
   "source": "Ministry of Statistics and Programme Implementation (MoSPI), National Accounts",
-  "releaseSchedule": "Released quarterly, about two months after quarter-end. Q2 FY27 (July-September) is due on 30 November 2026.",
+  "releaseSchedule": "Released quarterly, about two months after quarter-end. The first advance estimate for 2026-27 is due on 7 January 2027 and Q3 (October-December) on 26 February 2027.",
   "topics": [
     "economy"
   ],
   "chart": {
     "type": "bar",
-    "title": "Growth picked up from a year earlier",
-    "subtitle": "Real GDP, year-on-year %, April-June quarter",
-    "source": "MoSPI press note on GDP estimates for Q1 2026-27, 31 Aug 2026",
+    "title": "Growth held near 8% for the past year",
+    "subtitle": "Real GDP, year-on-year %, by quarter",
+    "source": "MoSPI press note on GDP estimates for Q2 2026-27, 30 Nov 2026",
     "xKey": "quarter",
     "dataKeys": [
       "value"
     ],
     "unit": "%",
-    "data": "[{\"quarter\": \"Q1 FY26\", \"value\": 6.9}, {\"quarter\": \"Q1 FY27\", \"value\": 7.8}]"
+    "data": "[{\"quarter\": \"Q1 FY26\", \"value\": 6.9}, {\"quarter\": \"Q2 FY26\", \"value\": 8.1}, {\"quarter\": \"Q1 FY27\", \"value\": 7.8}, {\"quarter\": \"Q2 FY27\", \"value\": 7.9}]"
   },
   "verified": true
 }

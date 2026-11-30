@@ -1,0 +1,123 @@
+{
+ "id": 141,
+ "slug": "gdp-q2-fy27",
+ "title": "GDP grew 7.9% in July-September, as factories and builders made up for a weak harvest",
+ "dek": "Growth edged up from 7.8% in April-June. Investment grew 10.4%, farm output 2.1%, and government spending shrank. In rupees, the economy grew 12.5%.",
+ "heroImage": null,
+ "section": "business",
+ "topics": [
+  "economy"
+ ],
+ "author": "sarah-qureshi",
+ "date": "2026-11-30",
+ "readingTime": 3,
+ "featured": false,
+ "chartOfWeek": false,
+ "draft": false,
+ "seoTitle": "India GDP growth Q2 FY27: 7.9% in July-September 2026",
+ "seoDescription": "India's real GDP grew 7.9% in July-September 2026 (Q2 2026-27) and nominal GDP 12.5%, MoSPI estimates show. Growth by sector and by spending, with charts.",
+ "body": [
+  {
+   "type": "paragraph",
+   "text": "India's real GDP grew 7.9% in July-September 2026, the second quarter of 2026-27, according to estimates the Ministry of Statistics and Programme Implementation (MoSPI) released on 30 November. That was up from 7.8% in April-June and down from 8.1% in the same quarter a year earlier. Real gross value added (GVA), the output of all sectors before product taxes and subsidies, grew 7.8%."
+  },
+  {
+   "type": "keypoints",
+   "title": "Key numbers",
+   "items": [
+    "Real GDP was ₹81.39 lakh crore in July-September, 7.9% more than a year earlier.",
+    "Nominal GDP, which includes price changes, grew 12.5% to ₹89.84 lakh crore, against 8.4% growth a year earlier.",
+    "For April-September as a whole, real GDP grew 7.9%, up from 7.5% in the first half of 2025-26.",
+    "Investment grew 10.4% and private consumption 7.1%. Government consumption shrank 0.9%."
+   ]
+  },
+  {
+   "type": "chart",
+   "chartIndex": 0
+  },
+  {
+   "type": "heading",
+   "text": "Factories and builders did the lifting"
+  },
+  {
+   "type": "paragraph",
+   "text": "Industry grew 9.6%. Manufacturing grew 9.3% and construction 9.8%, which MoSPI ties to higher output of cement, bricks, tiles and fittings. Electricity, gas and water supply grew 10.8%, up from 3.8% a year earlier."
+  },
+  {
+   "type": "paragraph",
+   "text": "Services grew 8.8%. Financial services, real estate, IT and professional services grew 11.8%, helped, MoSPI says, by faster growth in bank credit and deposits and by NBFCs and IT firms. Trade, hotels, transport and communication slowed to 6.9% from 10.6%, and public administration, defence and other services to 4.5% from 5.7%."
+  },
+  {
+   "type": "heading",
+   "text": "A weak harvest and falling mining output"
+  },
+  {
+   "type": "paragraph",
+   "text": "Agriculture, livestock, forestry and fishing grew 2.1%, against 3.2% a year earlier. MoSPI blames foodgrain output hit by adverse weather: its indicator table shows foodgrain production down 6.3% and rice down 7.3% from a year earlier. Livestock and fisheries grew."
+  },
+  {
+   "type": "paragraph",
+   "text": "Mining and quarrying shrank 5.2% as output of fuel minerals and minor minerals fell, after growing 21.6% a year earlier. Together, farming and mining grew 1.2%."
+  },
+  {
+   "type": "heading",
+   "text": "Investment up, government down"
+  },
+  {
+   "type": "paragraph",
+   "text": "Gross fixed capital formation, the money spent on buildings, machinery and infrastructure, grew 10.4%, up from 7.2% a year earlier. At current prices it was 35.8% of GDP, up from 33.6%. Private consumption, the largest part of spending, grew 7.1% against 6.4%."
+  },
+  {
+   "type": "paragraph",
+   "text": "Government final consumption expenditure, mainly salaries and purchases, shrank 0.9% in real terms after growing 4.4% a year earlier. Exports grew 15.3% and imports 1.6%. Spending on valuables such as gold, silver and jewellery fell 66.8% in real terms."
+  },
+  {
+   "type": "chart",
+   "chartIndex": 1
+  },
+  {
+   "type": "heading",
+   "text": "Why the rupee figure ran ahead"
+  },
+  {
+   "type": "paragraph",
+   "text": "Nominal GDP grew 12.5% while real GDP grew 7.9%. The difference means prices across the economy rose about 4.2% from a year earlier, by our calculation from MoSPI's figures, against 0.3% in July-September 2025. Farm produce, crude oil and gas, and building materials drove most of the rise, and imports became far costlier. We break it down in [where India's 12.5% nominal growth came from](/article/gdp-nominal-vs-real-q2-fy27)."
+  },
+  {
+   "type": "paragraph",
+   "text": "The estimates use the new 2022-23 base year and will be revised as more data comes in. Its first advance estimate for the whole of 2026-27 is due on 7 January 2027, and the October-December estimates on 26 February 2027. For April-June, see [GDP grew 7.8% in April-June](/article/gdp-q1-fy27)."
+  },
+  {
+   "type": "paragraph",
+   "text": "Source: MoSPI, Press Note on Quarterly Estimates of Gross Domestic Product for the Second Quarter (July-September) of 2026-27, 30 November 2026, Statements 1 to 4 and annexure."
+  }
+ ],
+ "charts": [
+  {
+   "type": "bar",
+   "title": "Industry sped up, farming and mining slowed",
+   "subtitle": "Real GVA growth by sector, July-September, year-on-year %",
+   "source": "MoSPI press note on GDP estimates for Q2 2026-27, 30 Nov 2026",
+   "xKey": "sector",
+   "dataKeys": [
+    "Jul-Sep 2025",
+    "Jul-Sep 2026"
+   ],
+   "unit": "%",
+   "data": "[{\"sector\": \"Agriculture\", \"Jul-Sep 2025\": 3.2, \"Jul-Sep 2026\": 2.1}, {\"sector\": \"Mining\", \"Jul-Sep 2025\": 21.6, \"Jul-Sep 2026\": -5.2}, {\"sector\": \"Manufacturing\", \"Jul-Sep 2025\": 10.0, \"Jul-Sep 2026\": 9.3}, {\"sector\": \"Utilities\", \"Jul-Sep 2025\": 3.8, \"Jul-Sep 2026\": 10.8}, {\"sector\": \"Construction\", \"Jul-Sep 2025\": 7.8, \"Jul-Sep 2026\": 9.8}, {\"sector\": \"Trade, transport\", \"Jul-Sep 2025\": 10.6, \"Jul-Sep 2026\": 6.9}, {\"sector\": \"Finance, real estate\", \"Jul-Sep 2025\": 9.9, \"Jul-Sep 2026\": 11.8}, {\"sector\": \"Public admin\", \"Jul-Sep 2025\": 5.7, \"Jul-Sep 2026\": 4.5}]"
+  },
+  {
+   "type": "bar",
+   "title": "Investment and exports grew fastest; government spending shrank",
+   "subtitle": "Real growth in spending on GDP, July-September, year-on-year %",
+   "source": "MoSPI press note on GDP estimates for Q2 2026-27, 30 Nov 2026",
+   "xKey": "component",
+   "dataKeys": [
+    "Jul-Sep 2025",
+    "Jul-Sep 2026"
+   ],
+   "unit": "%",
+   "data": "[{\"component\": \"Private consumption\", \"Jul-Sep 2025\": 6.4, \"Jul-Sep 2026\": 7.1}, {\"component\": \"Government consumption\", \"Jul-Sep 2025\": 4.4, \"Jul-Sep 2026\": -0.9}, {\"component\": \"Investment (GFCF)\", \"Jul-Sep 2025\": 7.2, \"Jul-Sep 2026\": 10.4}, {\"component\": \"Exports\", \"Jul-Sep 2025\": 9.7, \"Jul-Sep 2026\": 15.3}, {\"component\": \"Imports\", \"Jul-Sep 2025\": 5.0, \"Jul-Sep 2026\": 1.6}]"
+  }
+ ]
+}

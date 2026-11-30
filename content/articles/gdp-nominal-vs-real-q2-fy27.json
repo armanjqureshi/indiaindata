@@ -1,0 +1,153 @@
+{
+ "id": 142,
+ "slug": "gdp-nominal-vs-real-q2-fy27",
+ "title": "India's economy grew 12.5% in rupees and 7.9% in volume. Here is where the gap went",
+ "dek": "Imports cost 22.5% more for 1.6% more volume. Farm prices rose 8.4% and building costs 9.5%. Our breakdown of MoSPI's July-September GDP figures.",
+ "heroImage": null,
+ "section": "blogs",
+ "topics": [
+  "economy",
+  "data-methods"
+ ],
+ "author": "sarah-qureshi",
+ "date": "2026-11-30",
+ "readingTime": 5,
+ "featured": false,
+ "chartOfWeek": false,
+ "draft": false,
+ "seoTitle": "Nominal vs real GDP growth in India: July-September 2026 explained",
+ "seoDescription": "India's nominal GDP grew 12.5% and real GDP 7.9% in July-September 2026. What the 4.6-point gap says about prices, by sector and by spending, from MoSPI data.",
+ "body": [
+  {
+   "type": "paragraph",
+   "text": "MoSPI's estimates for July-September 2026 carry two growth rates. [Real GDP grew 7.9%](/article/gdp-q2-fy27): that is the volume of goods and services, valued at 2022-23 prices. Nominal GDP, the same output valued at the prices actually paid, grew 12.5%. The gap between them is a price index, the GDP deflator, and in July-September it rose about 4.2% from a year earlier. A year before, it rose 0.3%."
+  },
+  {
+   "type": "paragraph",
+   "text": "The deflator is the broadest price measure India has. Unlike retail inflation, which tracks a basket of household purchases, it covers everything the economy produces, from wheat to cement to software. Splitting it by sector and by type of spending shows where prices moved."
+  },
+  {
+   "type": "keypoints",
+   "title": "Key numbers",
+   "items": [
+    "India paid ₹26.15 lakh crore for imports in July-September, 24.4% more than a year earlier, for 1.6% more goods and services by volume. That implies import prices 22.5% higher.",
+    "Farm output grew 2.1% in volume and 10.7% in value: farm prices rose about 8.4%.",
+    "Investment grew 10.4% in volume and 19.6% in value: building and equipment costs rose about 8.4%, construction about 9.5%.",
+    "Prices of what households buy, measured by the private consumption deflator, rose about 4.1%. MoSPI's annexure puts retail inflation for the quarter at 4.9%."
+   ]
+  },
+  {
+   "type": "chart",
+   "chartIndex": 0
+  },
+  {
+   "type": "heading",
+   "text": "Imports: the same volume, a much bigger bill"
+  },
+  {
+   "type": "paragraph",
+   "text": "The sharpest move was in imports. In real terms India imported 1.6% more than in July-September 2025. In rupees the bill rose by ₹5.13 lakh crore, to ₹26.15 lakh crore, and almost all of that extra was price. The oil shock explains much of it: [Brent crude doubled in three months](/article/brent-spot-doubled-since-july), and MoSPI's producer price index for crude petroleum and natural gas was 43.7% higher than a year earlier."
+  },
+  {
+   "type": "paragraph",
+   "text": "Exports gained too. They grew 15.3% in volume and 29.0% in value, so export prices rose about 11.9%. Because imports are subtracted from GDP, costlier imports do not lift nominal GDP; the rise comes from what India produces and sells."
+  },
+  {
+   "type": "heading",
+   "text": "Food, fuel and building materials"
+  },
+  {
+   "type": "paragraph",
+   "text": "On the production side, the biggest price rises were in mining (about 24%, on crude oil, gas and metal ores), construction (9.5%), farming (8.4%) and trade, hotels and transport (6.6%). Manufacturing prices rose about 2.5%, because the deflator here measures value added: factories paid more for inputs as well as charging more for output, and MoSPI notes that real manufacturing growth was shaped by that relative movement."
+  },
+  {
+   "type": "paragraph",
+   "text": "Farming is the clearest case of volume and price pulling apart. Foodgrain output fell 6.3%, which MoSPI puts down to adverse weather, and the producer price index for crops and livestock rose 7.6%, after falling 3.6% a year earlier. Farm GVA grew 2.1% in volume but 10.7% in rupees."
+  },
+  {
+   "type": "table",
+   "caption": "Our calculation from MoSPI Statements 1 to 4. Price change is (1 + nominal growth) ÷ (1 + real growth) − 1, the implied deflator. July-September 2026 against July-September 2025.",
+   "columns": [
+    "Sector or spending",
+    "Real growth",
+    "Nominal growth",
+    "Implied price change"
+   ],
+   "rows": "GDP | 7.9% | 12.5% | 4.2%\nAgriculture, forestry and fishing | 2.1% | 10.7% | 8.4%\nMining and quarrying | -5.2% | 17.8% | 24.2%\nManufacturing | 9.3% | 12.0% | 2.5%\nElectricity, gas and water | 10.8% | 12.5% | 1.6%\nConstruction | 9.8% | 20.3% | 9.5%\nTrade, hotels, transport and communication | 6.9% | 14.0% | 6.6%\nFinance, real estate, IT and professional services | 11.8% | 13.9% | 1.9%\nPublic administration and other services | 4.5% | 8.2% | 3.5%\nPrivate consumption | 7.1% | 11.5% | 4.1%\nGovernment consumption | -0.9% | 4.4% | 5.4%\nInvestment (GFCF) | 10.4% | 19.6% | 8.4%\nExports | 15.3% | 29.0% | 11.9%\nImports | 1.6% | 24.4% | 22.5%"
+  },
+  {
+   "type": "chart",
+   "chartIndex": 1
+  },
+  {
+   "type": "heading",
+   "text": "Why the rupee number matters"
+  },
+  {
+   "type": "paragraph",
+   "text": "Real growth is the measure of whether the economy is producing more. Nominal growth is what tax collections, company revenues and government ratios move with. Fiscal deficit and debt are quoted as a share of nominal GDP, so a 12.5% rise in the denominator makes both ratios look better even if borrowing is unchanged. MoSPI's annexure shows IGST collections up 17.6% and CGST up 11.7% in the quarter."
+  },
+  {
+   "type": "paragraph",
+   "text": "For households the relevant number is closer to the consumption deflator, about 4.1%, or retail inflation, 4.9% for the quarter and [5.54% in September](/article/retail-inflation-september-2026). A pay rise below that is a cut in real terms. The 12.5% headline is not growth in what people can buy."
+  },
+  {
+   "type": "paragraph",
+   "text": "MoSPI says the estimates are likely to be revised as source agencies update their data, and the split between price and volume can move with them. For how the new series is built, see [what GDP does and doesn't tell us](/article/gdp-what-it-tells-us)."
+  },
+  {
+   "type": "faq",
+   "title": "Questions",
+   "items": [
+    {
+     "q": "What is the difference between nominal and real GDP?",
+     "a": "Nominal GDP values output at the prices of the period. Real GDP values it at fixed prices, currently those of 2022-23, so it changes only when the quantity of goods and services changes. In July-September 2026, India's nominal GDP was ₹89.84 lakh crore and real GDP ₹81.39 lakh crore."
+    },
+    {
+     "q": "What is the GDP deflator?",
+     "a": "The ratio of nominal to real GDP. Its change from a year earlier is an inflation rate for the whole economy. In July-September 2026 it rose about 4.2%, by our calculation from MoSPI's figures, against 0.3% a year earlier."
+    },
+    {
+     "q": "Why did nominal GDP grow so much faster than real GDP in July-September 2026?",
+     "a": "Prices rose: farm produce after a weak harvest, crude oil and gas, construction materials, and exports. Imports became much costlier too, but they are subtracted from GDP, so they do not add to nominal growth."
+    },
+    {
+     "q": "Is the deflator the same as retail inflation?",
+     "a": "No. Retail inflation (CPI) covers a basket of household purchases, including imported goods. The deflator covers everything produced in India, including investment goods and exports, and leaves out imports. In July-September 2026 retail inflation averaged 4.9% and the deflator rose about 4.2%."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Sources: MoSPI, Press Note on Quarterly Estimates of Gross Domestic Product for the Second Quarter (July-September) of 2026-27, 30 November 2026, Statements 1 to 4 and annexure. Implied price changes are India in Data calculations from those statements."
+  }
+ ],
+ "charts": [
+  {
+   "type": "bar",
+   "title": "Prices across the economy rose 4.2%, imports 22.5%",
+   "subtitle": "Implied price change (deflator) of GDP and its spending parts, July-September, year-on-year %. Households and government are consumption spending",
+   "source": "India in Data calculation from MoSPI press note on GDP estimates for Q2 2026-27, 30 Nov 2026",
+   "xKey": "item",
+   "dataKeys": [
+    "Jul-Sep 2025",
+    "Jul-Sep 2026"
+   ],
+   "unit": "%",
+   "data": "[{\"item\": \"GDP\", \"Jul-Sep 2025\": 0.3, \"Jul-Sep 2026\": 4.2}, {\"item\": \"Households\", \"Jul-Sep 2025\": 1.5, \"Jul-Sep 2026\": 4.1}, {\"item\": \"Government\", \"Jul-Sep 2025\": 0.9, \"Jul-Sep 2026\": 5.4}, {\"item\": \"Investment\", \"Jul-Sep 2025\": -0.2, \"Jul-Sep 2026\": 8.4}, {\"item\": \"Exports\", \"Jul-Sep 2025\": 3.1, \"Jul-Sep 2026\": 11.9}, {\"item\": \"Imports\", \"Jul-Sep 2025\": 3.6, \"Jul-Sep 2026\": 22.5}]"
+  },
+  {
+   "type": "line",
+   "title": "Rupee growth has pulled away from real growth since April",
+   "subtitle": "GDP growth, year-on-year %, by quarter",
+   "source": "MoSPI press note on GDP estimates for Q2 2026-27, 30 Nov 2026",
+   "xKey": "quarter",
+   "dataKeys": [
+    "Nominal",
+    "Real"
+   ],
+   "unit": "%",
+   "data": "[{\"quarter\": \"Apr-Jun 2025\", \"Nominal\": 8.1, \"Real\": 6.9}, {\"quarter\": \"Jul-Sep 2025\", \"Nominal\": 8.4, \"Real\": 8.1}, {\"quarter\": \"Apr-Jun 2026\", \"Nominal\": 10.3, \"Real\": 7.8}, {\"quarter\": \"Jul-Sep 2026\", \"Nominal\": 12.5, \"Real\": 7.9}]"
+  }
+ ]
+}
