@@ -1,12 +1,13 @@
 {
- "runAt": "2026-11-29T21:51:48.151Z",
+ "runAt": "2026-11-30T12:02:31.133Z",
  "accepted": [
-  "2026-11-29: 279 cities"
+  "2026-11-29: 279 cities",
+  "2026-11-30: 269 cities"
  ],
  "notes": [
   "cpcb.nic.in certificate has expired; bulletins downloaded with the hostname checked and only the expiry ignored",
-  "2026-11-30: bulletin not published",
   "2026-11-29: Kalyan listed twice (AQI 92 on 1 stations, 91 on 1); kept the one with more stations",
+  "2026-11-30: Kalyan listed twice (AQI 200 on 2 stations, 138 on 1); kept the one with more stations",
   "no state on file for: bilaspur, neemrana, pratapgarh, ramgarh"
  ],
  "errors": []
