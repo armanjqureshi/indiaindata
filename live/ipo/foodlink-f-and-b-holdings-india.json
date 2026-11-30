@@ -1,6 +1,6 @@
 {
  "subscription": {
-  "total": 1.47,
+  "total": 1.84,
   "totalMethod": "NSE",
   "categories": [
    {
@@ -14,39 +14,39 @@
     "key": "nii",
     "label": "NII",
     "offered": 2916467,
-    "bid": 2092584,
-    "times": 0.72
+    "bid": 3575364,
+    "times": 1.23
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 1944312,
-    "bid": 1151358,
-    "times": 0.59
+    "bid": 2206932,
+    "times": 1.14
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 972155,
-    "bid": 941226,
-    "times": 0.97
+    "bid": 1368432,
+    "times": 1.41
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 1944311,
-    "bid": 7683546,
-    "times": 3.95
+    "bid": 10059816,
+    "times": 5.17
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 10474048,
-    "bid": 15443532,
-    "times": 1.47
+    "bid": 19302582,
+    "times": 1.84
    }
   ],
-  "asOf": "27-Nov-2026 17:03:00",
+  "asOf": "30-Nov-2026 12:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 78,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_FOODLINK.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_FOODLINK.zip"
  },
- "fetchedAt": "2026-11-27T12:35:44.279Z",
+ "fetchedAt": "2026-11-30T06:35:50.011Z",
  "slug": "foodlink-f-and-b-holdings-india",
  "symbol": "FOODLINK",
  "board": "mainboard",
