@@ -1,0 +1,150 @@
+{
+ "id": 143,
+ "slug": "rbi-december-2026-emi-fd",
+ "title": "GDP grew 7.9% and inflation crossed 6%. What the RBI's 4 December decision means for your EMI and FD",
+ "dek": "The repo rate is 5.50% going into the meeting. Another 0.25 percentage point would add about ₹770 a month to a new ₹50 lakh home loan. A one-year SBI FD already earns less than inflation after tax.",
+ "heroImage": null,
+ "section": "blogs",
+ "topics": [
+  "personal-finance",
+  "monetary"
+ ],
+ "author": "sarah-qureshi",
+ "date": "2026-12-01",
+ "readingTime": 5,
+ "featured": false,
+ "chartOfWeek": false,
+ "draft": false,
+ "seoTitle": "RBI policy December 2026: what it means for home loan EMI and FD returns",
+ "seoDescription": "RBI's MPC decides on 4 December 2026 with the repo rate at 5.50%, GDP growth at 7.9% and inflation at 6.09%. EMI on a ₹50 lakh home loan and FD returns after tax and inflation.",
+ "body": [
+  {
+   "type": "paragraph",
+   "text": "The Reserve Bank of India's Monetary Policy Committee (MPC) meets from 2 to 4 December and announces its decision on Friday, 4 December. It goes in with two new numbers. [GDP grew 7.9% in July-September](/article/gdp-q2-fy27), faster than the 7.1% the RBI projected for the whole year in October. And retail inflation rose to 6.09% in October, above the 6% upper limit of the RBI's target band of 4%, give or take 2 percentage points."
+  },
+  {
+   "type": "keypoints",
+   "title": "Key numbers",
+   "items": [
+    "The repo rate is 5.50%, after a 0.25 percentage point rise on 7 October. The MPC's stance is calibrated tightening.",
+    "SBI raised its external benchmark lending rate to 8.15% from 7.90% on 15 October. Its regular home loans now cost 7.50% to 8.80%.",
+    "On a new ₹50 lakh, 20-year home loan, each 0.25 point rise adds about ₹760 to ₹770 to the monthly EMI.",
+    "A one-year SBI fixed deposit pays 6.25%. After tax at 30% plus cess that is 4.30%, about 1.7 points less than October's inflation."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "What the RBI is looking at"
+  },
+  {
+   "type": "paragraph",
+   "text": "Retail inflation has risen for nine months in a row. October's 6.09% was up from 5.54% in September, and food prices rose 8.94% from a year earlier, led by onions and garlic. Wholesale prices rose [11.39% in September](/article/wholesale-inflation-september-2026), pushed up by fuel after [Brent crude doubled](/article/brent-spot-doubled-since-july). In October the RBI projected inflation of 5.2% for 2026-27, so it is running above the central bank's own forecast."
+  },
+  {
+   "type": "paragraph",
+   "text": "Growth gives it room. Real GDP grew 7.9% in both July-September and the first half of the year. When the MPC [raised the rate in October](/article/rbi-repo-rate-hike-october-2026), its first increase since February 2023, it said recalibrating the policy rate was imperative. One month above 6% does not mean the RBI has missed its target: under the RBI Act that happens only if average inflation stays above 6% for three quarters in a row, and July-September averaged 4.9%."
+  },
+  {
+   "type": "heading",
+   "text": "Your home loan EMI"
+  },
+  {
+   "type": "paragraph",
+   "text": "Most bank home loans taken since October 2019 are linked to an external benchmark, usually the repo rate, and must reset at least once every three months. When the repo rate moves, these loans follow. SBI passed on October's increase in full from 15 October."
+  },
+  {
+   "type": "table",
+   "caption": "Our calculation: a new ₹50 lakh home loan over 20 years (240 monthly instalments). 7.50% is SBI's lowest regular home loan rate from 15 October 2026; 7.25% was the lowest before it. Your rate depends on your credit score and the bank's spread.",
+   "columns": [
+    "Interest rate",
+    "Monthly EMI",
+    "Total interest over 20 years"
+   ],
+   "rows": "7.25% | ₹39,519 | ₹44.85 lakh\n7.50% | ₹40,280 | ₹46.67 lakh\n7.75% | ₹41,047 | ₹48.51 lakh\n8.00% | ₹41,822 | ₹50.37 lakh"
+  },
+  {
+   "type": "chart",
+   "chartIndex": 0
+  },
+  {
+   "type": "paragraph",
+   "text": "Banks often keep the EMI the same and lengthen the loan instead. On the same new ₹50 lakh loan, a rise from 7.25% to 7.50% at an unchanged EMI adds about 11 months to the tenure. A rise to 7.75% adds about two years and roughly ₹9.4 lakh in extra payments. Paying the higher EMI costs less over the life of the loan than stretching it."
+  },
+  {
+   "type": "heading",
+   "text": "Your fixed deposit"
+  },
+  {
+   "type": "paragraph",
+   "text": "Deposit rates have not kept up. SBI's rates on retail deposits below ₹3 crore have not changed since 15 December 2025: 6.25% for one to two years and 6.45% on its 444-day Amrit Vrishti deposit, with 0.50 point more for senior citizens. As of 25 November, the highest regular rates at HDFC Bank, ICICI Bank and Axis Bank were 6.60%."
+  },
+  {
+   "type": "paragraph",
+   "text": "FD interest is taxed at your income tax slab rate. That leaves most depositors earning less than prices are rising."
+  },
+  {
+   "type": "table",
+   "caption": "Our calculation, against October 2026 retail inflation of 6.09%. Real return is (1 + post-tax rate) ÷ (1 + inflation) − 1. Tax includes 4% health and education cess. Senior citizen rate is 0.50 point higher.",
+   "columns": [
+    "SBI deposit",
+    "Rate",
+    "After tax: nil",
+    "After tax: 20% slab",
+    "After tax: 30% slab"
+   ],
+   "rows": "1 to 2 years | 6.25% | +0.2% | −1.1% | −1.7%\n444 days (Amrit Vrishti) | 6.45% | +0.3% | −0.9% | −1.6%\n1 to 2 years, senior citizen | 6.75% | +0.6% | −0.7% | −1.4%"
+  },
+  {
+   "type": "paragraph",
+   "text": "If the RBI raises rates again, deposit rates may follow. BusinessToday reported on 29 November that with bank credit growing faster than deposits and liquidity in deficit, banks may have to compete harder for savings. A shorter deposit keeps the option of reinvesting at a higher rate; a longer one locks in today's rate if rates later fall. Neither changes the after-tax arithmetic above."
+  },
+  {
+   "type": "heading",
+   "text": "What to watch on 4 December"
+  },
+  {
+   "type": "paragraph",
+   "text": "Three things: whether the repo rate moves, whether the stance stays at calibrated tightening, and the RBI's revised projections for growth and inflation in 2026-27. November's inflation figure is due on 14 December. We will update this article after the decision."
+  },
+  {
+   "type": "faq",
+   "title": "Questions",
+   "items": [
+    {
+     "q": "When is the RBI monetary policy in December 2026?",
+     "a": "The Monetary Policy Committee meets from 2 to 4 December 2026 and announces its decision on 4 December."
+    },
+    {
+     "q": "What is the repo rate now?",
+     "a": "5.50%, since the MPC raised it by 0.25 percentage point on 7 October 2026. It had been 5.25% since December 2025."
+    },
+    {
+     "q": "How much does my EMI go up if the repo rate rises by 0.25%?",
+     "a": "On a new ₹50 lakh home loan over 20 years at 7.50%, the EMI rises from ₹40,280 to ₹41,047, or ₹767 a month, if your bank passes on the full increase. That is about ₹15 a month for every ₹1 lakh borrowed."
+    },
+    {
+     "q": "Do fixed deposits beat inflation right now?",
+     "a": "Not after tax for most people. SBI pays 6.25% on one-year deposits and October's retail inflation was 6.09%. After tax at the 30% slab plus cess, the return is 4.30%, about 1.7 points below inflation. Only depositors who pay no tax roughly keep pace."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Sources: RBI, Monetary Policy Statement, 7 October 2026; MoSPI, CPI press release for October 2026 and GDP press note for Q2 2026-27, 30 November 2026; SBI, interest rates on retail domestic term deposits and home loans; BusinessToday, bank FD rates as of 25 November 2026. EMI and real return figures are India in Data calculations. This is not financial advice."
+  }
+ ],
+ "charts": [
+  {
+   "type": "bar",
+   "title": "Each 0.25 point adds about ₹770 a month",
+   "subtitle": "Extra monthly EMI compared with a 7.25% rate, new ₹50 lakh home loan over 20 years, ₹",
+   "source": "India in Data calculation",
+   "xKey": "rate",
+   "dataKeys": [
+    "Extra EMI"
+   ],
+   "unit": "",
+   "data": "[{\"rate\": \"7.50%\", \"Extra EMI\": 761}, {\"rate\": \"7.75%\", \"Extra EMI\": 1528}, {\"rate\": \"8.00%\", \"Extra EMI\": 2303}]"
+  }
+ ]
+}
