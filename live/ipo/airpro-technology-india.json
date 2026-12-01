@@ -1,9 +1,9 @@
 {
  "subscription": {
-  "total": 1.29,
+  "total": 1.43,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "01-Dec-2026 12:03:00",
+  "asOf": "01-Dec-2026 12:48:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1200,
@@ -27,7 +27,7 @@
  "documents": {
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_AIRPRO.zip"
  },
- "fetchedAt": "2026-12-01T06:35:36.528Z",
+ "fetchedAt": "2026-12-01T07:22:25.352Z",
  "slug": "airpro-technology-india",
  "symbol": "AIRPRO",
  "board": "sme",
