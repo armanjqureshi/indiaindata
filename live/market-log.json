@@ -1,11 +1,22 @@
 {
- "runAt": "2026-12-01T04:08:03.902Z",
+ "runAt": "2026-12-01T13:40:29.635Z",
  "accepted": [
-  "gold-ibja = 125131 (2026-11-30)",
-  "silver-ibja = 152369 (2026-11-30)"
+  "nifty-50 = 25893.25 (2026-12-01)",
+  "nifty-bank = 64168.05 (2026-12-01)",
+  "nifty-it = 33293.75 (2026-12-01)",
+  "nifty-midcap-150 = 22945.15 (2026-12-01)",
+  "nifty-smallcap-250 = 18098.95 (2026-12-01)",
+  "sensex = 84483.08 (2026-12-01)",
+  "usd-inr = 92.0456 (2026-12-01)",
+  "jpy-inr = 57.57 (2026-12-01)",
+  "gbp-inr = 120.1161 (2026-12-01)",
+  "eur-inr = 100.2245 (2026-12-01)",
+  "dii-net = -119.36 (2026-12-01)",
+  "fii-net = 604.06 (2026-12-01)",
+  "fpi-equity-mtd = 10146.09 (2026-12-01)"
  ],
- "skipped": [
-  "sensex: feed date 2026-12-01 does not match NSE session 2026-11-30"
- ],
- "errors": []
+ "skipped": [],
+ "errors": [
+  "india-vix: continuity check failed (source prev 16.15, stored 16.16 on 2026-11-30)"
+ ]
 }
