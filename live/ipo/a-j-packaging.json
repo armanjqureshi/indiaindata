@@ -1,5 +1,11 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 3.32,
+  "totalMethod": "NSE",
+  "categories": [],
+  "asOf": "01-Dec-2026 12:00:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 800,
  "faceValue": 0.1,
  "issueType": "Book Building",
@@ -24,7 +30,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_AJPACK.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_AJPACK.zip"
  },
- "fetchedAt": "2026-11-30T12:35:39.229Z",
+ "fetchedAt": "2026-12-01T06:35:35.859Z",
  "slug": "a-j-packaging",
  "symbol": "AJPACK",
  "board": "sme",

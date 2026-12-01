@@ -1,5 +1,54 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 5.11,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 1455395,
+    "bid": 15281550,
+    "times": 10.5
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 1091550,
+    "bid": 2879439,
+    "times": 2.64
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 727700,
+    "bid": 1535376,
+    "times": 2.11
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 363850,
+    "bid": 1344063,
+    "times": 3.69
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 2546946,
+    "bid": 7876980,
+    "times": 3.09
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 5093891,
+    "bid": 26037969,
+    "times": 5.11
+   }
+  ],
+  "asOf": "01-Dec-2026 12:03:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 87,
  "faceValue": null,
  "issueType": "Book Building",
@@ -23,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MATANGI.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MATANGI.zip"
  },
- "fetchedAt": "2026-11-30T12:35:38.760Z",
+ "fetchedAt": "2026-12-01T06:35:35.276Z",
  "slug": "matangi-rubber",
  "symbol": "MATANGI",
  "board": "mainboard",
