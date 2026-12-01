@@ -3,7 +3,7 @@
  "lotSize": 135,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 5,000 million and Offer for Sale of up to Rs. 3,000 million (Including Eligible Employee Reservation portion aggregating up to Rs. 12.50 million)",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 5,000 million and Offer for Sale of up to Rs. 3,000 million (Including Eligible Employee Reservation portion aggregating up to Rs. 12.50 million and Anchor Allocation portion of 2,15,87,837 Equity Shares)",
  "issueSize": {
   "freshCr": 500,
   "ofsCr": 300,
@@ -21,9 +21,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SWARA.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SWARA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SWARA.zip"
  },
- "fetchedAt": "2026-11-27T15:35:40.097Z",
+ "fetchedAt": "2026-12-01T15:35:33.295Z",
  "slug": "swara-baby-products",
  "symbol": "SWARA",
  "board": "mainboard",

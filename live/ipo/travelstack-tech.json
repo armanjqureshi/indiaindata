@@ -1,0 +1,32 @@
+{
+ "subscription": null,
+ "lotSize": 85,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 2,000 million and Offer for Sale of up to 26,437,236 Equity Shares",
+ "issueSize": {
+  "freshCr": 200,
+  "ofsCr": 462.65,
+  "totalCr": 662.65,
+  "method": "Calculated at ₹175 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Motilal Oswal Investment Advisors Limited",
+  "IIFL Capital Services Limited",
+  "Nuvama Wealth Management Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 81081 14949, travelstacktech.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_TRAVELPLUS.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TRAVELPLUS.zip"
+ },
+ "fetchedAt": "2026-12-01T15:35:32.062Z",
+ "slug": "travelstack-tech",
+ "symbol": "TRAVELPLUS",
+ "board": "mainboard",
+ "name": "Travelstack Tech Limited"
+}
