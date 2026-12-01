@@ -1,0 +1,32 @@
+{
+ "subscription": null,
+ "lotSize": 22,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Offer for Sale aggregating up to Rs. 28,300 million (Including Eligible Employee Reservation portion aggregating up to Rs. 80 million)",
+ "issueSize": {
+  "freshCr": 0,
+  "ofsCr": 2830,
+  "totalCr": 2830,
+  "method": "Calculated at ₹657 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "Rs. 59 per equity share to Eligible Employees",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "JM Financial Limited",
+  "Axis Capital Limited",
+  "Kotak Mahindra Capital Company Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 81081 14949, encubeethicals.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ENCUBE.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ENCUBE.zip"
+ },
+ "fetchedAt": "2026-12-01T12:35:29.993Z",
+ "slug": "encube-ethicals",
+ "symbol": "ENCUBE",
+ "board": "mainboard",
+ "name": "Encube Ethicals Limited"
+}
