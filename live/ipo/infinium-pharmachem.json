@@ -1,0 +1,28 @@
+{
+ "subscription": {
+  "total": 1.88,
+  "totalMethod": "NSE",
+  "categories": [],
+  "asOf": "05-Apr-2023 17:57:00",
+  "scope": "NSE and BSE combined"
+ },
+ "lotSize": 1000,
+ "faceValue": 0.1,
+ "issueType": "Fixed Issue",
+ "issueSizeText": "Initial Public offer of 18,75,000 Equity Shares (including Market Maker portion of 94,000 Equity Shares)",
+ "issueSize": null,
+ "employeeDiscount": "Rs. 13.50 per Equity Share to Eligible Employee category",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Swastika Investmart Limited"
+ ],
+ "registrar": "Bigshare Services Private Limited",
+ "registrarContact": "Mr. Swapnil Kate,+91-022-62638200, ipo@bigshareonline.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {},
+ "fetchedAt": "2026-12-01T18:36:36.791Z",
+ "slug": "infinium-pharmachem",
+ "symbol": "INFINIUM",
+ "board": "sme",
+ "name": "Infinium Pharmachem Limited"
+}
