@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T18:36:37.213Z",
+ "updatedAt": "2026-12-02T00:36:47.370Z",
  "lastPriceSession": "2026-12-01",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -313,10 +313,10 @@
    "symbol": "SHREESIDHI",
    "board": "sme",
    "name": "Shree Siddhivinayak Greentech Industries Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-11-25",
    "close": "2026-11-27",
-   "listingDate": null,
+   "listingDate": "2026-12-02",
    "timetable": {
     "open": "2026-11-25",
     "close": "2026-11-27",
@@ -325,7 +325,6 @@
     "demat": "2026-12-01",
     "listing": "2026-12-02",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -333,7 +332,7 @@
    },
    "priceLow": 130,
    "priceHigh": 142,
-   "issuePrice": null,
+   "issuePrice": 142,
    "lotSize": 1000,
    "lotValue": 142000,
    "sizeCr": 93.66,
