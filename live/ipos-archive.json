@@ -1,9 +1,37 @@
 {
- "updatedAt": "2026-12-02T12:36:30.157Z",
+ "updatedAt": "2026-12-02T18:36:34.707Z",
  "lastPriceSession": "2026-12-02",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
  "ipos": [
+  {
+   "slug": "neochem-bio-solutions",
+   "symbol": "NEOCHEM",
+   "board": "sme",
+   "name": "Neochem Bio Solutions Limited",
+   "status": "listed",
+   "open": "2025-12-02",
+   "close": "2025-12-04",
+   "listingDate": "2025-12-09",
+   "priceLow": 93,
+   "priceHigh": 98,
+   "issuePrice": 98,
+   "lotSize": null,
+   "lotValue": null,
+   "sizeCr": null,
+   "subscription": null,
+   "subscriptionAsOf": null,
+   "listing": {
+    "date": "2025-12-09",
+    "open": 108,
+    "close": 111.8,
+    "source": "NSE end-of-day file for the listing date"
+   },
+   "listingGainPct": 10.2,
+   "lastClose": 99,
+   "lastCloseDate": "2026-12-02",
+   "gainPct": 1
+  },
   {
    "slug": "clear-secured-services",
    "symbol": "CSSL",

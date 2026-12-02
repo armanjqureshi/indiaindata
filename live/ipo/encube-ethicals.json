@@ -3,7 +3,7 @@
  "lotSize": 22,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Offer for Sale aggregating up to Rs. 28,300 million (Including Eligible Employee Reservation portion aggregating up to Rs. 80 million)",
+ "issueSizeText": "Initial Public offer comprising of Offer for Sale aggregating up to Rs. 28,300 million (Including Eligible Employee Reservation portion aggregating up to Rs. 80 million and Anchor allocation portion of 1,28,85,843 Equity Shares)",
  "issueSize": {
   "freshCr": 0,
   "ofsCr": 2830,
@@ -22,9 +22,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ENCUBE.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ENCUBE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ENCUBE.zip"
  },
- "fetchedAt": "2026-12-01T12:35:29.993Z",
+ "fetchedAt": "2026-12-02T18:35:45.070Z",
  "slug": "encube-ethicals",
  "symbol": "ENCUBE",
  "board": "mainboard",
