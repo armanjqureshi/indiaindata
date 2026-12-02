@@ -131,8 +131,8 @@
    "source": "Ministry of Finance provisional data, via Business Today, ANI, Newsbytes and Hindustan Times",
    "xKey": "month",
    "dataKeys": [
-    "2025",
-    "2026"
+    "2026",
+    "2025"
    ],
    "unit": " lakh cr",
    "data": "[{\"month\": \"Jun\", \"2025\": 1.71, \"2026\": 1.95}, {\"month\": \"Jul\", \"2025\": 1.83, \"2026\": 2.11}, {\"month\": \"Aug\", \"2025\": 1.74, \"2026\": 2.0}, {\"month\": \"Sep\", \"2025\": 1.77, \"2026\": 2.04}, {\"month\": \"Oct\", \"2025\": 1.88, \"2026\": 2.31}, {\"month\": \"Nov\", \"2025\": 1.7, \"2026\": 2.17}]"
