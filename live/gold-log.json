@@ -1,8 +1,13 @@
 {
- "runAt": "2026-12-02T04:26:09.296Z",
+ "runAt": "2026-12-02T10:46:15.606Z",
  "notes": [
-  "2026-12-01 am platinum: revised from 47670 to 48340 (previous)",
-  "2026-12-01 pm platinum: revised from 47603 to 49435 (previous)",
+  "2026-12-02 am g999: revised from 124006 to 123996 (today)",
+  "2026-12-02 am g995: revised from 123509 to 123500 (today)",
+  "2026-12-02 am g916: revised from 113589 to 113580 (today)",
+  "2026-12-02 am g750: revised from 93005 to 92997 (today)",
+  "2026-12-02 am g585: revised from 72544 to 72538 (today)",
+  "2026-12-02 am silver: revised from 150616 to 150271 (today)",
+  "2026-12-02 am platinum: revised from 48340 to 48184 (today)",
   "2026-11-04 am g585 = 85521 left out: 0.606 of 999 gold, expected about 0.585"
  ],
  "errors": [],
@@ -10,7 +15,10 @@
  "chartDays": 81,
  "pdfRows": 22,
  "today": {
-  "status": "not published (Rates will be uploaded soon)"
+  "status": "parsed",
+  "date": "2026-12-02",
+  "am": true,
+  "pm": false
  },
  "days": 113,
  "latest": {
