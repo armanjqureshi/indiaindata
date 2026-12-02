@@ -1,0 +1,33 @@
+{
+ "subscription": null,
+ "lotSize": 31,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 6,000 million and Offer for Sale of up to 1,08,37,266 Equity Shares",
+ "issueSize": {
+  "freshCr": 600,
+  "ofsCr": 512.6,
+  "totalCr": 1112.6,
+  "method": "Calculated at ₹473 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "NA",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "ICICI Securities Limited",
+  "Axis Capital Limited",
+  "Citigroup Global Markets India Private Limited",
+  "IIFL Capital Services Limited"
+ ],
+ "registrar": "KFin Technologies Limited",
+ "registrarContact": "Williams R, +91 406716 2222, integris.ipo@kfintech.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_INTEGRIS.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INTEGRIS.zip"
+ },
+ "fetchedAt": "2026-12-02T09:35:30.313Z",
+ "slug": "integris-medtech",
+ "symbol": "INTEGRIS",
+ "board": "mainboard",
+ "name": "Integris Medtech Limited"
+}

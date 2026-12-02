@@ -1,0 +1,31 @@
+{
+ "subscription": null,
+ "lotSize": 23,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 5,500 million (Including Eligible Employee Reservation portion aggregating up to Rs. 20 million)",
+ "issueSize": {
+  "freshCr": 550,
+  "ofsCr": 0,
+  "totalCr": 550,
+  "method": "Calculated at ₹642 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "Rs. 61 per equity share to Eligible Employees",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Anand Rathi Advisors Limited",
+  "Intensive Fiscal Services Private Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 81081 14949, tmctransformers.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_TMCINDIA.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TMCINDIA.zip"
+ },
+ "fetchedAt": "2026-12-02T09:35:30.655Z",
+ "slug": "tmc-transformers-india",
+ "symbol": "TMCINDIA",
+ "board": "mainboard",
+ "name": "TMC Transformers (India) Limited"
+}
