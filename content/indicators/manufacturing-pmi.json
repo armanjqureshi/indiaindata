@@ -3,11 +3,11 @@
   "name": "Manufacturing PMI",
   "category": "growth",
   "unit": "index",
-  "currentValue": "55.1",
-  "previousValue": "52.8",
-  "change": "+2.3",
+  "currentValue": "55.7",
+  "previousValue": "54.7",
+  "change": "+1.0",
   "direction": "up",
-  "asOf": "2026-09-30",
+  "asOf": "2026-11-30",
   "frequency": "Monthly",
   "description": "The Purchasing Managers' Index surveys factory managers on new orders, output, employment and prices. A reading above 50 signals expansion; below 50 signals contraction. It's a private, forward-looking survey, not an official statistic.",
   "source": "HSBC India Manufacturing PMI, compiled by S&P Global",
@@ -17,15 +17,15 @@
   ],
   "chart": {
     "type": "line",
-    "title": "Factory activity hit a seven-month high",
-    "subtitle": "HSBC India Manufacturing PMI (above 50 = expansion)",
-    "source": "HSBC / S&P Global via Upstox, 1 Oct 2026",
+    "title": "Factory activity hit a nine-month high",
+    "subtitle": "HSBC India Manufacturing PMI, 2026 (above 50 = expansion)",
+    "source": "HSBC / S&P Global via Business Standard and Trading Economics, 1 Dec 2026",
     "xKey": "month",
     "dataKeys": [
       "value"
     ],
     "unit": "",
-    "data": "[{\"month\": \"Aug 26\", \"value\": 52.8}, {\"month\": \"Sep 26\", \"value\": 55.1}]"
+    "data": "[{\"month\": \"Jan 26\", \"value\": 55.4}, {\"month\": \"Feb 26\", \"value\": 56.9}, {\"month\": \"Mar 26\", \"value\": 53.9}, {\"month\": \"Apr 26\", \"value\": 54.7}, {\"month\": \"May 26\", \"value\": 55.0}, {\"month\": \"Jun 26\", \"value\": 54.2}, {\"month\": \"Jul 26\", \"value\": 53.5}, {\"month\": \"Aug 26\", \"value\": 52.8}, {\"month\": \"Sep 26\", \"value\": 55.1}, {\"month\": \"Oct 26\", \"value\": 54.7}, {\"month\": \"Nov 26\", \"value\": 55.7}]"
   },
   "verified": true
 }

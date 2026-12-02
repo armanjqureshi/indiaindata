@@ -3,13 +3,13 @@
   "name": "Fiscal Deficit (share of FY27 target)",
   "category": "public-finance",
   "unit": "% of BE",
-  "currentValue": "41.9%",
-  "previousValue": "26.8%",
-  "change": "+15.1pp",
+  "currentValue": "56.3%",
+  "previousValue": "42.1%",
+  "change": "+14.2pp",
   "direction": "up",
-  "asOf": "2026-08-31",
+  "asOf": "2026-10-31",
   "frequency": "Monthly",
-  "description": "The centre's fiscal deficit so far this financial year as a share of the full-year Budget Estimate. By the end of August 2026 the deficit stood at about ₹7.1 lakh crore.",
+  "description": "The centre's fiscal deficit so far this financial year as a share of the full-year Budget Estimate. By the end of October 2026 the deficit stood at ₹9.54 lakh crore, 56.3% of the ₹16.96 lakh crore target, against 52.6% a year earlier.",
   "source": "Controller General of Accounts (CGA)",
   "releaseSchedule": "Released monthly, at the end of the following month.",
   "topics": [
@@ -18,15 +18,15 @@
   ],
   "chart": {
     "type": "bar",
-    "title": "Two-fifths of the full-year target used by August",
-    "subtitle": "Centre’s fiscal deficit, cumulative, % of FY27 Budget Estimate",
-    "source": "CGA data via Daily Excelsior (July) and Deccan Chronicle (August)",
+    "title": "56% of the full-year target used by October",
+    "subtitle": "Centre’s fiscal deficit, cumulative, % of FY27 Budget Estimate (May not shown)",
+    "source": "CGA data via Deccan Herald, Outlook Business, Deccan Chronicle, ThePrint and Zee Business",
     "xKey": "year",
     "dataKeys": [
       "value"
     ],
     "unit": "%",
-    "data": "[{\"year\": \"Apr-Jul\", \"value\": 26.8}, {\"year\": \"Apr-Aug\", \"value\": 41.9}]"
+    "data": "[{\"year\": \"Apr\", \"value\": 21.4}, {\"year\": \"Apr-Jun\", \"value\": 18.2}, {\"year\": \"Apr-Jul\", \"value\": 26.8}, {\"year\": \"Apr-Aug\", \"value\": 41.9}, {\"year\": \"Apr-Sep\", \"value\": 42.1}, {\"year\": \"Apr-Oct\", \"value\": 56.3}]"
   },
   "verified": true
 }

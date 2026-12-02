@@ -1,0 +1,123 @@
+{
+ "id": 148,
+ "slug": "manufacturing-pmi-november-2026",
+ "title": "Factory activity hit a nine-month high in November as price rises slowed",
+ "dek": "The HSBC manufacturing PMI rose to 55.7. Factories raised selling prices at the slowest pace in more than six years, two days before the RBI’s decision.",
+ "heroImage": null,
+ "section": "business",
+ "topics": [
+  "economy"
+ ],
+ "author": "sarah-qureshi",
+ "date": "2026-12-02",
+ "readingTime": 4,
+ "featured": false,
+ "chartOfWeek": false,
+ "draft": false,
+ "seoTitle": "India manufacturing PMI November 2026: 55.7, nine-month high",
+ "seoDescription": "The HSBC India Manufacturing PMI rose to 55.7 in November 2026 from 54.7 in October, the highest since February. New orders, output and hiring grew faster; input cost inflation fell to an 11-month low.",
+ "body": [
+  {
+   "type": "paragraph",
+   "text": "India's manufacturing sector grew at its fastest pace in nine months in November. The HSBC India Manufacturing Purchasing Managers' Index (PMI), compiled by S&P Global from a survey of about 400 factories, rose to 55.7 from 54.7 in October. It was the highest reading since February's 56.9, and a little below the flash estimate of 56.0 published in late November. A reading above 50 means conditions improved from the month before."
+  },
+  {
+   "type": "keypoints",
+   "title": "Key numbers",
+   "items": [
+    "PMI: 55.7 in November, up from 54.7 in October and the highest since February.",
+    "New orders grew at the fastest pace since February; output at the fastest in six months.",
+    "Hiring rose at the fastest pace since April.",
+    "Input cost inflation fell to an 11-month low; selling prices rose at the slowest pace in more than six years."
+   ]
+  },
+  {
+   "type": "chart",
+   "chartIndex": 0
+  },
+  {
+   "type": "heading",
+   "text": "Orders, output and jobs all picked up"
+  },
+  {
+   "type": "paragraph",
+   "text": "Total new orders rose at the fastest rate since February, with firms reporting more demand for aluminium, electronic components, pharmaceuticals, plastics and power transmission equipment, Business Standard reported. Output grew at its fastest in six months. Export orders still rose, though more slowly than in October, with new business from Bangladesh, Nepal, South Africa, Sri Lanka, the UAE, the UK and the US."
+  },
+  {
+   "type": "paragraph",
+   "text": "Factories also hired faster, at the quickest rate since April, and bought more inputs than at any time since May. Stocks of finished goods rose for a fifth month, at the second-fastest pace in nearly 12 years. Consumer and capital goods makers grew faster; intermediate goods makers more slowly."
+  },
+  {
+   "type": "heading",
+   "text": "Prices are the bigger news"
+  },
+  {
+   "type": "paragraph",
+   "text": "Only about 2% of firms reported higher input costs in November, Business Standard reported, and the input price index fell to its lowest since December 2025. On the selling side, 5% of firms raised prices and 3% cut them, the slowest rise in factory charges in more than six years."
+  },
+  {
+   "type": "paragraph",
+   "text": "That matters this week. The RBI's Monetary Policy Committee announces its decision on 4 December with retail inflation at 6.09% in October, above its 6% upper limit, mostly because of food. A survey showing that factory costs and prices are barely rising is evidence that price pressure has not spread across manufactured goods. It is a survey, though, not a price index: it records how many firms say prices rose, not by how much. For the full set of numbers going into the meeting, see [what the RBI's 4 December decision means for your EMI and FD](/article/rbi-december-2026-emi-fd)."
+  },
+  {
+   "type": "chart",
+   "chartIndex": 1
+  },
+  {
+   "type": "heading",
+   "text": "The year so far"
+  },
+  {
+   "type": "paragraph",
+   "text": "The index has stayed above 50 all year, but 2026 has been slower than 2025, when it was above 56 for most months. It fell to 53.9 in March amid the Gulf conflict, recovered to 55.0 in May on precautionary stockpiling, slid to a low of 52.8 in August, and has climbed since."
+  },
+  {
+   "type": "faq",
+   "title": "Questions",
+   "items": [
+    {
+     "q": "What is India's manufacturing PMI for November 2026?",
+     "a": "55.7, up from 54.7 in October, according to the HSBC India Manufacturing PMI compiled by S&P Global and released on 1 December 2026. It is a nine-month high."
+    },
+    {
+     "q": "What does a PMI above 50 mean?",
+     "a": "A reading above 50 means more firms reported improvement than deterioration compared with the previous month, so the sector expanded. Below 50 means it contracted."
+    },
+    {
+     "q": "Is the PMI the same as industrial production?",
+     "a": "No. The PMI is a monthly survey of purchasing managers on orders, output, jobs, stocks and prices. The Index of Industrial Production, from MoSPI, measures the volume of output and is released about six weeks after the month ends."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Sources: HSBC India Manufacturing PMI, compiled by S&P Global, November 2026 (released 1 December 2026), as reported by Business Standard, Free Press Journal and Piq; earlier 2026 readings from S&P Global releases and Trading Economics, with June to October as listed by Business Standard. October CPI from MoSPI."
+  }
+ ],
+ "charts": [
+  {
+   "type": "line",
+   "title": "Factory growth at a nine-month high",
+   "subtitle": "HSBC India Manufacturing PMI, 2026 (above 50 = expansion)",
+   "source": "HSBC / S&P Global, via Business Standard and Trading Economics",
+   "xKey": "month",
+   "dataKeys": [
+    "PMI"
+   ],
+   "unit": "",
+   "data": "[{\"month\": \"Jan\", \"PMI\": 55.4}, {\"month\": \"Feb\", \"PMI\": 56.9}, {\"month\": \"Mar\", \"PMI\": 53.9}, {\"month\": \"Apr\", \"PMI\": 54.7}, {\"month\": \"May\", \"PMI\": 55.0}, {\"month\": \"Jun\", \"PMI\": 54.2}, {\"month\": \"Jul\", \"PMI\": 53.5}, {\"month\": \"Aug\", \"PMI\": 52.8}, {\"month\": \"Sep\", \"PMI\": 55.1}, {\"month\": \"Oct\", \"PMI\": 54.7}, {\"month\": \"Nov\", \"PMI\": 55.7}]"
+  },
+  {
+   "type": "bar",
+   "title": "Few factories are raising prices",
+   "subtitle": "Share of surveyed firms reporting a change in selling prices, November 2026, %",
+   "source": "HSBC / S&P Global, via Business Standard",
+   "xKey": "answer",
+   "dataKeys": [
+    "Share of firms"
+   ],
+   "unit": "%",
+   "data": "[{\"answer\": \"Raised prices\", \"Share of firms\": 5}, {\"answer\": \"Cut prices\", \"Share of firms\": 3}]"
+  }
+ ]
+}

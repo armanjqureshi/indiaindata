@@ -1,0 +1,135 @@
+{
+ "id": 149,
+ "slug": "upi-november-2026",
+ "title": "UPI handled a record 824 million payments a day in November",
+ "dek": "The monthly total, 24.72 billion, was below October’s only because November has 30 days. The average payment shrank to ₹1,259.",
+ "heroImage": null,
+ "section": "business",
+ "topics": [
+  "economy",
+  "society"
+ ],
+ "author": "sarah-qureshi",
+ "date": "2026-12-02",
+ "readingTime": 4,
+ "featured": false,
+ "chartOfWeek": false,
+ "draft": false,
+ "seoTitle": "UPI transactions November 2026: 24.72 billion, ₹31.13 lakh crore, record daily average",
+ "seoDescription": "UPI processed 24.72 billion transactions worth ₹31.13 lakh crore in November 2026, up 21% in number and 18% in value. Daily payments hit a record 824 million. Monthly and daily data.",
+ "body": [
+  {
+   "type": "paragraph",
+   "text": "The Unified Payments Interface (UPI) processed 24.72 billion payments worth ₹31.13 lakh crore in November 2026, according to data the National Payments Corporation of India (NPCI) released on 1 December. That is 21% more payments and 18% more money than in November 2025."
+  },
+  {
+   "type": "paragraph",
+   "text": "The monthly total was lower than [October's record 25.47 billion](/article/upi-record-october-2026), but only because November has one day fewer. Per day, November was UPI's busiest month: 824 million payments, against 822 million in October."
+  },
+  {
+   "type": "keypoints",
+   "title": "Key numbers",
+   "items": [
+    "24.72 billion payments in November, up 21% from 20.47 billion a year earlier.",
+    "₹31.13 lakh crore moved, up 18% from ₹26.32 lakh crore.",
+    "Daily average: a record 824 million payments worth ₹1.04 lakh crore.",
+    "Average payment: about ₹1,259, down from ₹1,286 a year earlier."
+   ]
+  },
+  {
+   "type": "chart",
+   "chartIndex": 0
+  },
+  {
+   "type": "heading",
+   "text": "About 9,500 payments a second"
+  },
+  {
+   "type": "paragraph",
+   "text": "Spread evenly over the month, 824 million payments a day is about 5.7 lakh a minute, or 9,500 every second. The daily average has risen in every month this year: from 700 million in January to 791 million in August and above 800 million from September. Twelve months ago it was 682 million."
+  },
+  {
+   "type": "chart",
+   "chartIndex": 1
+  },
+  {
+   "type": "heading",
+   "text": "Smaller payments, more of them"
+  },
+  {
+   "type": "paragraph",
+   "text": "The number of payments grew faster than their value, so the average payment shrank, to about ₹1,259 from ₹1,286 a year earlier. That fits UPI's growing use for small everyday purchases at shops and kiosks, not just transfers between people. The RBI's payment systems report for the half-year to June 2026 put UPI at 86.7% of India's digital payments by number but 9.6% by value, Business Today noted; large payments still go through bank transfer systems such as RTGS and NEFT."
+  },
+  {
+   "type": "table",
+   "caption": "NPCI monthly data. Daily average is the monthly total divided by days in the month. Average payment is value divided by number.",
+   "columns": [
+    "",
+    "November 2025",
+    "October 2026",
+    "November 2026"
+   ],
+   "rows": "Payments | 20.47 billion | 25.47 billion | 24.72 billion\nValue | ₹26.32 lakh crore | ₹31.53 lakh crore | ₹31.13 lakh crore\nPayments a day | 682 million | 822 million | 824 million\nValue a day | ₹87,721 crore | ₹1,01,707 crore | ₹1,03,764 crore\nAverage payment | ₹1,286 | ₹1,238 | ₹1,259"
+  },
+  {
+   "type": "heading",
+   "text": "Two apps, three-quarters of the market"
+  },
+  {
+   "type": "paragraph",
+   "text": "NPCI has not yet published app-wise figures for October or November. In September, PhonePe handled 45.6% of UPI payments by number, Google Pay 32.2% and Paytm 8.1%. NPCI deferred a plan to charge a merchant discount rate on some UPI payments, originally due from 15 October, until after the festival season, and has not set a new date. December's figures are due on 1 January."
+  },
+  {
+   "type": "faq",
+   "title": "Questions",
+   "items": [
+    {
+     "q": "How many UPI transactions were there in November 2026?",
+     "a": "24.72 billion, worth ₹31.13 lakh crore, according to NPCI. That is 21% more transactions and 18% more value than in November 2025."
+    },
+    {
+     "q": "What is UPI's daily transaction record?",
+     "a": "In November 2026 UPI averaged 824 million transactions a day, the highest monthly daily average so far, just above October 2026's 822 million."
+    },
+    {
+     "q": "Why were November's UPI transactions lower than October's?",
+     "a": "November has 30 days and October 31. Per day, November's volume was higher."
+    },
+    {
+     "q": "What is the average UPI transaction size?",
+     "a": "About ₹1,259 in November 2026, down from about ₹1,286 in November 2025."
+    }
+   ]
+  },
+  {
+   "type": "paragraph",
+   "text": "Sources: NPCI UPI product statistics for November 2026 (released 1 December 2026), as reported by Business Today, Punekar News and IANS; November 2025 from NPCI via Business Standard and All India Radio; October 2025 to October 2026 monthly volumes as used in our [October UPI article](/article/upi-record-october-2026); app shares and RBI payment-system shares as reported by Business Today. Daily averages for earlier months and average payment size are India in Data calculations."
+  }
+ ],
+ "charts": [
+  {
+   "type": "bar",
+   "title": "UPI payments by month",
+   "subtitle": "Billion payments a month, October 2025 to November 2026",
+   "source": "NPCI; November 2026 via Business Today and IANS; earlier months as compiled for our October UPI article",
+   "xKey": "month",
+   "dataKeys": [
+    "Payments"
+   ],
+   "unit": "bn",
+   "data": "[{\"month\": \"Oct 25\", \"Payments\": 20.7}, {\"month\": \"Nov 25\", \"Payments\": 20.47}, {\"month\": \"Dec 25\", \"Payments\": 21.63}, {\"month\": \"Jan 26\", \"Payments\": 21.7}, {\"month\": \"Feb 26\", \"Payments\": 20.39}, {\"month\": \"Mar 26\", \"Payments\": 22.64}, {\"month\": \"Apr 26\", \"Payments\": 22.35}, {\"month\": \"May 26\", \"Payments\": 23.2}, {\"month\": \"Jun 26\", \"Payments\": 22.72}, {\"month\": \"Jul 26\", \"Payments\": 23.66}, {\"month\": \"Aug 26\", \"Payments\": 24.51}, {\"month\": \"Sep 26\", \"Payments\": 24.07}, {\"month\": \"Oct 26\", \"Payments\": 25.47}, {\"month\": \"Nov 26\", \"Payments\": 24.72}]"
+  },
+  {
+   "type": "line",
+   "title": "Per day, November was the busiest month yet",
+   "subtitle": "Average UPI payments a day, million",
+   "source": "India in Data calculation from NPCI monthly totals",
+   "xKey": "month",
+   "dataKeys": [
+    "Per day"
+   ],
+   "unit": "m",
+   "data": "[{\"month\": \"Oct 25\", \"Per day\": 668}, {\"month\": \"Nov 25\", \"Per day\": 682}, {\"month\": \"Dec 25\", \"Per day\": 698}, {\"month\": \"Jan 26\", \"Per day\": 700}, {\"month\": \"Feb 26\", \"Per day\": 728}, {\"month\": \"Mar 26\", \"Per day\": 730}, {\"month\": \"Apr 26\", \"Per day\": 745}, {\"month\": \"May 26\", \"Per day\": 748}, {\"month\": \"Jun 26\", \"Per day\": 757}, {\"month\": \"Jul 26\", \"Per day\": 763}, {\"month\": \"Aug 26\", \"Per day\": 791}, {\"month\": \"Sep 26\", \"Per day\": 802}, {\"month\": \"Oct 26\", \"Per day\": 822}, {\"month\": \"Nov 26\", \"Per day\": 824}]"
+  }
+ ]
+}
