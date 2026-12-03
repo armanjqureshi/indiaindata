@@ -1,0 +1,31 @@
+{
+ "subscription": null,
+ "lotSize": 98,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue aggregating upto 65,00,000 Equity Shares and Offer for sale aggregating up to 1,20,00,000 Equity Shares",
+ "issueSize": {
+  "freshCr": 98.8,
+  "ofsCr": 182.4,
+  "totalCr": 281.2,
+  "method": "Calculated at ₹152 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "NA",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Monarch Networth Capital Limited",
+  "Nirbhay Capital Services Private Limited"
+ ],
+ "registrar": "KFin Technologies Limited",
+ "registrarContact": "Williams R, Tel: +91 40 6716 2222/180 0309 4001, gvfl.ipo@kfintech.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_GUJVICTORY.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_GUJVICTORY.zip"
+ },
+ "fetchedAt": "2026-12-03T09:31:08.138Z",
+ "slug": "gujarat-victory-forgings",
+ "symbol": "GUJVICTORY",
+ "board": "mainboard",
+ "name": "Gujarat Victory Forgings Limited"
+}
