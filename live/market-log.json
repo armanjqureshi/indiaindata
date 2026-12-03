@@ -1,9 +1,22 @@
 {
- "runAt": "2026-12-02T13:40:31.927Z",
+ "runAt": "2026-12-03T13:40:35.138Z",
  "accepted": [
-  "dii-net = 2268.03 (2026-12-02)",
-  "fii-net = 1288.4 (2026-12-02)"
+  "nifty-50 = 25648.5 (2026-12-03)",
+  "nifty-bank = 63275.7 (2026-12-03)",
+  "nifty-it = 32296.95 (2026-12-03)",
+  "nifty-midcap-150 = 22725.3 (2026-12-03)",
+  "nifty-smallcap-250 = 18051.1 (2026-12-03)",
+  "sensex = 83367.37 (2026-12-03)",
+  "gold-ibja = 124933 (2026-12-02)",
+  "silver-ibja = 152062 (2026-12-02)",
+  "brent-spot = 98.28 (2026-12-01)",
+  "fpi-equity-mtd = 12285.13 (2026-12-03)"
  ],
  "skipped": [],
- "errors": []
+ "errors": [
+  "holiday calendar: NSE HTTP 403 for /api/holiday-master?type=trading",
+  "india-vix: continuity check failed (source prev 16.09, stored 16.1 on 2026-12-02)",
+  "FBIL reference rates: NSE HTTP 403 for /api/NextApi/apiClient?functionName=getReferenceRates&&type=null&&flag=CUR",
+  "FII/DII: NSE HTTP 403 for /api/fiidiiTradeReact"
+ ]
 }
