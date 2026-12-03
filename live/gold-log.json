@@ -1,13 +1,6 @@
 {
- "runAt": "2026-12-02T11:54:48.498Z",
+ "runAt": "2026-12-03T08:59:38.629Z",
  "notes": [
-  "2026-12-02 pm g999: revised from 125271 to 124933 (chart)",
-  "2026-12-02 pm g916: revised from 114748 to 114439 (chart)",
-  "2026-12-02 pm silver: revised from 153350 to 152062 (chart)",
-  "2026-12-02 pm g995: revised from 124769 to 124433 (pdf)",
-  "2026-12-02 pm g750: revised from 93953 to 93700 (pdf)",
-  "2026-12-02 pm g585: revised from 73284 to 73086 (pdf)",
-  "2026-12-02 pm platinum: revised from 49435 to 46887 (today)",
   "2026-11-04 am g585 = 85521 left out: 0.606 of 999 gold, expected about 0.585"
  ],
  "errors": [],
@@ -16,14 +9,14 @@
  "pdfRows": 21,
  "today": {
   "status": "parsed",
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "am": true,
-  "pm": true
+  "pm": false
  },
- "days": 113,
+ "days": 114,
  "latest": {
-  "d": "2026-12-02",
-  "session": "pm"
+  "d": "2026-12-03",
+  "session": "am"
  },
  "changed": true
 }
