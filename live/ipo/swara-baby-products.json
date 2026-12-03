@@ -14,46 +14,46 @@
     "key": "nii",
     "label": "NII",
     "offered": 11410715,
-    "bid": 606015,
+    "bid": 617085,
     "times": 0.05
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 7607144,
-    "bid": 237195,
+    "bid": 246375,
     "times": 0.03
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 3803571,
-    "bid": 368820,
+    "bid": 370710,
     "times": 0.1
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 26625000,
-    "bid": 3984120,
+    "bid": 3994380,
     "times": 0.15
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 131578,
-    "bid": 123660,
-    "times": 0.94
+    "bid": 125550,
+    "times": 0.95
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 53381578,
-    "bid": 11065410,
+    "bid": 11088630,
     "times": 0.21
    }
   ],
-  "asOf": "03-Dec-2026 14:57:00",
+  "asOf": "03-Dec-2026 15:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 135,
@@ -80,7 +80,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SWARA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SWARA.zip"
  },
- "fetchedAt": "2026-12-03T09:31:16.347Z",
+ "fetchedAt": "2026-12-03T09:35:57.562Z",
  "slug": "swara-baby-products",
  "symbol": "SWARA",
  "board": "mainboard",

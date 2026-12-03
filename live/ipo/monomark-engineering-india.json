@@ -1,6 +1,6 @@
 {
  "subscription": {
-  "total": 27.09,
+  "total": 27.27,
   "totalMethod": "NSE",
   "categories": [
    {
@@ -14,39 +14,39 @@
     "key": "nii",
     "label": "NII",
     "offered": 4060800,
-    "bid": 243423900,
-    "times": 59.94
+    "bid": 245066175,
+    "times": 60.35
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 2707200,
-    "bid": 151541775,
-    "times": 55.98
+    "bid": 152608050,
+    "times": 56.37
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 1353600,
-    "bid": 91882125,
-    "times": 67.88
+    "bid": 92458125,
+    "times": 68.31
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 9454500,
-    "bid": 264124800,
-    "times": 27.94
+    "bid": 265792725,
+    "times": 28.11
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 18909900,
-    "bid": 512357850,
-    "times": 27.09
+    "bid": 515668050,
+    "times": 27.27
    }
   ],
-  "asOf": "03-Dec-2026 14:57:00",
+  "asOf": "03-Dec-2026 15:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 225,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MONOMARK.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MONOMARK.zip"
  },
- "fetchedAt": "2026-12-03T09:31:15.938Z",
+ "fetchedAt": "2026-12-03T09:35:57.181Z",
  "slug": "monomark-engineering-india",
  "symbol": "MONOMARK",
  "board": "mainboard",
