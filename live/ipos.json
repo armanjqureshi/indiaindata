@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T18:36:34.702Z",
+ "updatedAt": "2026-12-03T00:36:56.650Z",
  "lastPriceSession": "2026-12-02",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -351,10 +351,10 @@
    "symbol": "FOODLINK",
    "board": "mainboard",
    "name": "Foodlink F&B Holdings (India) Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-11-26",
    "close": "2026-11-30",
-   "listingDate": null,
+   "listingDate": "2026-12-03",
    "timetable": {
     "open": "2026-11-26",
     "close": "2026-11-30",
@@ -363,7 +363,6 @@
     "demat": "2026-12-02",
     "listing": "2026-12-03",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -371,7 +370,7 @@
    },
    "priceLow": 181,
    "priceHigh": 191,
-   "issuePrice": null,
+   "issuePrice": 191,
    "lotSize": 78,
    "lotValue": 14898,
    "sizeCr": 360.76,
