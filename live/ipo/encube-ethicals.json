@@ -1,5 +1,61 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.22,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 9030401,
+    "bid": 3872,
+    "times": 0
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 6772800,
+    "bid": 3450018,
+    "times": 0.51
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 4515200,
+    "bid": 2077966,
+    "times": 0.46
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 2257600,
+    "bid": 1372052,
+    "times": 0.61
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 15803200,
+    "bid": 3601774,
+    "times": 0.23
+   },
+   {
+    "key": "employee",
+    "label": "Employees",
+    "offered": 141341,
+    "bid": 42790,
+    "times": 0.3
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 31747742,
+    "bid": 7098454,
+    "times": 0.22
+   }
+  ],
+  "asOf": "03-Dec-2026 12:00:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 22,
  "faceValue": null,
  "issueType": "Book Building",
@@ -25,7 +81,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ENCUBE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ENCUBE.zip"
  },
- "fetchedAt": "2026-12-02T18:35:45.070Z",
+ "fetchedAt": "2026-12-03T06:35:51.914Z",
  "slug": "encube-ethicals",
  "symbol": "ENCUBE",
  "board": "mainboard",
