@@ -35,18 +35,18 @@
     "key": "retail",
     "label": "Retail",
     "offered": 9454500,
-    "bid": 825810525,
+    "bid": 825810750,
     "times": 87.35
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 18909900,
-    "bid": 2644058025,
+    "bid": 2644058250,
     "times": 139.82
    }
   ],
-  "asOf": "04-Dec-2026 18:00:00",
+  "asOf": "04-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 225,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MONOMARK.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MONOMARK.zip"
  },
- "fetchedAt": "2026-12-04T12:35:49.782Z",
+ "fetchedAt": "2026-12-04T15:36:15.690Z",
  "slug": "monomark-engineering-india",
  "symbol": "MONOMARK",
  "board": "mainboard",
