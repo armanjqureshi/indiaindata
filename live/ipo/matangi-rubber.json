@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 172.1,
+  "total": 218.26,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 1455395,
-    "bid": 127002426,
-    "times": 87.26
+    "bid": 241869396,
+    "times": 166.19
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 1091550,
-    "bid": 505606416,
-    "times": 463.2
+    "bid": 575413389,
+    "times": 527.15
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 727700,
-    "bid": 384032007,
-    "times": 527.73
+    "bid": 434717163,
+    "times": 597.39
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 363850,
-    "bid": 121574409,
-    "times": 334.13
+    "bid": 140696226,
+    "times": 386.69
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 2546946,
-    "bid": 244041177,
-    "times": 95.82
+    "bid": 294501786,
+    "times": 115.63
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 5093891,
-    "bid": 876650019,
-    "times": 172.1
+    "bid": 1111784571,
+    "times": 218.26
    }
   ],
-  "asOf": "03-Dec-2026 15:00:00",
+  "asOf": "03-Dec-2026 18:57:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 87,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MATANGI.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MATANGI.zip"
  },
- "fetchedAt": "2026-12-03T09:36:02.650Z",
+ "fetchedAt": "2026-12-04T12:35:50.719Z",
  "slug": "matangi-rubber",
  "symbol": "MATANGI",
  "board": "mainboard",

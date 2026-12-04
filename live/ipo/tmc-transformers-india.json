@@ -1,9 +1,65 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.14,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 2690670,
+    "bid": 0,
+    "times": 0
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 1345335,
+    "bid": 143060,
+    "times": 0.11
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 896890,
+    "bid": 77510,
+    "times": 0.09
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 448445,
+    "bid": 65550,
+    "times": 0.15
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 896890,
+    "bid": 514717,
+    "times": 0.57
+   },
+   {
+    "key": "employee",
+    "label": "Employees",
+    "offered": 36363,
+    "bid": 33281,
+    "times": 0.92
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 4969258,
+    "bid": 691058,
+    "times": 0.14
+   }
+  ],
+  "asOf": "04-Dec-2026 17:00:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 23,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 5,500 million (Including Eligible Employee Reservation portion aggregating up to Rs. 20 million)",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 5,500 million (Including Eligible Employee Reservation portion aggregating up to Rs. 20 million and Anchor allocation portion of 38,41,122 Equity Shares)",
  "issueSize": {
   "freshCr": 550,
   "ofsCr": 0,
@@ -21,9 +77,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_TMCINDIA.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_TMCINDIA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TMCINDIA.zip"
  },
- "fetchedAt": "2026-12-02T09:35:30.655Z",
+ "fetchedAt": "2026-12-04T12:35:42.681Z",
  "slug": "tmc-transformers-india",
  "symbol": "TMCINDIA",
  "board": "mainboard",

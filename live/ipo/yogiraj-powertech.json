@@ -1,0 +1,29 @@
+{
+ "subscription": null,
+ "lotSize": 1600,
+ "faceValue": 0.1,
+ "issueType": "Fixed Price",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue of up to 65,10,400 Equity Shares (Including Market Maker portion of 3,34,400 Equity Shares)",
+ "issueSize": {
+  "freshCr": 52.73,
+  "ofsCr": 0,
+  "totalCr": 52.73,
+  "method": "Calculated at ₹81 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": null,
+ "leadManagers": [
+  "Finshore Management Services Limited"
+ ],
+ "registrar": "Integrated Registry Management Services Private Limited",
+ "registrarContact": "Mr. S Giridhar, 080-23460815/816/817/818, smeipo@integratedindia.in",
+ "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
+ "documents": {
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_YOGIRAJ.zip"
+ },
+ "fetchedAt": "2026-12-04T12:35:36.947Z",
+ "slug": "yogiraj-powertech",
+ "symbol": "YOGIRAJ",
+ "board": "sme",
+ "name": "Yogiraj Powertech Limited"
+}

@@ -1,0 +1,35 @@
+{
+ "subscription": {
+  "total": 0.24,
+  "totalMethod": "NSE",
+  "categories": [],
+  "asOf": "04-Dec-2026 17:00:00",
+  "scope": "NSE and BSE combined"
+ },
+ "lotSize": 1200,
+ "faceValue": 0.1,
+ "issueType": "Fixed Price",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue of up to 14,50,800 Equity Shares (Including Market maker portion of 73,200 Equity shares)",
+ "issueSize": {
+  "freshCr": 16.54,
+  "ofsCr": 0,
+  "totalCr": 16.54,
+  "method": "Calculated at ₹114 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": null,
+ "leadManagers": [
+  "Credora Partners Private Limited"
+ ],
+ "registrar": "Mas Services Limited",
+ "registrarContact": "N.C. Pal, 011-26387281-83, 011-41320335 , info@masserv.com, investor@masserv.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
+ "documents": {
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SBTAPES.zip"
+ },
+ "fetchedAt": "2026-12-04T12:35:48.966Z",
+ "slug": "shree-balajee-tapes-and-packaging",
+ "symbol": "SBTAPES",
+ "board": "sme",
+ "name": "Shree Balajee Tapes and Packaging Limited"
+}

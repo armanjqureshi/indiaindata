@@ -1,9 +1,85 @@
 {
- "updatedAt": "2026-12-03T09:36:56.836Z",
- "lastPriceSession": "2026-12-02",
+ "updatedAt": "2026-12-04T12:36:30.524Z",
+ "lastPriceSession": "2026-12-04",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
  "ipos": [
+  {
+   "slug": "mehta-hitech-industries",
+   "symbol": "MEHTAHITEC",
+   "board": "mainboard",
+   "name": "Mehta Hitech Industries Limited",
+   "status": "upcoming",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listingDate": null,
+   "timetable": {
+    "open": "2026-12-08",
+    "close": "2026-12-10",
+    "allotment": "2026-12-11",
+    "refunds": "2026-12-14",
+    "demat": "2026-12-14",
+    "listing": "2026-12-15",
+    "expected": {
+     "listing": true,
+     "demat": true,
+     "refunds": true,
+     "allotment": true
+    }
+   },
+   "priceLow": 225,
+   "priceHigh": 240,
+   "issuePrice": null,
+   "lotSize": 60,
+   "lotValue": 14400,
+   "sizeCr": 153.5,
+   "subscription": null,
+   "subscriptionAsOf": null,
+   "listing": null,
+   "listingGainPct": null,
+   "lastClose": null,
+   "lastCloseDate": null,
+   "gainPct": null,
+   "hasDetail": true
+  },
+  {
+   "slug": "milestone-gears",
+   "symbol": "MILEGEARS",
+   "board": "mainboard",
+   "name": "Milestone Gears Limited",
+   "status": "upcoming",
+   "open": "2026-12-08",
+   "close": "2026-12-10",
+   "listingDate": null,
+   "timetable": {
+    "open": "2026-12-08",
+    "close": "2026-12-10",
+    "allotment": "2026-12-11",
+    "refunds": "2026-12-14",
+    "demat": "2026-12-14",
+    "listing": "2026-12-15",
+    "expected": {
+     "listing": true,
+     "demat": true,
+     "refunds": true,
+     "allotment": true
+    }
+   },
+   "priceLow": 211,
+   "priceHigh": 222,
+   "issuePrice": null,
+   "lotSize": 67,
+   "lotValue": 14874,
+   "sizeCr": 975,
+   "subscription": null,
+   "subscriptionAsOf": null,
+   "listing": null,
+   "listingGainPct": null,
+   "lastClose": null,
+   "lastCloseDate": null,
+   "gainPct": null,
+   "hasDetail": true
+  },
   {
    "slug": "gujarat-victory-forgings",
    "symbol": "GUJVICTORY",
@@ -81,11 +157,49 @@
    "hasDetail": true
   },
   {
+   "slug": "yogiraj-powertech",
+   "symbol": "YOGIRAJ",
+   "board": "sme",
+   "name": "Yogiraj Powertech Limited",
+   "status": "upcoming",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "listingDate": null,
+   "timetable": {
+    "open": "2026-12-07",
+    "close": "2026-12-09",
+    "allotment": "2026-12-10",
+    "refunds": "2026-12-11",
+    "demat": "2026-12-11",
+    "listing": "2026-12-14",
+    "expected": {
+     "listing": true,
+     "demat": true,
+     "refunds": true,
+     "allotment": true
+    }
+   },
+   "priceLow": 81,
+   "priceHigh": 81,
+   "issuePrice": 81,
+   "lotSize": 1600,
+   "lotValue": 129600,
+   "sizeCr": 52.73,
+   "subscription": null,
+   "subscriptionAsOf": null,
+   "listing": null,
+   "listingGainPct": null,
+   "lastClose": null,
+   "lastCloseDate": null,
+   "gainPct": null,
+   "hasDetail": true
+  },
+  {
    "slug": "integris-medtech",
    "symbol": "INTEGRIS",
    "board": "mainboard",
    "name": "Integris Medtech Limited",
-   "status": "upcoming",
+   "status": "open",
    "open": "2026-12-04",
    "close": "2026-12-08",
    "listingDate": null,
@@ -109,8 +223,46 @@
    "lotSize": 31,
    "lotValue": 14663,
    "sizeCr": 1112.6,
-   "subscription": null,
-   "subscriptionAsOf": null,
+   "subscription": 0.08,
+   "subscriptionAsOf": "04-Dec-2026 17:00:00",
+   "listing": null,
+   "listingGainPct": null,
+   "lastClose": null,
+   "lastCloseDate": null,
+   "gainPct": null,
+   "hasDetail": true
+  },
+  {
+   "slug": "shree-balajee-tapes-and-packaging",
+   "symbol": "SBTAPES",
+   "board": "sme",
+   "name": "Shree Balajee Tapes and Packaging Limited",
+   "status": "open",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listingDate": null,
+   "timetable": {
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "allotment": "2026-12-09",
+    "refunds": "2026-12-10",
+    "demat": "2026-12-10",
+    "listing": "2026-12-11",
+    "expected": {
+     "listing": true,
+     "demat": true,
+     "refunds": true,
+     "allotment": true
+    }
+   },
+   "priceLow": 114,
+   "priceHigh": 114,
+   "issuePrice": 114,
+   "lotSize": 1200,
+   "lotValue": 136800,
+   "sizeCr": 16.54,
+   "subscription": 0.24,
+   "subscriptionAsOf": "04-Dec-2026 17:00:00",
    "listing": null,
    "listingGainPct": null,
    "lastClose": null,
@@ -123,7 +275,7 @@
    "symbol": "TMCINDIA",
    "board": "mainboard",
    "name": "TMC Transformers (India) Limited",
-   "status": "upcoming",
+   "status": "open",
    "open": "2026-12-04",
    "close": "2026-12-08",
    "listingDate": null,
@@ -147,8 +299,8 @@
    "lotSize": 23,
    "lotValue": 14766,
    "sizeCr": 550,
-   "subscription": null,
-   "subscriptionAsOf": null,
+   "subscription": 0.14,
+   "subscriptionAsOf": "04-Dec-2026 17:00:00",
    "listing": null,
    "listingGainPct": null,
    "lastClose": null,
@@ -161,7 +313,7 @@
    "symbol": "TRAVELPLUS",
    "board": "mainboard",
    "name": "Travelstack Tech Limited",
-   "status": "upcoming",
+   "status": "open",
    "open": "2026-12-04",
    "close": "2026-12-08",
    "listingDate": null,
@@ -185,8 +337,8 @@
    "lotSize": 85,
    "lotValue": 14875,
    "sizeCr": 662.65,
-   "subscription": null,
-   "subscriptionAsOf": null,
+   "subscription": 0.15,
+   "subscriptionAsOf": "04-Dec-2026 17:00:00",
    "listing": null,
    "listingGainPct": null,
    "lastClose": null,
@@ -223,8 +375,8 @@
    "lotSize": 22,
    "lotValue": 14454,
    "sizeCr": 2830,
-   "subscription": 0.58,
-   "subscriptionAsOf": "03-Dec-2026 15:00:00",
+   "subscription": 2.23,
+   "subscriptionAsOf": "04-Dec-2026 17:00:00",
    "listing": null,
    "listingGainPct": null,
    "lastClose": null,
@@ -261,8 +413,8 @@
    "lotSize": 225,
    "lotValue": 14625,
    "sizeCr": 175.5,
-   "subscription": 27.27,
-   "subscriptionAsOf": "03-Dec-2026 15:00:00",
+   "subscription": 139.82,
+   "subscriptionAsOf": "04-Dec-2026 18:00:00",
    "listing": null,
    "listingGainPct": null,
    "lastClose": null,
@@ -299,8 +451,8 @@
    "lotSize": 135,
    "lotValue": 14985,
    "sizeCr": 800,
-   "subscription": 0.21,
-   "subscriptionAsOf": "03-Dec-2026 15:00:00",
+   "subscription": 0.66,
+   "subscriptionAsOf": "04-Dec-2026 18:00:00",
    "listing": null,
    "listingGainPct": null,
    "lastClose": null,
@@ -313,7 +465,7 @@
    "symbol": "AJPACK",
    "board": "sme",
    "name": "A J Packaging Limited",
-   "status": "open",
+   "status": "closed",
    "open": "2026-12-01",
    "close": "2026-12-03",
    "listingDate": null,
@@ -337,8 +489,8 @@
    "lotSize": 800,
    "lotValue": 144000,
    "sizeCr": 54,
-   "subscription": 20.17,
-   "subscriptionAsOf": "03-Dec-2026 15:00:00",
+   "subscription": 26.71,
+   "subscriptionAsOf": "03-Dec-2026 18:57:00",
    "listing": null,
    "listingGainPct": null,
    "lastClose": null,
@@ -351,7 +503,7 @@
    "symbol": "MATANGI",
    "board": "mainboard",
    "name": "Matangi Rubber Limited",
-   "status": "open",
+   "status": "closed",
    "open": "2026-12-01",
    "close": "2026-12-03",
    "listingDate": null,
@@ -375,8 +527,8 @@
    "lotSize": 87,
    "lotValue": 14964,
    "sizeCr": 125.16,
-   "subscription": 172.1,
-   "subscriptionAsOf": "03-Dec-2026 15:00:00",
+   "subscription": 218.26,
+   "subscriptionAsOf": "03-Dec-2026 18:57:00",
    "listing": null,
    "listingGainPct": null,
    "lastClose": null,
@@ -389,10 +541,10 @@
    "symbol": "AIRPRO",
    "board": "sme",
    "name": "Airpro Technology India Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-11-27",
    "close": "2026-12-01",
-   "listingDate": null,
+   "listingDate": "2026-12-04",
    "timetable": {
     "open": "2026-11-27",
     "close": "2026-12-01",
@@ -401,7 +553,6 @@
     "demat": "2026-12-03",
     "listing": "2026-12-04",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -409,17 +560,22 @@
    },
    "priceLow": 99,
    "priceHigh": 99,
-   "issuePrice": null,
+   "issuePrice": 99,
    "lotSize": 1200,
    "lotValue": 118800,
    "sizeCr": 35.64,
    "subscription": 1.76,
    "subscriptionAsOf": "01-Dec-2026 18:42:00",
-   "listing": null,
-   "listingGainPct": null,
-   "lastClose": null,
-   "lastCloseDate": null,
-   "gainPct": null,
+   "listing": {
+    "date": "2026-12-04",
+    "open": 99.9,
+    "close": 100.2,
+    "source": "NSE end-of-day file for the listing date"
+   },
+   "listingGainPct": 0.9,
+   "lastClose": 100.2,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 1.2,
    "hasDetail": true
   },
   {
@@ -452,11 +608,16 @@
    "sizeCr": 360.76,
    "subscription": 3.08,
    "subscriptionAsOf": "30-Nov-2026 18:57:00",
-   "listing": null,
-   "listingGainPct": null,
-   "lastClose": null,
-   "lastCloseDate": null,
-   "gainPct": null,
+   "listing": {
+    "date": "2026-12-03",
+    "open": 192,
+    "close": 191.68,
+    "source": "NSE end-of-day file for the listing date"
+   },
+   "listingGainPct": 0.5,
+   "lastClose": 191.86,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 0.5,
    "hasDetail": true
   },
   {
@@ -496,9 +657,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -0.7,
-   "lastClose": 133.95,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -5.7,
+   "lastClose": 120.95,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -14.8,
    "hasDetail": true
   },
   {
@@ -538,9 +699,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -1.5,
-   "lastClose": 135.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -0.1,
+   "lastClose": 135.1,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -0.7,
    "hasDetail": true
   },
   {
@@ -580,9 +741,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -0.8,
-   "lastClose": 239.95,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -2.1,
+   "lastClose": 244.05,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -0.4,
    "hasDetail": true
   },
   {
@@ -622,9 +783,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.2,
-   "lastClose": 251.28,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -7.6,
+   "lastClose": 255.23,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -6.2,
    "hasDetail": true
   },
   {
@@ -664,9 +825,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 35.4,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -62.3,
+   "lastClose": 35.3,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -62.4,
    "hasDetail": true
   },
   {
@@ -706,9 +867,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 33.3,
-   "lastClose": 168.1,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 40.1,
+   "lastClose": 176.55,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 47.1,
    "hasDetail": true
   },
   {
@@ -748,9 +909,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 90,
-   "lastClose": 300.65,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 90.3,
+   "lastClose": 343.85,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 117.6,
    "hasDetail": true
   },
   {
@@ -790,9 +951,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 11,
-   "lastClose": 82.13,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 0.2,
+   "lastClose": 81.95,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -0.1,
    "hasDetail": true
   },
   {
@@ -832,9 +993,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 5.6,
-   "lastClose": 158.39,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -2.2,
+   "lastClose": 160.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -0.9,
    "hasDetail": true
   },
   {
@@ -874,9 +1035,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 65.3,
-   "lastClose": 278.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 85.5,
+   "lastClose": 299.8,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 99.9,
    "hasDetail": true
   },
   {
@@ -916,9 +1077,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 7.6,
-   "lastClose": 462.55,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 40.2,
+   "lastClose": 459.55,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 39.3,
    "hasDetail": true
   },
   {
@@ -958,9 +1119,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0.6,
-   "lastClose": 1974.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 18.6,
+   "lastClose": 1970.7,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 18.4,
    "hasDetail": true
   },
   {
@@ -1000,9 +1161,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 21.4,
-   "lastClose": 1396,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 24.8,
+   "lastClose": 1400.8,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 25.2,
    "hasDetail": true
   },
   {
@@ -1042,9 +1203,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 3.9,
-   "lastClose": 868.6,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 25.3,
+   "lastClose": 887,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 28,
    "hasDetail": true
   },
   {
@@ -1084,9 +1245,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 828.4,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 41.4,
+   "lastClose": 797.6,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 36.1,
    "hasDetail": true
   },
   {
@@ -1126,9 +1287,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 7.9,
-   "lastClose": 524.15,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 52.4,
+   "lastClose": 514.95,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 49.7,
    "hasDetail": true
   },
   {
@@ -1168,9 +1329,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 65.7,
-   "lastClose": 1490.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 112.9,
+   "lastClose": 1516.3,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 116.6,
    "hasDetail": true
   },
   {
@@ -1210,9 +1371,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 5.5,
-   "lastClose": 189.03,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 25.2,
+   "lastClose": 201.55,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 33.5,
    "hasDetail": true
   },
   {
@@ -1252,9 +1413,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 5.5,
-   "lastClose": 268.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -7.2,
+   "lastClose": 270.6,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -6.4,
    "hasDetail": true
   },
   {
@@ -1294,9 +1455,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 102.1,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -8.8,
+   "lastClose": 108.85,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -2.8,
    "hasDetail": true
   },
   {
@@ -1336,9 +1497,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 23.6,
-   "lastClose": 297.1,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 9.6,
+   "lastClose": 310.55,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 14.6,
    "hasDetail": true
   },
   {
@@ -1378,9 +1539,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2,
-   "lastClose": 52.4,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -3,
+   "lastClose": 50.2,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -7,
    "hasDetail": true
   },
   {
@@ -1420,9 +1581,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2.4,
-   "lastClose": 64.1,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -21.8,
+   "lastClose": 57.9,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -29.4,
    "hasDetail": true
   },
   {
@@ -1462,9 +1623,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -5.9,
-   "lastClose": 54.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -54.1,
+   "lastClose": 55.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -53,
    "hasDetail": true
   },
   {
@@ -1504,9 +1665,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 6.7,
-   "lastClose": 62.44,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -16.7,
+   "lastClose": 62.95,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -16.1,
    "hasDetail": true
   },
   {
@@ -1546,9 +1707,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2.3,
-   "lastClose": 111.74,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -49.2,
+   "lastClose": 118.89,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -46,
    "hasDetail": true
   },
   {
@@ -1630,9 +1791,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.4,
-   "lastClose": 137.49,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -17.7,
+   "lastClose": 137.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -17.5,
    "hasDetail": true
   },
   {
@@ -1672,9 +1833,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 13.8,
-   "lastClose": 112.78,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -13.2,
+   "lastClose": 113.19,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -12.9,
    "hasDetail": true
   },
   {
@@ -1714,9 +1875,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -11.5,
-   "lastClose": 18.83,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -41.2,
+   "lastClose": 18.85,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -41.1,
    "hasDetail": true
   },
   {
@@ -1756,9 +1917,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 205.8,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 87.1,
+   "lastClose": 192.9,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 75.4,
    "hasDetail": true
   },
   {
@@ -1798,9 +1959,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.2,
-   "lastClose": 110.01,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -20.9,
+   "lastClose": 109.46,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -21.3,
    "hasDetail": true
   },
   {
@@ -1840,9 +2001,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -17.5,
-   "lastClose": 61.8,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -40,
+   "lastClose": 55.65,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -46,
    "hasDetail": true
   },
   {
@@ -1882,9 +2043,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 65.4,
-   "lastClose": 361,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 32.7,
+   "lastClose": 354.25,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 30.2,
    "hasDetail": true
   },
   {
@@ -1924,9 +2085,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 250.53,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -17.9,
+   "lastClose": 265.16,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -13.1,
    "hasDetail": true
   },
   {
@@ -1966,9 +2127,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 12.3,
-   "lastClose": 518.65,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 28.1,
+   "lastClose": 538.2,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 32.9,
    "hasDetail": true
   },
   {
@@ -2008,9 +2169,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 73.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -17,
+   "lastClose": 73.95,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -16.9,
    "hasDetail": true
   },
   {
@@ -2050,9 +2211,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 61.8,
-   "lastClose": 54.28,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 59.6,
+   "lastClose": 53.51,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 57.4,
    "hasDetail": true
   },
   {
@@ -2092,9 +2253,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 75.4,
-   "lastClose": 174.39,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 30.1,
+   "lastClose": 172.68,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 28.9,
    "hasDetail": true
   },
   {
@@ -2134,9 +2295,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 283.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -24.3,
+   "lastClose": 306.05,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -18.4,
    "hasDetail": true
   },
   {
@@ -2176,9 +2337,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0.1,
-   "lastClose": 147.75,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 89.4,
+   "lastClose": 153.45,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 96.7,
    "hasDetail": true
   },
   {
@@ -2218,9 +2379,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -1.9,
-   "lastClose": 320.35,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -11.5,
+   "lastClose": 313.85,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -13.3,
    "hasDetail": true
   },
   {
@@ -2260,9 +2421,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.6,
-   "lastClose": 118,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 2.6,
+   "lastClose": 117,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 1.7,
    "hasDetail": true
   },
   {
@@ -2302,9 +2463,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 8.1,
-   "lastClose": 191.95,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 3.8,
+   "lastClose": 188.94,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 2.1,
    "hasDetail": true
   },
   {
@@ -2344,9 +2505,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 4.7,
-   "lastClose": 129.31,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -12.6,
+   "lastClose": 132.81,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -10.3,
    "hasDetail": true
   },
   {
@@ -2386,9 +2547,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 1.4,
-   "lastClose": 41.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -23.5,
+   "lastClose": 40.85,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -24.4,
    "hasDetail": true
   },
   {
@@ -2428,9 +2589,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 3.9,
-   "lastClose": 93.05,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -7.9,
+   "lastClose": 95,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -5.9,
    "hasDetail": true
   },
   {
@@ -2508,9 +2669,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 3.3,
-   "lastClose": 134.39,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 35.7,
+   "lastClose": 139.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 41.2,
    "hasDetail": true
   },
   {
@@ -2550,9 +2711,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 90,
-   "lastClose": 238.35,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 102,
+   "lastClose": 239,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 102.5,
    "hasDetail": true
   },
   {
@@ -2592,9 +2753,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2.4,
-   "lastClose": 113.66,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 35.3,
+   "lastClose": 112.48,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 33.9,
    "hasDetail": true
   },
   {
@@ -2634,9 +2795,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 29,
-   "lastClose": 166.36,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 78.9,
+   "lastClose": 165.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 78.2,
    "hasDetail": true
   },
   {
@@ -2676,9 +2837,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 47.2,
-   "lastClose": 666.15,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 57.1,
+   "lastClose": 654.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 54.4,
    "hasDetail": true
   },
   {
@@ -2718,9 +2879,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 45.76,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 6.4,
+   "lastClose": 46.34,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 7.8,
    "hasDetail": true
   },
   {
@@ -2760,9 +2921,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 10,
-   "lastClose": 166.13,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 18.7,
+   "lastClose": 165.09,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 17.9,
    "hasDetail": true
   },
   {
@@ -2802,9 +2963,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 128.33,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -7.7,
+   "lastClose": 124.44,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -10.5,
    "hasDetail": true
   },
   {
@@ -2844,9 +3005,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 26,
-   "lastClose": 391.45,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 54.1,
+   "lastClose": 404.8,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 59.4,
    "hasDetail": true
   },
   {
@@ -2886,9 +3047,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 29.5,
-   "lastClose": 124.38,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -14.8,
+   "lastClose": 120.49,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -17.5,
    "hasDetail": true
   },
   {
@@ -2928,9 +3089,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2.7,
-   "lastClose": 306.45,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -9.6,
+   "lastClose": 303.65,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -10.4,
    "hasDetail": true
   },
   {
@@ -2970,9 +3131,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 19.4,
-   "lastClose": 607.65,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 50.4,
+   "lastClose": 607.4,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 50.3,
    "hasDetail": true
   },
   {
@@ -3012,9 +3173,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 16.7,
-   "lastClose": 180.39,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 122.7,
+   "lastClose": 173.06,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 113.7,
    "hasDetail": true
   },
   {
@@ -3054,9 +3215,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 21.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -77.4,
+   "lastClose": 22,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -76.6,
    "hasDetail": true
   },
   {
@@ -3096,9 +3257,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 6.6,
-   "lastClose": 266.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 46.6,
+   "lastClose": 259.45,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 42.6,
    "hasDetail": true
   },
   {
@@ -3138,9 +3299,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 8.5,
-   "lastClose": 1059.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 67.6,
+   "lastClose": 1017.9,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 61.1,
    "hasDetail": true
   },
   {
@@ -3180,9 +3341,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -9.8,
-   "lastClose": 800.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 18.4,
+   "lastClose": 776,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 14.8,
    "hasDetail": true
   },
   {
@@ -3222,9 +3383,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 33.1,
-   "lastClose": 83.1,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -33,
+   "lastClose": 86.03,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -30.6,
    "hasDetail": true
   },
   {
@@ -3264,9 +3425,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 77.1,
-   "lastClose": 120,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -5.5,
+   "lastClose": 123.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -2.6,
    "hasDetail": true
   },
   {
@@ -3306,9 +3467,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 24.9,
-   "lastClose": 178.72,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 1,
+   "lastClose": 181.16,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 2.4,
    "hasDetail": true
   },
   {
@@ -3386,9 +3547,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 52.2,
-   "lastClose": 110.25,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 19.8,
+   "lastClose": 115.8,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 25.9,
    "hasDetail": true
   },
   {
@@ -3428,9 +3589,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -7,
-   "lastClose": 502.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -12.6,
+   "lastClose": 483.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -15.9,
    "hasDetail": true
   },
   {
@@ -3470,9 +3631,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 90,
-   "lastClose": 183,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 120.5,
+   "lastClose": 185.55,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 123.6,
    "hasDetail": true
   },
   {
@@ -3512,9 +3673,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 76.5,
-   "lastClose": 1078.7,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 151.4,
+   "lastClose": 1100,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 156.4,
    "hasDetail": true
   },
   {
@@ -3554,9 +3715,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 15,
-   "lastClose": 252.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 26.5,
+   "lastClose": 247.8,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 23.9,
    "hasDetail": true
   },
   {
@@ -3596,9 +3757,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 34.1,
-   "lastClose": 88.33,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 7.7,
+   "lastClose": 89.72,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 9.4,
    "hasDetail": true
   },
   {
@@ -3638,9 +3799,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -27.3,
-   "lastClose": 39.18,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -60.4,
+   "lastClose": 40.2,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -59.4,
    "hasDetail": true
   },
   {
@@ -3680,9 +3841,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 9.9,
-   "lastClose": 112.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 11.1,
+   "lastClose": 112.15,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 11,
    "hasDetail": true
   },
   {
@@ -3722,9 +3883,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2.9,
-   "lastClose": 33.15,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -67.5,
+   "lastClose": 32.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -68.1,
    "hasDetail": true
   },
   {
@@ -3764,9 +3925,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 41.5,
-   "lastClose": 73.96,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 39.5,
+   "lastClose": 72.57,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 36.9,
    "hasDetail": true
   },
   {
@@ -3806,9 +3967,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 78.25,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -21.7,
+   "lastClose": 81.1,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -18.9,
    "hasDetail": true
   },
   {
@@ -3848,9 +4009,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -10.1,
-   "lastClose": 115.55,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -16.3,
+   "lastClose": 121.33,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -12.1,
    "hasDetail": true
   },
   {
@@ -3890,9 +4051,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 1539.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 55.8,
+   "lastClose": 1525.2,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 54.4,
    "hasDetail": true
   },
   {
@@ -3932,9 +4093,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 22,
-   "lastClose": 938.65,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 19.1,
+   "lastClose": 963.35,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 22.3,
    "hasDetail": true
   },
   {
@@ -3974,9 +4135,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 111.3,
-   "lastClose": 523.95,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 74.7,
+   "lastClose": 521.6,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 73.9,
    "hasDetail": true
   },
   {
@@ -4016,9 +4177,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 15.6,
-   "lastClose": 125.17,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -21.8,
+   "lastClose": 126.05,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -21.2,
    "hasDetail": true
   },
   {
@@ -4058,9 +4219,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 11.1,
-   "lastClose": 73.77,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -20.7,
+   "lastClose": 71.78,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -22.8,
    "hasDetail": true
   },
   {
@@ -4100,9 +4261,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 10,
-   "lastClose": 555.45,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 54.3,
+   "lastClose": 553,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 53.6,
    "hasDetail": true
   },
   {
@@ -4142,9 +4303,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0.4,
-   "lastClose": 47.83,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -20.3,
+   "lastClose": 48.65,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -18.9,
    "hasDetail": true
   },
   {
@@ -4184,9 +4345,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 31.8,
-   "lastClose": 319,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 58.7,
+   "lastClose": 311,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 54.7,
    "hasDetail": true
   },
   {
@@ -4226,9 +4387,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -3.9,
-   "lastClose": 21.65,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -71.9,
+   "lastClose": 22,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -71.4,
    "hasDetail": true
   },
   {
@@ -4268,9 +4429,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 90,
-   "lastClose": 478.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 153.1,
+   "lastClose": 473.3,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 150.4,
    "hasDetail": true
   },
   {
@@ -4310,9 +4471,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 63.2,
-   "lastClose": 392.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 37.6,
+   "lastClose": 404.15,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 41.8,
    "hasDetail": true
   },
   {
@@ -4352,9 +4513,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 1.7,
-   "lastClose": 110,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -6.8,
+   "lastClose": null,
+   "lastCloseDate": null,
+   "gainPct": null,
    "hasDetail": true
   },
   {
@@ -4394,9 +4555,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 35.1,
-   "lastClose": 112.76,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 16.2,
+   "lastClose": 118.87,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 22.5,
    "hasDetail": true
   },
   {
@@ -4436,9 +4597,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -20,
-   "lastClose": 140.05,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -7.3,
+   "lastClose": 144.3,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -4.4,
    "hasDetail": true
   },
   {
@@ -4478,9 +4639,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 17.9,
-   "lastClose": 362.15,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 158.7,
+   "lastClose": 346.7,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 147.6,
    "hasDetail": true
   },
   {
@@ -4520,9 +4681,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 37.8,
-   "lastClose": 1679.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 92.9,
+   "lastClose": 1643.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 88.7,
    "hasDetail": true
   },
   {
@@ -4562,9 +4723,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 21.4,
-   "lastClose": 1449.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 79.6,
+   "lastClose": 1422.9,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 76.3,
    "hasDetail": true
   },
   {
@@ -4641,9 +4802,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.9,
-   "lastClose": 146.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -16.1,
+   "lastClose": 147.25,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -15.9,
    "hasDetail": true
   },
   {
@@ -4683,9 +4844,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 34,
-   "lastClose": 553.75,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 161.2,
+   "lastClose": 556.35,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 162.4,
    "hasDetail": true
   },
   {
@@ -4725,9 +4886,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 35.8,
-   "lastClose": 40.68,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -23.2,
+   "lastClose": 39.92,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -24.7,
    "hasDetail": true
   },
   {
@@ -4767,9 +4928,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 22.1,
-   "lastClose": 379.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 40.7,
+   "lastClose": 389.45,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 44.2,
    "hasDetail": true
   },
   {
@@ -4809,9 +4970,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 8.9,
-   "lastClose": 239.1,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 6.3,
+   "lastClose": 238.12,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 5.8,
    "hasDetail": true
   },
   {
@@ -4851,9 +5012,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 22.4,
-   "lastClose": 746.05,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 75.5,
+   "lastClose": 732.6,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 72.4,
    "hasDetail": true
   },
   {
@@ -4893,9 +5054,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 10.5,
-   "lastClose": 713.05,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 20.9,
+   "lastClose": 770.1,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 30.5,
    "hasDetail": true
   },
   {
@@ -4977,9 +5138,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 44.3,
-   "lastClose": 1355.8,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 179.5,
+   "lastClose": 1389.2,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 186.4,
    "hasDetail": true
   },
   {
@@ -5019,9 +5180,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 8.5,
-   "lastClose": 440.95,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 3.8,
+   "lastClose": 469.8,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 10.5,
    "hasDetail": true
   },
   {
@@ -5061,9 +5222,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 7.1,
-   "lastClose": 258.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 103.4,
+   "lastClose": 256.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 102,
    "hasDetail": true
   },
   {
@@ -5103,9 +5264,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 13,
-   "lastClose": 145.8,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 89.4,
+   "lastClose": 144.25,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 87.3,
    "hasDetail": true
   },
   {
@@ -5145,9 +5306,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 18,
-   "lastClose": 541.95,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 27.8,
+   "lastClose": 554.55,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 30.8,
    "hasDetail": true
   },
   {
@@ -5187,9 +5348,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 39.44,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -62.4,
+   "lastClose": 39.14,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -62.7,
    "hasDetail": true
   },
   {
@@ -5229,9 +5390,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 6.8,
-   "lastClose": 498.8,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -13.1,
+   "lastClose": 511.2,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -10.9,
    "hasDetail": true
   },
   {
@@ -5271,9 +5432,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 3,
-   "lastClose": 60,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -9.1,
+   "lastClose": 60.3,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -8.6,
    "hasDetail": true
   },
   {
@@ -5313,9 +5474,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 16.8,
-   "lastClose": 195.76,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -8.5,
+   "lastClose": 194.72,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -9,
    "hasDetail": true
   },
   {
@@ -5355,9 +5516,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 35.8,
-   "lastClose": 541.6,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 29.3,
+   "lastClose": 542.35,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 29.4,
    "hasDetail": true
   },
   {
@@ -5397,9 +5558,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 67.7,
-   "lastClose": 129.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 30.6,
+   "lastClose": 124.1,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 25.4,
    "hasDetail": true
   },
   {
@@ -5439,9 +5600,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 10.6,
-   "lastClose": 203.19,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 19.5,
+   "lastClose": 195.63,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 15.1,
    "hasDetail": true
   },
   {
@@ -5481,9 +5642,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 90,
-   "lastClose": 214.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -2.6,
+   "lastClose": 215,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -2.3,
    "hasDetail": true
   },
   {
@@ -5523,9 +5684,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -1.9,
-   "lastClose": 59.5,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -62.3,
+   "lastClose": 59.7,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -62.2,
    "hasDetail": true
   },
   {
@@ -5565,8 +5726,8 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -4.4,
-   "lastClose": 22.6,
-   "lastCloseDate": "2026-12-02",
+   "lastClose": 22.54,
+   "lastCloseDate": "2026-12-04",
    "gainPct": -83.4,
    "hasDetail": true
   },
@@ -5645,9 +5806,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 80.99,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -28.3,
+   "lastClose": 78.94,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -30.1,
    "hasDetail": true
   },
   {
@@ -5725,9 +5886,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 36.9,
-   "lastClose": 312.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 126.3,
+   "lastClose": 309.8,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 124.5,
    "hasDetail": true
   },
   {
@@ -5767,9 +5928,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.6,
-   "lastClose": 187.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 254.5,
+   "lastClose": 183.45,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 246.1,
    "hasDetail": true
   },
   {
@@ -5809,9 +5970,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -15.7,
-   "lastClose": 89.51,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -88.9,
+   "lastClose": 94.51,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -88.3,
    "hasDetail": true
   },
   {
@@ -5851,9 +6012,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -11.2,
-   "lastClose": 65.11,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -57.2,
+   "lastClose": 64.78,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -57.4,
    "hasDetail": true
   },
   {
@@ -5893,9 +6054,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 90,
-   "lastClose": 252,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 21.2,
+   "lastClose": 257.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 23.8,
    "hasDetail": true
   },
   {
@@ -5935,9 +6096,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 3.9,
-   "lastClose": 168.65,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -16.9,
+   "lastClose": 165,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -18.7,
    "hasDetail": false
   },
   {
@@ -5977,9 +6138,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 47.95,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -27.3,
+   "lastClose": 46,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -30.3,
    "hasDetail": false
   },
   {
@@ -6019,9 +6180,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -20,
-   "lastClose": 80.15,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -30.9,
+   "lastClose": 79.25,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -31.7,
    "hasDetail": false
   },
   {
@@ -6061,9 +6222,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 7.2,
-   "lastClose": 60.06,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 33.5,
+   "lastClose": 62.25,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 38.3,
    "hasDetail": false
   },
   {
@@ -6103,9 +6264,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 39.6,
-   "lastClose": 192.85,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 0.4,
+   "lastClose": 196.88,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 2.5,
    "hasDetail": false
   },
   {
@@ -6145,9 +6306,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -20,
-   "lastClose": 158.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 14.3,
+   "lastClose": 167.05,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 20.2,
    "hasDetail": false
   },
   {
@@ -6187,9 +6348,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 31.8,
-   "lastClose": 406.25,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 18.4,
+   "lastClose": 399.3,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 16.4,
    "hasDetail": false
   },
   {
@@ -6229,9 +6390,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 19,
-   "lastClose": 150,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 138.1,
+   "lastClose": 174.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 177,
    "hasDetail": false
   },
   {
@@ -6271,9 +6432,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -0.9,
-   "lastClose": 18.9,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -65.6,
+   "lastClose": 19.4,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -64.7,
    "hasDetail": false
   },
   {
@@ -6313,9 +6474,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 5,
-   "lastClose": 138.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 176.4,
+   "lastClose": 140.8,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 181.6,
    "hasDetail": false
   },
   {
@@ -6355,9 +6516,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -14.8,
-   "lastClose": null,
-   "lastCloseDate": null,
-   "gainPct": null,
+   "lastClose": 490,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 167.8,
    "hasDetail": false
   },
   {
@@ -6397,9 +6558,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -20,
-   "lastClose": 95.5,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -2.6,
+   "lastClose": 95.65,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -2.4,
    "hasDetail": false
   },
   {
@@ -6439,9 +6600,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 11.1,
-   "lastClose": 334.45,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 95.6,
+   "lastClose": 322.35,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 88.5,
    "hasDetail": false
   },
   {
@@ -6481,9 +6642,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -0.4,
-   "lastClose": 93.6,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -30.7,
+   "lastClose": 100.35,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -25.7,
    "hasDetail": false
   },
   {
@@ -6523,9 +6684,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 19.2,
-   "lastClose": 258.5,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 50.3,
+   "lastClose": 259.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 51,
    "hasDetail": false
   },
   {
@@ -6565,9 +6726,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 6.3,
-   "lastClose": 142.06,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -18.8,
+   "lastClose": 138.45,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -20.9,
    "hasDetail": false
   },
   {
@@ -6607,9 +6768,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 1.8,
-   "lastClose": 1023.1,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 84.3,
+   "lastClose": 1010.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 82.1,
    "hasDetail": false
   },
   {
@@ -6691,9 +6852,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -7.3,
-   "lastClose": 480.35,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 21.6,
+   "lastClose": 491.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 24.4,
    "hasDetail": false
   },
   {
@@ -6733,9 +6894,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2,
-   "lastClose": 471.5,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 20.3,
+   "lastClose": 468.65,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 19.6,
    "hasDetail": false
   },
   {
@@ -6775,9 +6936,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -7,
-   "lastClose": 197.21,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 14.7,
+   "lastClose": 207.1,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 20.4,
    "hasDetail": false
   },
   {
@@ -6817,9 +6978,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.5,
-   "lastClose": 519.6,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 62.4,
+   "lastClose": 512.35,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 60.1,
    "hasDetail": false
   },
   {
@@ -6859,9 +7020,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 39.1,
-   "lastClose": 480.65,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 337,
+   "lastClose": 479.45,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 335.9,
    "hasDetail": false
   },
   {
@@ -6901,9 +7062,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -9.9,
-   "lastClose": 227.94,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -56.1,
+   "lastClose": 221.07,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -57.4,
    "hasDetail": false
   },
   {
@@ -6943,9 +7104,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 173.18,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 42,
+   "lastClose": 166.93,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 36.8,
    "hasDetail": false
   },
   {
@@ -6985,9 +7146,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.1,
-   "lastClose": 221,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 125.5,
+   "lastClose": 241.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 146.7,
    "hasDetail": false
   },
   {
@@ -7027,9 +7188,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 13.5,
-   "lastClose": 3337.1,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 146.8,
+   "lastClose": 3344.4,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 147.4,
    "hasDetail": false
   },
   {
@@ -7069,9 +7230,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 126,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 12.5,
+   "lastClose": 134,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 19.6,
    "hasDetail": false
   },
   {
@@ -7111,9 +7272,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2.8,
-   "lastClose": 54.95,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -23.7,
+   "lastClose": null,
+   "lastCloseDate": null,
+   "gainPct": null,
    "hasDetail": false
   },
   {
@@ -7153,9 +7314,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -11,
-   "lastClose": 588.5,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 159.3,
+   "lastClose": 590,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 159.9,
    "hasDetail": false
   },
   {
@@ -7195,9 +7356,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -12.4,
-   "lastClose": 80,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -44.8,
+   "lastClose": 79,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -45.5,
    "hasDetail": false
   },
   {
@@ -7237,9 +7398,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2.8,
-   "lastClose": 532.75,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 38,
+   "lastClose": 538.45,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 39.5,
    "hasDetail": false
   },
   {
@@ -7279,9 +7440,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -8.8,
-   "lastClose": 1289.4,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 22.5,
+   "lastClose": 1290.7,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 22.6,
    "hasDetail": false
   },
   {
@@ -7321,9 +7482,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -19.9,
-   "lastClose": 101.8,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 27.2,
+   "lastClose": 106.05,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 32.6,
    "hasDetail": false
   },
   {
@@ -7363,9 +7524,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -34.6,
-   "lastClose": 35.86,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -65.5,
+   "lastClose": 35.99,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -65.4,
    "hasDetail": false
   },
   {
@@ -7405,9 +7566,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 5.1,
-   "lastClose": 95.67,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 21.1,
+   "lastClose": 97.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 23.7,
    "hasDetail": false
   },
   {
@@ -7447,9 +7608,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -20,
-   "lastClose": 35.8,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -48.1,
+   "lastClose": null,
+   "lastCloseDate": null,
+   "gainPct": null,
    "hasDetail": false
   },
   {
@@ -7489,9 +7650,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.6,
-   "lastClose": 125.65,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 7.4,
+   "lastClose": 121.05,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 3.5,
    "hasDetail": false
   },
   {
@@ -7531,9 +7692,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 129.99,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 0.8,
+   "lastClose": 131.22,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 1.7,
    "hasDetail": false
   },
   {
@@ -7573,9 +7734,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2.7,
-   "lastClose": 827.25,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -8.1,
+   "lastClose": 822.55,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -8.6,
    "hasDetail": false
   },
   {
@@ -7615,9 +7776,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.8,
-   "lastClose": 47.5,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -56,
+   "lastClose": 48.1,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -55.5,
    "hasDetail": false
   },
   {
@@ -7657,9 +7818,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 4,
-   "lastClose": 152,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -13.6,
+   "lastClose": 138.95,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -21.1,
    "hasDetail": false
   },
   {
@@ -7699,9 +7860,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 9.1,
-   "lastClose": 523,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 494.3,
+   "lastClose": 544,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 518.2,
    "hasDetail": false
   },
   {
@@ -7779,9 +7940,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 239.15,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 46.7,
+   "lastClose": 229.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 41,
    "hasDetail": false
   },
   {
@@ -7821,9 +7982,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 27.5,
-   "lastClose": 209.65,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 55.3,
+   "lastClose": 214.8,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 59.1,
    "hasDetail": false
   },
   {
@@ -7863,9 +8024,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -9.2,
-   "lastClose": 312.75,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 152.2,
+   "lastClose": 315.4,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 154.4,
    "hasDetail": false
   },
   {
@@ -7947,9 +8108,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -11.9,
-   "lastClose": 575.1,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 59.3,
+   "lastClose": 566.45,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 56.9,
    "hasDetail": false
   },
   {
@@ -7989,9 +8150,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 31.4,
-   "lastClose": 125.8,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 113.2,
+   "lastClose": 132,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 123.7,
    "hasDetail": false
   },
   {
@@ -8031,9 +8192,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 95.7,
-   "lastClose": 30.72,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 33.6,
+   "lastClose": 30.39,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 32.1,
    "hasDetail": false
   },
   {
@@ -8073,9 +8234,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -16,
-   "lastClose": 10.4,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -74.6,
+   "lastClose": 11.4,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -72.2,
    "hasDetail": false
   },
   {
@@ -8111,9 +8272,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 90,
-   "lastClose": 241.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 38.7,
+   "lastClose": 236.55,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 35.9,
    "hasDetail": false
   },
   {
@@ -8149,9 +8310,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 19,
-   "lastClose": 164.5,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 30.6,
+   "lastClose": 155,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 23,
    "hasDetail": false
   },
   {
@@ -8187,9 +8348,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 14.4,
-   "lastClose": 207,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 113.4,
+   "lastClose": 205,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 111.3,
    "hasDetail": false
   },
   {
@@ -8225,9 +8386,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 5.3,
-   "lastClose": 143.4,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 25.8,
+   "lastClose": 144.2,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 26.5,
    "hasDetail": false
   },
   {
@@ -8263,9 +8424,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 90,
-   "lastClose": 50.95,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -27.2,
+   "lastClose": 52.9,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -24.4,
    "hasDetail": false
   },
   {
@@ -8301,9 +8462,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -20,
-   "lastClose": 30.5,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -64.5,
+   "lastClose": 30.45,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -64.6,
    "hasDetail": false
   },
   {
@@ -8339,9 +8500,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -20,
-   "lastClose": 136,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 46.2,
+   "lastClose": 131.75,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 41.7,
    "hasDetail": false
   },
   {
@@ -8377,9 +8538,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -3.6,
-   "lastClose": 1003.2,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 161.3,
+   "lastClose": 1107.9,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 188.5,
    "hasDetail": false
   },
   {
@@ -8415,9 +8576,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 3.5,
-   "lastClose": 137.75,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -3,
+   "lastClose": 144.5,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 1.8,
    "hasDetail": false
   },
   {
@@ -8453,9 +8614,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 25,
-   "lastClose": 71.15,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -19.1,
+   "lastClose": 79.25,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -9.9,
    "hasDetail": false
   },
   {
@@ -8491,9 +8652,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 20.1,
-   "lastClose": 2923.8,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 35,
+   "lastClose": 2857.2,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 32,
    "hasDetail": false
   },
   {
@@ -8529,9 +8690,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 6.5,
-   "lastClose": 679.25,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 47.7,
+   "lastClose": 680.15,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 47.9,
    "hasDetail": false
   },
   {
@@ -8567,9 +8728,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": -2,
-   "lastClose": 239,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 47.5,
+   "lastClose": 230.53,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 42.3,
    "hasDetail": false
   },
   {
@@ -8605,9 +8766,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 38.4,
-   "lastClose": 2182.6,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 105.5,
+   "lastClose": 2364.6,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 122.7,
    "hasDetail": false
   },
   {
@@ -8643,9 +8804,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 0,
-   "lastClose": 134.56,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -31,
+   "lastClose": 138.02,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -29.2,
    "hasDetail": false
   },
   {
@@ -8681,9 +8842,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 90,
-   "lastClose": 238.7,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 123.1,
+   "lastClose": 235.9,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": 120.5,
    "hasDetail": false
   },
   {
@@ -8719,161 +8880,9 @@
     "source": "NSE end-of-day file for the listing date"
    },
    "listingGainPct": 2.1,
-   "lastClose": 179.3,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": -6.1,
-   "hasDetail": false
-  },
-  {
-   "slug": "aequs",
-   "symbol": "AEQUS",
-   "board": "mainboard",
-   "name": "Aequs Limited",
-   "status": "listed",
-   "open": "2025-12-03",
-   "close": "2025-12-05",
-   "listingDate": "2025-12-10",
-   "timetable": {
-    "open": "2025-12-03",
-    "close": "2025-12-05",
-    "allotment": null,
-    "refunds": null,
-    "demat": null,
-    "listing": "2025-12-10",
-    "expected": {}
-   },
-   "priceLow": 118,
-   "priceHigh": 124,
-   "issuePrice": 124,
-   "lotSize": null,
-   "lotValue": null,
-   "sizeCr": null,
-   "subscription": null,
-   "subscriptionAsOf": null,
-   "listing": {
-    "date": "2025-12-10",
-    "open": 140,
-    "close": 151.29,
-    "source": "NSE end-of-day file for the listing date"
-   },
-   "listingGainPct": 12.9,
-   "lastClose": 236.66,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 90.9,
-   "hasDetail": false
-  },
-  {
-   "slug": "meesho",
-   "symbol": "MEESHO",
-   "board": "mainboard",
-   "name": "Meesho Limited",
-   "status": "listed",
-   "open": "2025-12-03",
-   "close": "2025-12-05",
-   "listingDate": "2025-12-10",
-   "timetable": {
-    "open": "2025-12-03",
-    "close": "2025-12-05",
-    "allotment": null,
-    "refunds": null,
-    "demat": null,
-    "listing": "2025-12-10",
-    "expected": {}
-   },
-   "priceLow": 105,
-   "priceHigh": 111,
-   "issuePrice": 111,
-   "lotSize": null,
-   "lotValue": null,
-   "sizeCr": null,
-   "subscription": null,
-   "subscriptionAsOf": null,
-   "listing": {
-    "date": "2025-12-10",
-    "open": 162.5,
-    "close": 170.09,
-    "source": "NSE end-of-day file for the listing date"
-   },
-   "listingGainPct": 46.4,
-   "lastClose": 258.7,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 133.1,
-   "hasDetail": false
-  },
-  {
-   "slug": "shri-kanha-stainless",
-   "symbol": "SHRIKANHA",
-   "board": "sme",
-   "name": "Shri Kanha Stainless Limited",
-   "status": "listed",
-   "open": "2025-12-03",
-   "close": "2025-12-05",
-   "listingDate": "2025-12-10",
-   "timetable": {
-    "open": "2025-12-03",
-    "close": "2025-12-05",
-    "allotment": null,
-    "refunds": null,
-    "demat": null,
-    "listing": "2025-12-10",
-    "expected": {}
-   },
-   "priceLow": 90,
-   "priceHigh": 90,
-   "issuePrice": 90,
-   "lotSize": null,
-   "lotValue": null,
-   "sizeCr": null,
-   "subscription": null,
-   "subscriptionAsOf": null,
-   "listing": {
-    "date": "2025-12-10",
-    "open": 88,
-    "close": 83.6,
-    "source": "NSE end-of-day file for the listing date"
-   },
-   "listingGainPct": -2.2,
-   "lastClose": null,
-   "lastCloseDate": null,
-   "gainPct": null,
-   "hasDetail": false
-  },
-  {
-   "slug": "vidya-wires",
-   "symbol": "VIDYAWIRES",
-   "board": "mainboard",
-   "name": "Vidya Wires Limited",
-   "status": "listed",
-   "open": "2025-12-03",
-   "close": "2025-12-05",
-   "listingDate": "2025-12-10",
-   "timetable": {
-    "open": "2025-12-03",
-    "close": "2025-12-05",
-    "allotment": null,
-    "refunds": null,
-    "demat": null,
-    "listing": "2025-12-10",
-    "expected": {}
-   },
-   "priceLow": 48,
-   "priceHigh": 52,
-   "issuePrice": 52,
-   "lotSize": null,
-   "lotValue": null,
-   "sizeCr": null,
-   "subscription": null,
-   "subscriptionAsOf": null,
-   "listing": {
-    "date": "2025-12-10",
-    "open": 52,
-    "close": 53.17,
-    "source": "NSE end-of-day file for the listing date"
-   },
-   "listingGainPct": 0,
-   "lastClose": 69.89,
-   "lastCloseDate": "2026-12-02",
-   "gainPct": 34.4,
+   "lastClose": 161.85,
+   "lastCloseDate": "2026-12-04",
+   "gainPct": -15.3,
    "hasDetail": false
   }
  ]

@@ -1,0 +1,32 @@
+{
+ "subscription": null,
+ "lotSize": 67,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offer comprising of Fresh issue aggregating up to Rs. 8000 million and Offer for Sale aggregating up to Rs. 1750 million",
+ "issueSize": {
+  "freshCr": 800,
+  "ofsCr": 175,
+  "totalCr": 975,
+  "method": "Calculated at ₹222 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "NA",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "JM Financial Limited",
+  "AXIS Capital Limited",
+  "Motilal Oswal Investment Advisors Limited"
+ ],
+ "registrar": "KFin Technologies Limited",
+ "registrarContact": "Williams R, +91 40 6716 2222, milestone.ipo@kfintech.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MILEGEARS.zip"
+ },
+ "fetchedAt": "2026-12-04T12:35:35.755Z",
+ "slug": "milestone-gears",
+ "symbol": "MILEGEARS",
+ "board": "mainboard",
+ "name": "Milestone Gears Limited"
+}

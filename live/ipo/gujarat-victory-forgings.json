@@ -3,7 +3,7 @@
  "lotSize": 98,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public Offer comprising of Fresh Issue aggregating upto 65,00,000 Equity Shares and Offer for sale aggregating up to 1,20,00,000 Equity Shares",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue aggregating upto 65,00,000 Equity Shares and Offer for sale aggregating up to 1,20,00,000 Equity Shares (Anchor Allocation portion of 55,50,000 Equity Shares)",
  "issueSize": {
   "freshCr": 98.8,
   "ofsCr": 182.4,
@@ -21,9 +21,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_GUJVICTORY.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_GUJVICTORY.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_GUJVICTORY.zip"
  },
- "fetchedAt": "2026-12-03T09:31:08.138Z",
+ "fetchedAt": "2026-12-04T12:35:36.137Z",
  "slug": "gujarat-victory-forgings",
  "symbol": "GUJVICTORY",
  "board": "mainboard",

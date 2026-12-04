@@ -1,9 +1,58 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.15,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 11359743,
+    "bid": 2771085,
+    "times": 0.24
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 5679871,
+    "bid": 29835,
+    "times": 0.01
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 3786581,
+    "bid": 17510,
+    "times": 0
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 1893290,
+    "bid": 12325,
+    "times": 0.01
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 3786580,
+    "bid": 344080,
+    "times": 0.09
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 20826194,
+    "bid": 3145000,
+    "times": 0.15
+   }
+  ],
+  "asOf": "04-Dec-2026 17:00:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 85,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 2,000 million and Offer for Sale of up to 26,437,236 Equity Shares",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 2,000 million and Offer for Sale of up to 26,437,236 Equity Shares (Anchor Allocation portion of 1,70,39,613 Equity Shares)",
  "issueSize": {
   "freshCr": 200,
   "ofsCr": 462.65,
@@ -22,9 +71,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_TRAVELPLUS.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_TRAVELPLUS.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TRAVELPLUS.zip"
  },
- "fetchedAt": "2026-12-01T15:35:32.062Z",
+ "fetchedAt": "2026-12-04T12:35:48.566Z",
  "slug": "travelstack-tech",
  "symbol": "TRAVELPLUS",
  "board": "mainboard",

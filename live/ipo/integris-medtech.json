@@ -1,9 +1,58 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.08,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 7001924,
+    "bid": 434,
+    "times": 0
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 3625589,
+    "bid": 253270,
+    "times": 0.07
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 2417060,
+    "bid": 119877,
+    "times": 0.05
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 1208529,
+    "bid": 133393,
+    "times": 0.11
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 2417059,
+    "bid": 754168,
+    "times": 0.31
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 13044572,
+    "bid": 1007872,
+    "times": 0.08
+   }
+  ],
+  "asOf": "04-Dec-2026 17:00:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 31,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 6,000 million and Offer for Sale of up to 1,08,37,266 Equity Shares",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 6,000 million and Offer for Sale of up to 1,08,37,266 Equity Shares (including Anchor Allocation portion of 1,05,85,015 Equity Shares)",
  "issueSize": {
   "freshCr": 600,
   "ofsCr": 512.6,
@@ -23,9 +72,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_INTEGRIS.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INTEGRIS.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INTEGRIS.zip"
  },
- "fetchedAt": "2026-12-02T09:35:30.313Z",
+ "fetchedAt": "2026-12-04T12:35:37.254Z",
  "slug": "integris-medtech",
  "symbol": "INTEGRIS",
  "board": "mainboard",

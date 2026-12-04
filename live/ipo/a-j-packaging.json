@@ -1,9 +1,9 @@
 {
  "subscription": {
-  "total": 20.17,
+  "total": 26.71,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "03-Dec-2026 15:00:00",
+  "asOf": "03-Dec-2026 18:57:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 800,
@@ -30,7 +30,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_AJPACK.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_AJPACK.zip"
  },
- "fetchedAt": "2026-12-03T09:36:03.134Z",
+ "fetchedAt": "2026-12-04T12:35:51.129Z",
  "slug": "a-j-packaging",
  "symbol": "AJPACK",
  "board": "sme",

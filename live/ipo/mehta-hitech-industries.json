@@ -1,0 +1,30 @@
+{
+ "subscription": null,
+ "lotSize": 60,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue of upto 6,396,000 Equity Shares (Including Eligible Employee Reservation portion of up to 1,20,000 Equity Shares)",
+ "issueSize": {
+  "freshCr": 153.5,
+  "ofsCr": 0,
+  "totalCr": 153.5,
+  "method": "Calculated at ₹240 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "Rs. 22 per equity share to Eligible Employees",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Beeline Capital Advisors Private Limited"
+ ],
+ "registrar": "KFIN Technologies Limited",
+ "registrarContact": "M. Murali Krishna , +91 40 67162222, mehta.ipo@kfintech.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MEHTAHITEC.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MEHTAHITEC.zip"
+ },
+ "fetchedAt": "2026-12-04T12:35:30.710Z",
+ "slug": "mehta-hitech-industries",
+ "symbol": "MEHTAHITEC",
+ "board": "mainboard",
+ "name": "Mehta Hitech Industries Limited"
+}

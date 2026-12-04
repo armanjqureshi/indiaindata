@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 0.21,
+  "total": 0.66,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 15214285,
-    "bid": 6351615,
-    "times": 0.42
+    "bid": 24343335,
+    "times": 1.6
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 11410715,
-    "bid": 617085,
-    "times": 0.05
+    "bid": 3533760,
+    "times": 0.31
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 7607144,
-    "bid": 246375,
-    "times": 0.03
+    "bid": 2427435,
+    "times": 0.32
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 3803571,
-    "bid": 370710,
-    "times": 0.1
+    "bid": 1106325,
+    "times": 0.29
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 26625000,
-    "bid": 3994380,
-    "times": 0.15
+    "bid": 7331310,
+    "times": 0.28
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 131578,
-    "bid": 125550,
-    "times": 0.95
+    "bid": 232335,
+    "times": 1.77
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 53381578,
-    "bid": 11088630,
-    "times": 0.21
+    "bid": 35440740,
+    "times": 0.66
    }
   ],
-  "asOf": "03-Dec-2026 15:00:00",
+  "asOf": "04-Dec-2026 18:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 135,
@@ -80,7 +80,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SWARA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SWARA.zip"
  },
- "fetchedAt": "2026-12-03T09:35:57.562Z",
+ "fetchedAt": "2026-12-04T12:35:50.181Z",
  "slug": "swara-baby-products",
  "symbol": "SWARA",
  "board": "mainboard",
