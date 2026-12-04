@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-03T15:00:20.751Z",
+ "runAt": "2026-12-04T15:55:48.479Z",
  "notes": [
   "2026-11-04 am g585 = 85521 left out: 0.606 of 999 gold, expected about 0.585"
  ],
@@ -9,13 +9,13 @@
  "pdfRows": 22,
  "today": {
   "status": "parsed",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "am": true,
   "pm": true
  },
- "days": 114,
+ "days": 115,
  "latest": {
-  "d": "2026-12-03",
+  "d": "2026-12-04",
   "session": "pm"
  },
  "changed": true
