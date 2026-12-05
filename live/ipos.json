@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T18:37:03.370Z",
+ "updatedAt": "2026-12-05T18:36:59.869Z",
  "lastPriceSession": "2026-12-04",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -8807,82 +8807,6 @@
    "lastClose": 138.02,
    "lastCloseDate": "2026-12-04",
    "gainPct": -29.2,
-   "hasDetail": false
-  },
-  {
-   "slug": "encompass-design-india",
-   "symbol": "ENCOMPAS",
-   "board": "sme",
-   "name": "Encompass Design India Limited",
-   "status": "listed",
-   "open": "2025-12-05",
-   "close": "2025-12-09",
-   "listingDate": "2025-12-12",
-   "timetable": {
-    "open": "2025-12-05",
-    "close": "2025-12-09",
-    "allotment": null,
-    "refunds": null,
-    "demat": null,
-    "listing": "2025-12-12",
-    "expected": {}
-   },
-   "priceLow": 101,
-   "priceHigh": 107,
-   "issuePrice": 107,
-   "lotSize": null,
-   "lotValue": null,
-   "sizeCr": null,
-   "subscription": null,
-   "subscriptionAsOf": null,
-   "listing": {
-    "date": "2025-12-12",
-    "open": 203.3,
-    "close": 193.15,
-    "source": "NSE end-of-day file for the listing date"
-   },
-   "listingGainPct": 90,
-   "lastClose": 235.9,
-   "lastCloseDate": "2026-12-04",
-   "gainPct": 120.5,
-   "hasDetail": false
-  },
-  {
-   "slug": "flywings-simulator-training-centre",
-   "symbol": "FWSTC",
-   "board": "sme",
-   "name": "Flywings Simulator Training Centre Limited",
-   "status": "listed",
-   "open": "2025-12-05",
-   "close": "2025-12-09",
-   "listingDate": "2025-12-12",
-   "timetable": {
-    "open": "2025-12-05",
-    "close": "2025-12-09",
-    "allotment": null,
-    "refunds": null,
-    "demat": null,
-    "listing": "2025-12-12",
-    "expected": {}
-   },
-   "priceLow": 181,
-   "priceHigh": 191,
-   "issuePrice": 191,
-   "lotSize": null,
-   "lotValue": null,
-   "sizeCr": null,
-   "subscription": null,
-   "subscriptionAsOf": null,
-   "listing": {
-    "date": "2025-12-12",
-    "open": 195,
-    "close": 204.75,
-    "source": "NSE end-of-day file for the listing date"
-   },
-   "listingGainPct": 2.1,
-   "lastClose": 161.85,
-   "lastCloseDate": "2026-12-04",
-   "gainPct": -15.3,
    "hasDetail": false
   }
  ]
