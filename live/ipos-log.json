@@ -1,9 +1,8 @@
 {
- "runAt": "2026-12-05T18:35:25.753Z",
+ "runAt": "2026-12-06T18:35:24.464Z",
  "notes": [
-  "NSE past issues: 1501; series {\"Equity\":581,\"SME\":788,\"DEBT\":118,\"InvIT\":8,\"REIT\":6}; keys company,htmSym,ipoEndDate,ipoStartDate,issuePrice,issueType,linkRemovalDate,listingDate,priceRange,securityType,symbol,symbolOld",
-  "kept MONOMARK: not in NSE lists, bidding closed 2026-12-04, not yet listed",
-  "kept SWARA: not in NSE lists, bidding closed 2026-12-04, not yet listed",
+  "NSE past issues: 1503; series {\"Equity\":583,\"SME\":788,\"DEBT\":118,\"InvIT\":8,\"REIT\":6}; keys company,htmSym,ipoEndDate,ipoStartDate,issuePrice,issueType,linkRemovalDate,listingDate,priceRange,securityType,symbol,symbolOld",
+  "main bhavcopy 2026-12-07: HTTP 404",
   "1375 issues; 19 detail pages refreshed; last price session 2026-12-04"
  ],
  "errors": []
