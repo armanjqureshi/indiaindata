@@ -11,10 +11,10 @@
  "issueType": "Fixed Price",
  "issueSizeText": "Initial Public Offer comprising of Fresh Issue up to 29,20,000 Equity Shares and Offer for Sales up to 6,80,000 Equity Shares (Including Market maker portion of 1,80,000 Equity Shares)",
  "issueSize": {
-  "freshCr": 28.91,
-  "ofsCr": 6.73,
-  "totalCr": 35.64,
-  "method": "Calculated at ₹99 per share from the issue size NSE publishes"
+  "freshCr": 41.46,
+  "ofsCr": 9.66,
+  "totalCr": 51.12,
+  "method": "Calculated at ₹142 per share from the issue size NSE publishes"
  },
  "employeeDiscount": null,
  "retailMax": null,
@@ -27,7 +27,7 @@
  "documents": {
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_AIRPRO.zip"
  },
- "fetchedAt": "2026-12-01T15:35:44.052Z",
+ "fetchedAt": "2026-12-07T09:36:16.555Z",
  "slug": "airpro-technology-india",
  "symbol": "AIRPRO",
  "board": "sme",

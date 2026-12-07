@@ -11,10 +11,10 @@
  "issueType": "Book Building",
  "issueSizeText": "Initial Public Offer comprising of fresh issue of up to 65,96,000 Equity Shares (including Market Maker portion of 3,30,000 Equity Shares)",
  "issueSize": {
-  "freshCr": 93.66,
+  "freshCr": 161.6,
   "ofsCr": 0,
-  "totalCr": 93.66,
-  "method": "Calculated at ₹142 per share from the issue size NSE publishes"
+  "totalCr": 161.6,
+  "method": "Calculated at ₹245 per share from the issue size NSE publishes"
  },
  "employeeDiscount": null,
  "retailMax": null,
@@ -28,7 +28,7 @@
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SHREESIDHI.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SHREESIDHI.zip"
  },
- "fetchedAt": "2026-11-27T12:35:44.594Z",
+ "fetchedAt": "2026-12-07T09:36:27.895Z",
  "slug": "shree-siddhivinayak-greentech-industries",
  "symbol": "SHREESIDHI",
  "board": "sme",

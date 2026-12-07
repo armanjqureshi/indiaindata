@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 0.16,
+  "total": 0.19,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 7001924,
-    "bid": 21545,
+    "bid": 23684,
     "times": 0
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 3625589,
-    "bid": 627936,
-    "times": 0.17
+    "bid": 815145,
+    "times": 0.22
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 2417060,
-    "bid": 361367,
-    "times": 0.15
+    "bid": 457591,
+    "times": 0.19
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 1208529,
-    "bid": 266569,
-    "times": 0.22
+    "bid": 357554,
+    "times": 0.3
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 2417059,
-    "bid": 1375191,
-    "times": 0.57
+    "bid": 1644271,
+    "times": 0.68
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 13044572,
-    "bid": 2024672,
-    "times": 0.16
+    "bid": 2483100,
+    "times": 0.19
    }
   ],
-  "asOf": "07-Dec-2026 12:03:00",
+  "asOf": "07-Dec-2026 15:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 31,
@@ -75,7 +75,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INTEGRIS.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INTEGRIS.zip"
  },
- "fetchedAt": "2026-12-07T06:35:56.448Z",
+ "fetchedAt": "2026-12-07T09:35:44.782Z",
  "slug": "integris-medtech",
  "symbol": "INTEGRIS",
  "board": "mainboard",

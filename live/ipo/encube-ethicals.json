@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 9.14,
+  "total": 44.83,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 9030401,
-    "bid": 22705474,
-    "times": 2.51
+    "bid": 926019798,
+    "times": 102.54
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 6772800,
-    "bid": 208325260,
-    "times": 30.76
+    "bid": 394575280,
+    "times": 58.26
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 4515200,
-    "bid": 163162120,
-    "times": 36.14
+    "bid": 311518592,
+    "times": 68.99
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 2257600,
-    "bid": 45163140,
-    "times": 20
+    "bid": 83056688,
+    "times": 36.79
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 15803200,
-    "bid": 58740902,
-    "times": 3.72
+    "bid": 101950530,
+    "times": 6.45
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 141341,
-    "bid": 486530,
-    "times": 3.44
+    "bid": 711238,
+    "times": 5.03
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 31747742,
-    "bid": 290258166,
-    "times": 9.14
+    "bid": 1423256846,
+    "times": 44.83
    }
   ],
-  "asOf": "07-Dec-2026 12:03:00",
+  "asOf": "07-Dec-2026 15:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 22,
@@ -81,7 +81,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ENCUBE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ENCUBE.zip"
  },
- "fetchedAt": "2026-12-07T06:36:12.423Z",
+ "fetchedAt": "2026-12-07T09:35:51.019Z",
  "slug": "encube-ethicals",
  "symbol": "ENCUBE",
  "board": "mainboard",
