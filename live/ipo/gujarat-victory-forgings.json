@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 0.61,
+  "total": 0.68,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 3700000,
-    "bid": 2632868,
-    "times": 0.71
+    "bid": 2672852,
+    "times": 0.72
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 2775000,
-    "bid": 2370914,
-    "times": 0.85
+    "bid": 2951368,
+    "times": 1.06
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 1850000,
-    "bid": 1713040,
-    "times": 0.93
+    "bid": 2105922,
+    "times": 1.14
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 925000,
-    "bid": 657874,
-    "times": 0.71
+    "bid": 845446,
+    "times": 0.91
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 6475000,
-    "bid": 2863364,
-    "times": 0.44
+    "bid": 3167948,
+    "times": 0.49
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 12950000,
-    "bid": 7867146,
-    "times": 0.61
+    "bid": 8792168,
+    "times": 0.68
    }
   ],
-  "asOf": "07-Dec-2026 16:00:00",
+  "asOf": "07-Dec-2026 17:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 98,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_GUJVICTORY.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_GUJVICTORY.zip"
  },
- "fetchedAt": "2026-12-07T10:36:01.904Z",
+ "fetchedAt": "2026-12-07T12:35:44.998Z",
  "slug": "gujarat-victory-forgings",
  "symbol": "GUJVICTORY",
  "board": "mainboard",

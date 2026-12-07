@@ -1,0 +1,33 @@
+{
+ "subscription": null,
+ "lotSize": 42,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 9,000 million and Offer for Sale of up to 8,078,966 Equity Shares",
+ "issueSize": {
+  "freshCr": 900,
+  "ofsCr": 283.57,
+  "totalCr": 1183.57,
+  "method": "Calculated at ₹351 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "NA",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "ICICI Securities Limited",
+  "IIFL Capital Services Limited",
+  "JM Financial Limited",
+  "SBI Capital Markets Limited"
+ ],
+ "registrar": "KFin Technologies Limited",
+ "registrarContact": "Williams R, +91 406716 2222, veritas.ipo@kfintech.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_VERITASFIN.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_VERITASFIN.zip"
+ },
+ "fetchedAt": "2026-12-07T12:35:30.771Z",
+ "slug": "veritas-finance",
+ "symbol": "VERITASFIN",
+ "board": "mainboard",
+ "name": "Veritas Finance Limited"
+}

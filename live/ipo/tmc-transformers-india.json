@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 0.46,
+  "total": 0.52,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 2690670,
-    "bid": 0,
+    "bid": 1610,
     "times": 0
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 1345335,
-    "bid": 729629,
-    "times": 0.54
+    "bid": 888007,
+    "times": 0.66
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 896890,
-    "bid": 408986,
-    "times": 0.46
+    "bid": 511658,
+    "times": 0.57
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 448445,
-    "bid": 320643,
-    "times": 0.72
+    "bid": 376349,
+    "times": 0.84
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 896890,
-    "bid": 1524302,
-    "times": 1.7
+    "bid": 1633207,
+    "times": 1.82
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 36363,
-    "bid": 53912,
-    "times": 1.48
+    "bid": 57684,
+    "times": 1.59
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 4969258,
-    "bid": 2307843,
-    "times": 0.46
+    "bid": 2580508,
+    "times": 0.52
    }
   ],
-  "asOf": "07-Dec-2026 16:03:00",
+  "asOf": "07-Dec-2026 17:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 23,
@@ -80,7 +80,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_TMCINDIA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TMCINDIA.zip"
  },
- "fetchedAt": "2026-12-07T10:36:08.663Z",
+ "fetchedAt": "2026-12-07T12:35:53.077Z",
  "slug": "tmc-transformers-india",
  "symbol": "TMCINDIA",
  "board": "mainboard",

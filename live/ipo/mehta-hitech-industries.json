@@ -3,7 +3,7 @@
  "lotSize": 60,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public Offer comprising of Fresh Issue of upto 6,396,000 Equity Shares (Including Eligible Employee Reservation portion of up to 1,20,000 Equity Shares)",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue of upto 6,396,000 Equity Shares (Including Eligible Employee Reservation portion of up to 1,20,000 Equity Shares and Anchor allocation portion of 18,82,800 Equity Shares)",
  "issueSize": {
   "freshCr": 153.5,
   "ofsCr": 0,
@@ -20,9 +20,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MEHTAHITEC.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MEHTAHITEC.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MEHTAHITEC.zip"
  },
- "fetchedAt": "2026-12-04T12:35:30.710Z",
+ "fetchedAt": "2026-12-07T12:35:38.396Z",
  "slug": "mehta-hitech-industries",
  "symbol": "MEHTAHITEC",
  "board": "mainboard",
