@@ -1,5 +1,11 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.01,
+  "totalMethod": "NSE",
+  "categories": [],
+  "asOf": "07-Dec-2026 12:03:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 1600,
  "faceValue": 0.1,
  "issueType": "Fixed Price",
@@ -21,7 +27,7 @@
  "documents": {
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_YOGIRAJ.zip"
  },
- "fetchedAt": "2026-12-04T12:35:36.947Z",
+ "fetchedAt": "2026-12-07T06:35:51.084Z",
  "slug": "yogiraj-powertech",
  "symbol": "YOGIRAJ",
  "board": "sme",

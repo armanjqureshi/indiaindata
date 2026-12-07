@@ -1,9 +1,9 @@
 {
  "subscription": {
-  "total": 0.24,
+  "total": 0.28,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "04-Dec-2026 17:00:00",
+  "asOf": "07-Dec-2026 12:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1200,
@@ -27,7 +27,7 @@
  "documents": {
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SBTAPES.zip"
  },
- "fetchedAt": "2026-12-04T12:35:48.966Z",
+ "fetchedAt": "2026-12-07T06:36:12.117Z",
  "slug": "shree-balajee-tapes-and-packaging",
  "symbol": "SBTAPES",
  "board": "sme",
