@@ -2,8 +2,8 @@
  "subscription": null,
  "lotSize": 67,
  "faceValue": null,
- "issueType": "Book Building",
- "issueSizeText": "Initial Public Offer comprising of Fresh issue aggregating up to Rs. 8000 million and Offer for Sale aggregating up to Rs. 1750 million",
+ "issueType": "100% Book Building",
+ "issueSizeText": "Initial Public Offer comprising of Fresh issue aggregating up to Rs. 8000 million and Offer for Sale aggregating up to Rs. 1750 million (including Anchor Allocation portion of 1,31,75,673 Equity Shares)",
  "issueSize": {
   "freshCr": 800,
   "ofsCr": 175,
@@ -22,9 +22,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_MILEGEARS.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MILEGEARS.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MILEGEARS.zip"
  },
- "fetchedAt": "2026-12-04T12:35:35.755Z",
+ "fetchedAt": "2026-12-07T15:35:50.148Z",
  "slug": "milestone-gears",
  "symbol": "MILEGEARS",
  "board": "mainboard",

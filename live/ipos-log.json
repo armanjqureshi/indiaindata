@@ -1,8 +1,8 @@
 {
- "runAt": "2026-12-07T12:35:28.114Z",
+ "runAt": "2026-12-07T15:35:25.979Z",
  "notes": [
   "NSE past issues: 1503; series {\"Equity\":583,\"SME\":788,\"DEBT\":118,\"InvIT\":8,\"REIT\":6}; keys company,htmSym,ipoEndDate,ipoStartDate,issuePrice,issueType,linkRemovalDate,listingDate,priceRange,securityType,symbol,symbolOld",
-  "1377 issues; 21 detail pages refreshed; last price session 2026-12-07"
+  "1378 issues; 22 detail pages refreshed; last price session 2026-12-07"
  ],
  "errors": []
 }
