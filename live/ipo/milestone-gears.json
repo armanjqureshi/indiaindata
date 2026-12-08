@@ -1,5 +1,54 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.01,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 9241705,
+    "bid": 0,
+    "times": 0
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 6931279,
+    "bid": 14137,
+    "times": 0
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 4620853,
+    "bid": 0,
+    "times": 0
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 2310426,
+    "bid": 14137,
+    "times": 0.01
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 16172985,
+    "bid": 306659,
+    "times": 0.02
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 32345969,
+    "bid": 320796,
+    "times": 0.01
+   }
+  ],
+  "asOf": "08-Dec-2026 12:03:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 67,
  "faceValue": null,
  "issueType": "100% Book Building",
@@ -25,7 +74,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MILEGEARS.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MILEGEARS.zip"
  },
- "fetchedAt": "2026-12-07T15:35:50.148Z",
+ "fetchedAt": "2026-12-08T06:35:44.645Z",
  "slug": "milestone-gears",
  "symbol": "MILEGEARS",
  "board": "mainboard",

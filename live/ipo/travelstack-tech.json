@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 0.26,
+  "total": 0.37,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 11359743,
-    "bid": 4485365,
-    "times": 0.39
+    "bid": 6199730,
+    "times": 0.55
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 5679871,
-    "bid": 109905,
+    "bid": 136595,
     "times": 0.02
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 3786581,
-    "bid": 29240,
+    "bid": 41055,
     "times": 0.01
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 1893290,
-    "bid": 80665,
-    "times": 0.04
+    "bid": 95540,
+    "times": 0.05
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 3786580,
-    "bid": 914430,
-    "times": 0.24
+    "bid": 1297185,
+    "times": 0.34
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 20826194,
-    "bid": 5509700,
-    "times": 0.26
+    "bid": 7633510,
+    "times": 0.37
    }
   ],
-  "asOf": "07-Dec-2026 17:00:00",
+  "asOf": "08-Dec-2026 12:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 85,
@@ -74,7 +74,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_TRAVELPLUS.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TRAVELPLUS.zip"
  },
- "fetchedAt": "2026-12-07T12:35:53.349Z",
+ "fetchedAt": "2026-12-08T06:35:46.563Z",
  "slug": "travelstack-tech",
  "symbol": "TRAVELPLUS",
  "board": "mainboard",
