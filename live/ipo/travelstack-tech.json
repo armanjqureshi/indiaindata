@@ -35,18 +35,18 @@
     "key": "retail",
     "label": "Retail",
     "offered": 3786580,
-    "bid": 3079125,
-    "times": 0.81
+    "bid": 3107940,
+    "times": 0.82
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 20826194,
-    "bid": 19939555,
+    "bid": 19968370,
     "times": 0.96
    }
   ],
-  "asOf": "08-Dec-2026 17:54:00",
+  "asOf": "08-Dec-2026 18:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 85,
@@ -74,7 +74,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_TRAVELPLUS.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TRAVELPLUS.zip"
  },
- "fetchedAt": "2026-12-08T12:28:37.541Z",
+ "fetchedAt": "2026-12-08T12:35:47.880Z",
  "slug": "travelstack-tech",
  "symbol": "TRAVELPLUS",
  "board": "mainboard",
