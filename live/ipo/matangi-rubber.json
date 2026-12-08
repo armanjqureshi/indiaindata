@@ -54,10 +54,10 @@
  "issueType": "Book Building",
  "issueSizeText": "Initial Public Offering comprising of Fresh Issue up to 57,61,831 Equity shares and Offer for Sale upto 15,15,150 Equity Shares (Including Anchor Allocation portion of 21,83,090 Equity Shares)",
  "issueSize": {
-  "freshCr": 57.04,
-  "ofsCr": 15,
-  "totalCr": 72.04,
-  "method": "Calculated at ₹99 per share from the issue size NSE publishes"
+  "freshCr": 99.1,
+  "ofsCr": 26.06,
+  "totalCr": 125.16,
+  "method": "Calculated at ₹172 per share from the issue size NSE publishes"
  },
  "employeeDiscount": "NA",
  "retailMax": "Rs. 2,00,000",
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MATANGI.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MATANGI.zip"
  },
- "fetchedAt": "2026-12-07T09:36:06.351Z",
+ "fetchedAt": "2026-12-08T00:08:46.138Z",
  "slug": "matangi-rubber",
  "symbol": "MATANGI",
  "board": "mainboard",

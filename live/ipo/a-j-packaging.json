@@ -11,10 +11,10 @@
  "issueType": "Book Building",
  "issueSizeText": "Initial Public Offer comprising of Fresh issue of up to 27,50,000 Equity Shares and Offer for sale up to 2,50,000 Equity Shares (including Market Maker portion of 1,50,400 Equity Shares and Anchor Allocation 8,40,000 Equity Shares)",
  "issueSize": {
-  "freshCr": 52.53,
-  "ofsCr": 4.78,
-  "totalCr": 57.3,
-  "method": "Calculated at ₹191 per share from the issue size NSE publishes"
+  "freshCr": 49.5,
+  "ofsCr": 4.5,
+  "totalCr": 54,
+  "method": "Calculated at ₹180 per share from the issue size NSE publishes"
  },
  "employeeDiscount": null,
  "retailMax": null,
@@ -30,7 +30,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_AJPACK.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_AJPACK.zip"
  },
- "fetchedAt": "2026-12-07T09:36:11.473Z",
+ "fetchedAt": "2026-12-08T00:08:51.268Z",
  "slug": "a-j-packaging",
  "symbol": "AJPACK",
  "board": "sme",
