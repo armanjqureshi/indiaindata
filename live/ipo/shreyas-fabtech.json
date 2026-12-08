@@ -1,9 +1,9 @@
 {
  "subscription": {
-  "total": 2.18,
+  "total": 2.3,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "08-Dec-2026 15:03:00",
+  "asOf": "08-Dec-2026 17:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 2000,
@@ -29,7 +29,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SFABTECH.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SFABTECH.zip"
  },
- "fetchedAt": "2026-12-08T09:35:49.843Z",
+ "fetchedAt": "2026-12-08T12:28:22.136Z",
  "slug": "shreyas-fabtech",
  "symbol": "SFABTECH",
  "board": "sme",

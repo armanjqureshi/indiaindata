@@ -1,0 +1,32 @@
+{
+ "subscription": null,
+ "lotSize": 35,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offering comprising of Fresh Issue aggregating up to Rs. 6,800 million and Offer for Sale aggregating upto Rs. 2,870 million.",
+ "issueSize": {
+  "freshCr": 680,
+  "ofsCr": 287,
+  "totalCr": 967,
+  "method": "Calculated at ₹422 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "NA",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "IIFL Capital Services Limited",
+  "Motilal Oswal Investment Advisors Limited",
+  "Nuvama Wealth Management Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 8108114949 , lalbabaengineering.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_LALBABA.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_LALBABA.zip"
+ },
+ "fetchedAt": "2026-12-08T12:27:56.218Z",
+ "slug": "lalbaba-engineering",
+ "symbol": "LALBABA",
+ "board": "mainboard",
+ "name": "Lalbaba Engineering Limited"
+}

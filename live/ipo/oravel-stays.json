@@ -1,0 +1,37 @@
+{
+ "subscription": null,
+ "lotSize": 1153,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 33,500 million (Including Eligible Employee Reservation portion aggregating up to Rs.10 million)",
+ "issueSize": {
+  "freshCr": 3350,
+  "ofsCr": 0,
+  "totalCr": 3350,
+  "method": "Calculated at ₹13 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "Re. 1 per equity share to Eligible Employees",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Axis Capital Limited",
+  "Citigroup Global Markets India Private Limited",
+  "Goldman Sachs (India) Securities Private Limited",
+  "ICICI Securities Limited",
+  "InCred Capital Financial Services Limited",
+  "Intensive Fiscal Services Private Limited",
+  "JM Financial Limited",
+  "SBI Capital Markets Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 81081 14949, oravelstays.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_PRISMOYO.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_PRISMOYO.zip"
+ },
+ "fetchedAt": "2026-12-08T12:27:46.196Z",
+ "slug": "oravel-stays",
+ "symbol": "PRISMOYO",
+ "board": "mainboard",
+ "name": "Oravel Stays Limited"
+}

@@ -3,7 +3,7 @@
  "lotSize": 1200,
  "faceValue": 0.1,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public Offer comprising of fresh issue of up to 51,96,000 Equity Shares (including Market Maker portion of 2,64,000 Equity Shares)",
+ "issueSizeText": "Initial Public Offer comprising of fresh issue of up to 51,96,000 Equity Shares (including Market Maker portion of 2,64,000 Equity Shares and Anchor Allocation portion of 5,91,600 Equity Shares)",
  "issueSize": {
   "freshCr": 55.08,
   "ofsCr": 0,
@@ -20,9 +20,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ACOL.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ACOL.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ACOL.zip"
  },
- "fetchedAt": "2026-12-07T06:35:34.831Z",
+ "fetchedAt": "2026-12-08T12:28:11.146Z",
  "slug": "aditya-creative-ornaments",
  "symbol": "ACOL",
  "board": "sme",
