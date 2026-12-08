@@ -35,18 +35,18 @@
     "key": "retail",
     "label": "Retail",
     "offered": 2417059,
-    "bid": 4715193,
+    "bid": 4716061,
     "times": 1.95
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 13044572,
-    "bid": 25490401,
+    "bid": 25491269,
     "times": 1.95
    }
   ],
-  "asOf": "08-Dec-2026 18:00:00",
+  "asOf": "08-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 31,
@@ -75,7 +75,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INTEGRIS.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INTEGRIS.zip"
  },
- "fetchedAt": "2026-12-08T12:35:47.433Z",
+ "fetchedAt": "2026-12-08T15:36:20.110Z",
  "slug": "integris-medtech",
  "symbol": "INTEGRIS",
  "board": "mainboard",

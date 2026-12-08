@@ -3,7 +3,7 @@
  "lotSize": 115,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 7,500 million and Offer for Sale of up to 57,234,563 Equity Shares (Including Eligible Employee Reservation portion aggregating up to Rs. 100 million)",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 7,500 million and Offer for Sale of up to 57,234,563 Equity Shares (Including Eligible Employee Reservation portion aggregating up to Rs. 100 million and Anchor Investor Portion of 3,42,47,291 Equity Shares)",
  "issueSize": {
   "freshCr": 750,
   "ofsCr": 744.05,
@@ -25,9 +25,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_INCRDFIN.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INCRDFIN.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INCRDFIN.zip"
  },
- "fetchedAt": "2026-12-07T15:35:34.352Z",
+ "fetchedAt": "2026-12-08T15:35:58.353Z",
  "slug": "incred-holdings",
  "symbol": "INCRDFIN",
  "board": "mainboard",

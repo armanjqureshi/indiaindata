@@ -55,9 +55,9 @@
  "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 1920 million and Offer for Sale of up to 8,835,382 Equity Shares (Anchor Allocation portion of 84,99,483 Equity Shares)",
  "issueSize": {
   "freshCr": 192,
-  "ofsCr": 120.16,
-  "totalCr": 312.16,
-  "method": "Calculated at ₹136 per share from the issue size NSE publishes"
+  "ofsCr": 168.76,
+  "totalCr": 360.76,
+  "method": "Calculated at ₹191 per share from the issue size NSE publishes"
  },
  "employeeDiscount": null,
  "retailMax": "Rs. 2,00,000",
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_FOODLINK.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_FOODLINK.zip"
  },
- "fetchedAt": "2026-12-07T09:36:22.318Z",
+ "fetchedAt": "2026-12-08T15:37:11.627Z",
  "slug": "foodlink-f-and-b-holdings-india",
  "symbol": "FOODLINK",
  "board": "mainboard",

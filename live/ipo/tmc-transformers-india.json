@@ -35,7 +35,7 @@
     "key": "retail",
     "label": "Retail",
     "offered": 896890,
-    "bid": 4529459,
+    "bid": 4529988,
     "times": 5.05
    },
    {
@@ -49,11 +49,11 @@
     "key": "total",
     "label": "Total",
     "offered": 4969258,
-    "bid": 16502638,
+    "bid": 16503167,
     "times": 3.32
    }
   ],
-  "asOf": "08-Dec-2026 18:00:00",
+  "asOf": "08-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 23,
@@ -80,7 +80,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_TMCINDIA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TMCINDIA.zip"
  },
- "fetchedAt": "2026-12-08T12:35:47.815Z",
+ "fetchedAt": "2026-12-08T15:36:25.333Z",
  "slug": "tmc-transformers-india",
  "symbol": "TMCINDIA",
  "board": "mainboard",
