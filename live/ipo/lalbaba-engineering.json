@@ -3,7 +3,7 @@
  "lotSize": 35,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public Offering comprising of Fresh Issue aggregating up to Rs. 6,800 million and Offer for Sale aggregating upto Rs. 2,870 million.",
+ "issueSizeText": "Initial Public Offering comprising of Fresh Issue aggregating up to Rs. 6,800 million and Offer for Sale aggregating upto Rs. 2,870 million. (Including Anchor allocation portion of 68,74,405 Equity Shares)",
  "issueSize": {
   "freshCr": 680,
   "ofsCr": 287,
@@ -22,9 +22,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_LALBABA.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_LALBABA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_LALBABA.zip"
  },
- "fetchedAt": "2026-12-08T12:27:56.218Z",
+ "fetchedAt": "2026-12-09T15:35:53.367Z",
  "slug": "lalbaba-engineering",
  "symbol": "LALBABA",
  "board": "mainboard",
