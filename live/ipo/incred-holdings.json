@@ -1,5 +1,61 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.02,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 22502257,
+    "bid": 0,
+    "times": 0
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 17609575,
+    "bid": 354085,
+    "times": 0.02
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 11739717,
+    "bid": 215625,
+    "times": 0.02
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 5869858,
+    "bid": 138460,
+    "times": 0.02
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 41089008,
+    "bid": 1058000,
+    "times": 0.03
+   },
+   {
+    "key": "employee",
+    "label": "Employees",
+    "offered": 900900,
+    "bid": 67850,
+    "times": 0.08
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 82101740,
+    "bid": 1479935,
+    "times": 0.02
+   }
+  ],
+  "asOf": "09-Dec-2026 12:03:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 115,
  "faceValue": null,
  "issueType": "Book Building",
@@ -28,7 +84,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INCRDFIN.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INCRDFIN.zip"
  },
- "fetchedAt": "2026-12-08T15:35:58.353Z",
+ "fetchedAt": "2026-12-09T06:35:35.575Z",
  "slug": "incred-holdings",
  "symbol": "INCRDFIN",
  "board": "mainboard",

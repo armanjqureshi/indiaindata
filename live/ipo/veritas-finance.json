@@ -1,5 +1,54 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.01,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 6890188,
+    "bid": 0,
+    "times": 0
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 5265899,
+    "bid": 9114,
+    "times": 0
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 3510600,
+    "bid": 0,
+    "times": 0
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 1755299,
+    "bid": 9114,
+    "times": 0.01
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 12287098,
+    "bid": 132846,
+    "times": 0.01
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 24443185,
+    "bid": 141960,
+    "times": 0.01
+   }
+  ],
+  "asOf": "09-Dec-2026 12:00:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 42,
  "faceValue": null,
  "issueType": "Book Building",
@@ -26,7 +75,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_VERITASFIN.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_VERITASFIN.zip"
  },
- "fetchedAt": "2026-12-08T15:36:03.457Z",
+ "fetchedAt": "2026-12-09T06:35:35.807Z",
  "slug": "veritas-finance",
  "symbol": "VERITASFIN",
  "board": "mainboard",
