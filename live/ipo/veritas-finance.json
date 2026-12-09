@@ -14,39 +14,39 @@
     "key": "nii",
     "label": "NII",
     "offered": 5265899,
-    "bid": 34146,
+    "bid": 56910,
     "times": 0.01
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 3510600,
-    "bid": 11508,
-    "times": 0
+    "bid": 22932,
+    "times": 0.01
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 1755299,
-    "bid": 22638,
-    "times": 0.01
+    "bid": 33978,
+    "times": 0.02
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 12287098,
-    "bid": 286818,
-    "times": 0.02
+    "bid": 337722,
+    "times": 0.03
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 24443185,
-    "bid": 1179948,
+    "bid": 1253616,
     "times": 0.05
    }
   ],
-  "asOf": "09-Dec-2026 15:03:00",
+  "asOf": "09-Dec-2026 17:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 42,
@@ -75,7 +75,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_VERITASFIN.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_VERITASFIN.zip"
  },
- "fetchedAt": "2026-12-09T09:35:42.790Z",
+ "fetchedAt": "2026-12-09T12:35:49.777Z",
  "slug": "veritas-finance",
  "symbol": "VERITASFIN",
  "board": "mainboard",

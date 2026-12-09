@@ -1,0 +1,32 @@
+{
+ "subscription": null,
+ "lotSize": 118,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 4,250 million and Offer for Sale of up to 7,12,25,656 Equity Shares (Including Eligible Employee Reservation portion aggregating up to Rs. 40 million)",
+ "issueSize": {
+  "freshCr": 425,
+  "ofsCr": 904.57,
+  "totalCr": 1329.57,
+  "method": "Calculated at ₹127 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "Rs. 9 per equity share to Eligible Employees",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "ICICI Securities Limited",
+  "Avendus Capital Private Limited",
+  "IIFL Capital Services Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 81081 14949, atomberg.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ATOMBERG.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ATOMBERG.zip"
+ },
+ "fetchedAt": "2026-12-09T12:35:33.621Z",
+ "slug": "atomberg-technologies",
+ "symbol": "ATOMBERG",
+ "board": "mainboard",
+ "name": "Atomberg Technologies Limited"
+}

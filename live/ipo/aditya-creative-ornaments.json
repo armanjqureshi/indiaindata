@@ -1,9 +1,9 @@
 {
  "subscription": {
-  "total": 0.27,
+  "total": 0.46,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "09-Dec-2026 15:03:00",
+  "asOf": "09-Dec-2026 17:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1200,
@@ -29,7 +29,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ACOL.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ACOL.zip"
  },
- "fetchedAt": "2026-12-09T09:35:47.888Z",
+ "fetchedAt": "2026-12-09T12:35:50.131Z",
  "slug": "aditya-creative-ornaments",
  "symbol": "ACOL",
  "board": "sme",

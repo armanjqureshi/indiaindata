@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 4.28,
+  "total": 5.75,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 1255200,
-    "bid": 1946760,
-    "times": 1.55
+    "bid": 1983540,
+    "times": 1.58
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 941400,
-    "bid": 8335920,
-    "times": 8.85
+    "bid": 12865740,
+    "times": 13.67
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 627600,
-    "bid": 5426220,
-    "times": 8.65
+    "bid": 8608080,
+    "times": 13.72
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 313800,
-    "bid": 2909700,
-    "times": 9.27
+    "bid": 4257660,
+    "times": 13.57
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 2196600,
-    "bid": 8791380,
-    "times": 4
+    "bid": 10844820,
+    "times": 4.94
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 120000,
-    "bid": 255120,
-    "times": 2.13
+    "bid": 274860,
+    "times": 2.29
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 4513200,
-    "bid": 19329180,
-    "times": 4.28
+    "bid": 25968960,
+    "times": 5.75
    }
   ],
-  "asOf": "09-Dec-2026 15:03:00",
+  "asOf": "09-Dec-2026 17:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 60,
@@ -79,7 +79,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MEHTAHITEC.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MEHTAHITEC.zip"
  },
- "fetchedAt": "2026-12-09T09:35:53.248Z",
+ "fetchedAt": "2026-12-09T12:35:50.464Z",
  "slug": "mehta-hitech-industries",
  "symbol": "MEHTAHITEC",
  "board": "mainboard",
