@@ -35,18 +35,18 @@
     "key": "retail",
     "label": "Retail",
     "offered": 6475000,
-    "bid": 16905686,
+    "bid": 16906176,
     "times": 2.61
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 12950000,
-    "bid": 38636010,
+    "bid": 38636500,
     "times": 2.98
    }
   ],
-  "asOf": "09-Dec-2026 18:00:00",
+  "asOf": "09-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 98,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_GUJVICTORY.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_GUJVICTORY.zip"
  },
- "fetchedAt": "2026-12-09T12:35:51.168Z",
+ "fetchedAt": "2026-12-09T13:47:54.225Z",
  "slug": "gujarat-victory-forgings",
  "symbol": "GUJVICTORY",
  "board": "mainboard",
