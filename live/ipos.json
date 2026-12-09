@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T18:36:41.089Z",
+ "updatedAt": "2026-12-09T00:25:08.903Z",
  "lastPriceSession": "2026-12-08",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -617,10 +617,10 @@
    "symbol": "MONOMARK",
    "board": "mainboard",
    "name": "Monomark Engineering (India) Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-02",
    "close": "2026-12-04",
-   "listingDate": null,
+   "listingDate": "2026-12-09",
    "timetable": {
     "open": "2026-12-02",
     "close": "2026-12-04",
@@ -629,7 +629,6 @@
     "demat": "2026-12-08",
     "listing": "2026-12-09",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -637,7 +636,7 @@
    },
    "priceLow": 60,
    "priceHigh": 65,
-   "issuePrice": null,
+   "issuePrice": 65,
    "lotSize": 225,
    "lotValue": 14625,
    "sizeCr": 175.5,
@@ -655,10 +654,10 @@
    "symbol": "SWARA",
    "board": "mainboard",
    "name": "Swara Baby Products Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-02",
    "close": "2026-12-04",
-   "listingDate": null,
+   "listingDate": "2026-12-09",
    "timetable": {
     "open": "2026-12-02",
     "close": "2026-12-04",
@@ -667,7 +666,6 @@
     "demat": "2026-12-08",
     "listing": "2026-12-09",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -675,7 +673,7 @@
    },
    "priceLow": 105,
    "priceHigh": 111,
-   "issuePrice": null,
+   "issuePrice": 111,
    "lotSize": 135,
    "lotValue": 14985,
    "sizeCr": 800,
