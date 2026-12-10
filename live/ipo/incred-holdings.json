@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 0.51,
+  "total": 0.66,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 22502257,
-    "bid": 38461520,
-    "times": 1.71
+    "bid": 49155830,
+    "times": 2.18
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 17609575,
-    "bid": 895160,
-    "times": 0.05
+    "bid": 1119755,
+    "times": 0.06
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 11739717,
-    "bid": 550505,
+    "bid": 614445,
     "times": 0.05
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 5869858,
-    "bid": 344655,
-    "times": 0.06
+    "bid": 505310,
+    "times": 0.09
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 41089008,
-    "bid": 2486760,
-    "times": 0.06
+    "bid": 3484040,
+    "times": 0.08
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 900900,
-    "bid": 140185,
-    "times": 0.16
+    "bid": 179515,
+    "times": 0.2
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 82101740,
-    "bid": 41983625,
-    "times": 0.51
+    "bid": 53939140,
+    "times": 0.66
    }
   ],
-  "asOf": "10-Dec-2026 10:12:00",
+  "asOf": "10-Dec-2026 12:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 115,
@@ -84,7 +84,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_INCRDFIN.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_INCRDFIN.zip"
  },
- "fetchedAt": "2026-12-10T04:44:20.941Z",
+ "fetchedAt": "2026-12-10T06:35:38.631Z",
  "slug": "incred-holdings",
  "symbol": "INCRDFIN",
  "board": "mainboard",
