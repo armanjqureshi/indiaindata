@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T18:36:36.713Z",
+ "updatedAt": "2026-12-10T00:37:13.996Z",
  "lastPriceSession": "2026-12-09",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -617,10 +617,10 @@
    "symbol": "ENCUBE",
    "board": "mainboard",
    "name": "Encube Ethicals Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-03",
    "close": "2026-12-07",
-   "listingDate": null,
+   "listingDate": "2026-12-10",
    "timetable": {
     "open": "2026-12-03",
     "close": "2026-12-07",
@@ -629,7 +629,6 @@
     "demat": "2026-12-09",
     "listing": "2026-12-10",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -637,7 +636,7 @@
    },
    "priceLow": 625,
    "priceHigh": 657,
-   "issuePrice": null,
+   "issuePrice": 657,
    "lotSize": 22,
    "lotValue": 14454,
    "sizeCr": 2830,
