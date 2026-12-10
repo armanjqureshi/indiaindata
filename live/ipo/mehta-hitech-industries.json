@@ -35,7 +35,7 @@
     "key": "retail",
     "label": "Retail",
     "offered": 2196600,
-    "bid": 77349900,
+    "bid": 77352660,
     "times": 35.21
    },
    {
@@ -49,11 +49,11 @@
     "key": "total",
     "label": "Total",
     "offered": 4513200,
-    "bid": 374299440,
+    "bid": 374302200,
     "times": 82.93
    }
   ],
-  "asOf": "10-Dec-2026 18:00:00",
+  "asOf": "10-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 60,
@@ -79,7 +79,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MEHTAHITEC.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MEHTAHITEC.zip"
  },
- "fetchedAt": "2026-12-10T12:36:15.986Z",
+ "fetchedAt": "2026-12-10T15:36:08.556Z",
  "slug": "mehta-hitech-industries",
  "symbol": "MEHTAHITEC",
  "board": "mainboard",

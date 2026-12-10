@@ -1,0 +1,30 @@
+{
+ "subscription": null,
+ "lotSize": 600,
+ "faceValue": 0.1,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offer comprising of fresh issue of up to 37,50,000 Equity Shares (including Market Maker portion of 1,89,000 Equity Shares)",
+ "issueSize": {
+  "freshCr": 72.75,
+  "ofsCr": 0,
+  "totalCr": 72.75,
+  "method": "Calculated at ₹194 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": null,
+ "leadManagers": [
+  "Mark Corporate Advisors Private Limited"
+ ],
+ "registrar": "Bigshare Services Private Limited",
+ "registrarContact": "Asif Sayyed , +91 22 6263 8200 , ipo@bigshareonline.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_DASRA.zip"
+ },
+ "fetchedAt": "2026-12-10T15:35:33.880Z",
+ "slug": "dasra-healthcare",
+ "symbol": "DASRA",
+ "board": "sme",
+ "name": "Dasra Healthcare Limited"
+}
