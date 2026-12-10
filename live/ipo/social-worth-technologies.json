@@ -1,5 +1,61 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 15651497,
+    "bid": 0,
+    "times": 0
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 12183413,
+    "bid": 4648,
+    "times": 0
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 8122276,
+    "bid": 0,
+    "times": 0
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 4061137,
+    "bid": 4648,
+    "times": 0
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 28427964,
+    "bid": 65321,
+    "times": 0
+   },
+   {
+    "key": "employee",
+    "label": "Employees",
+    "offered": 261437,
+    "bid": 5146,
+    "times": 0.02
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 56524311,
+    "bid": 75115,
+    "times": 0
+   }
+  ],
+  "asOf": "10-Dec-2026 10:12:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 83,
  "faceValue": null,
  "issueType": "Book Building",
@@ -26,7 +82,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_FIBE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_FIBE.zip"
  },
- "fetchedAt": "2026-12-09T15:35:48.143Z",
+ "fetchedAt": "2026-12-10T04:44:20.280Z",
  "slug": "social-worth-technologies",
  "symbol": "FIBE",
  "board": "mainboard",

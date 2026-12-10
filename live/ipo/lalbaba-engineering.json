@@ -1,5 +1,54 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.01,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 4835002,
+    "bid": 0,
+    "times": 0
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 3626250,
+    "bid": 56630,
+    "times": 0.02
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 2417500,
+    "bid": 31185,
+    "times": 0.01
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 1208750,
+    "bid": 25445,
+    "times": 0.02
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 8461250,
+    "bid": 130690,
+    "times": 0.02
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 16922502,
+    "bid": 187320,
+    "times": 0.01
+   }
+  ],
+  "asOf": "10-Dec-2026 10:09:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 35,
  "faceValue": null,
  "issueType": "Book Building",
@@ -25,7 +74,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_LALBABA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_LALBABA.zip"
  },
- "fetchedAt": "2026-12-09T15:35:53.367Z",
+ "fetchedAt": "2026-12-10T04:44:20.620Z",
  "slug": "lalbaba-engineering",
  "symbol": "LALBABA",
  "board": "mainboard",
