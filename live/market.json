@@ -2,172 +2,172 @@
  "items": {
   "nifty-50": {
    "label": "Nifty 50",
-   "value": 25963.35,
-   "prev": 25935.35,
-   "change": 28,
-   "changePct": 0.11,
-   "asOf": "2026-12-09",
+   "value": 25719.45,
+   "prev": 25963.35,
+   "change": -243.9,
+   "changePct": -0.94,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "NSE end-of-day index file",
-   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_09122026.csv",
+   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
    "note": null,
-   "updatedAt": "2026-12-09T13:40:31.527Z"
+   "updatedAt": "2026-12-10T13:42:34.395Z"
   },
   "nifty-bank": {
    "label": "Nifty Bank",
-   "value": 64295.95,
-   "prev": 64155.65,
-   "change": 140.3,
-   "changePct": 0.22,
-   "asOf": "2026-12-09",
+   "value": 63869.55,
+   "prev": 64295.95,
+   "change": -426.4,
+   "changePct": -0.66,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "NSE end-of-day index file",
-   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_09122026.csv",
+   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
    "note": null,
-   "updatedAt": "2026-12-09T13:40:31.532Z"
+   "updatedAt": "2026-12-10T13:42:34.404Z"
   },
   "nifty-it": {
    "label": "Nifty IT",
-   "value": 35143.75,
-   "prev": 34655.9,
-   "change": 487.85,
-   "changePct": 1.41,
-   "asOf": "2026-12-09",
+   "value": 34495.1,
+   "prev": 35143.75,
+   "change": -648.65,
+   "changePct": -1.85,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "NSE end-of-day index file",
-   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_09122026.csv",
+   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
    "note": null,
-   "updatedAt": "2026-12-09T13:40:31.532Z"
+   "updatedAt": "2026-12-10T13:42:34.404Z"
   },
   "nifty-midcap-150": {
    "label": "Nifty Midcap 150",
-   "value": 22965.2,
-   "prev": 22980.35,
-   "change": -15.15,
-   "changePct": -0.07,
-   "asOf": "2026-12-09",
+   "value": 22787.6,
+   "prev": 22965.2,
+   "change": -177.6,
+   "changePct": -0.77,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "NSE end-of-day index file",
-   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_09122026.csv",
+   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
    "note": null,
-   "updatedAt": "2026-12-09T13:40:31.532Z"
+   "updatedAt": "2026-12-10T13:42:34.404Z"
   },
   "nifty-smallcap-250": {
    "label": "Nifty Smallcap 250",
-   "value": 18253.1,
-   "prev": 18167.9,
-   "change": 85.2,
-   "changePct": 0.47,
-   "asOf": "2026-12-09",
+   "value": 18130.7,
+   "prev": 18253.1,
+   "change": -122.4,
+   "changePct": -0.67,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "NSE end-of-day index file",
-   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_09122026.csv",
+   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
    "note": null,
-   "updatedAt": "2026-12-09T13:40:31.532Z"
+   "updatedAt": "2026-12-10T13:42:34.404Z"
   },
   "india-vix": {
    "label": "India VIX",
-   "value": 14.45,
-   "prev": 14.43,
-   "change": 0.02,
-   "changePct": 0.14,
-   "asOf": "2026-12-09",
+   "value": 14.52,
+   "prev": 14.45,
+   "change": 0.07,
+   "changePct": 0.48,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "NSE end-of-day index file",
-   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_09122026.csv",
+   "sourceUrl": "https://nsearchives.nseindia.com/content/indices/ind_close_all_10122026.csv",
    "note": null,
-   "updatedAt": "2026-12-09T13:40:31.532Z"
+   "updatedAt": "2026-12-10T13:42:34.405Z"
   },
   "sensex": {
    "label": "BSE Sensex",
-   "value": 84512.45,
-   "prev": 84406.94,
-   "change": 105.51,
-   "changePct": 0.13,
-   "asOf": "2026-12-09",
+   "value": 83839.77,
+   "prev": 84512.45,
+   "change": -672.68,
+   "changePct": -0.8,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "BSE Sensex close (via Moneycontrol price feed; cross-checked against the Nifty 50)",
    "sourceUrl": null,
    "note": null,
-   "updatedAt": "2026-12-09T13:40:31.981Z"
+   "updatedAt": "2026-12-10T13:42:34.907Z"
   },
   "usd-inr": {
    "label": "USD / INR",
-   "value": 92.4109,
-   "prev": 92.554,
-   "change": -0.1431,
-   "changePct": -0.15,
-   "asOf": "2026-12-09",
+   "value": 92.7148,
+   "prev": 92.4109,
+   "change": 0.3039,
+   "changePct": 0.33,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "FBIL reference rate (published by NSE)",
    "sourceUrl": "https://www.fbil.org.in/",
    "note": "Fixed at 13:00 IST",
-   "updatedAt": "2026-12-09T13:40:32.457Z"
+   "updatedAt": "2026-12-10T13:42:35.462Z"
   },
   "jpy-inr": {
    "label": "JPY / INR (per 100 yen)",
-   "value": 57.36,
-   "prev": 57.67,
-   "change": -0.31,
-   "changePct": -0.54,
-   "asOf": "2026-12-09",
+   "value": 57.62,
+   "prev": 57.36,
+   "change": 0.26,
+   "changePct": 0.45,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "FBIL reference rate (published by NSE)",
    "sourceUrl": "https://www.fbil.org.in/",
    "note": "Fixed at 13:00 IST",
-   "updatedAt": "2026-12-09T13:40:32.457Z"
+   "updatedAt": "2026-12-10T13:42:35.462Z"
   },
   "gbp-inr": {
    "label": "GBP / INR",
-   "value": 120.2518,
-   "prev": 120.236,
-   "change": 0.0158,
-   "changePct": 0.01,
-   "asOf": "2026-12-09",
+   "value": 120.8778,
+   "prev": 120.2518,
+   "change": 0.626,
+   "changePct": 0.52,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "FBIL reference rate (published by NSE)",
    "sourceUrl": "https://www.fbil.org.in/",
    "note": "Fixed at 13:00 IST",
-   "updatedAt": "2026-12-09T13:40:32.457Z"
+   "updatedAt": "2026-12-10T13:42:35.462Z"
   },
   "eur-inr": {
    "label": "EUR / INR",
-   "value": 100.3869,
-   "prev": 100.6158,
-   "change": -0.2289,
-   "changePct": -0.23,
-   "asOf": "2026-12-09",
+   "value": 100.9024,
+   "prev": 100.3869,
+   "change": 0.5155,
+   "changePct": 0.51,
+   "asOf": "2026-12-10",
    "unit": "",
    "source": "FBIL reference rate (published by NSE)",
    "sourceUrl": "https://www.fbil.org.in/",
    "note": "Fixed at 13:00 IST",
-   "updatedAt": "2026-12-09T13:40:32.457Z"
+   "updatedAt": "2026-12-10T13:42:35.462Z"
   },
   "dii-net": {
    "label": "DII net (cash market)",
-   "value": -654.44,
-   "prev": 14879.4,
-   "change": -15533.84,
-   "changePct": -104.4,
-   "asOf": "2026-12-09",
+   "value": 3944.39,
+   "prev": -654.44,
+   "change": 4598.83,
+   "changePct": -702.71,
+   "asOf": "2026-12-10",
    "unit": "₹ cr",
    "source": "NSE provisional FII/DII trading data (NSE, BSE and MSEI combined)",
    "sourceUrl": "https://www.nseindia.com/reports/fii-dii",
-   "note": "Buy ₹14969.54 cr, sell ₹15623.98 cr",
-   "updatedAt": "2026-12-09T13:40:32.862Z"
+   "note": "Buy ₹18962.28 cr, sell ₹15017.89 cr",
+   "updatedAt": "2026-12-10T13:42:35.515Z"
   },
   "fii-net": {
    "label": "FII/FPI net (cash market)",
-   "value": 3412.23,
-   "prev": -10230.39,
-   "change": 13642.62,
-   "changePct": -133.35,
-   "asOf": "2026-12-09",
+   "value": 4985.56,
+   "prev": 3412.23,
+   "change": 1573.33,
+   "changePct": 46.11,
+   "asOf": "2026-12-10",
    "unit": "₹ cr",
    "source": "NSE provisional FII/DII trading data (NSE, BSE and MSEI combined)",
    "sourceUrl": "https://www.nseindia.com/reports/fii-dii",
-   "note": "Buy ₹21051.96 cr, sell ₹17639.73 cr",
-   "updatedAt": "2026-12-09T13:40:32.862Z"
+   "note": "Buy ₹19896.43 cr, sell ₹14910.87 cr",
+   "updatedAt": "2026-12-10T13:42:35.515Z"
   },
   "brent-spot": {
    "label": "Brent crude spot (FOB)",
@@ -184,16 +184,16 @@
   },
   "fpi-equity-mtd": {
    "label": "FPI net equity investment, month to date",
-   "value": 4382.37,
+   "value": 9755.98,
    "prev": null,
    "change": null,
    "changePct": null,
-   "asOf": "2026-12-09",
+   "asOf": "2026-12-10",
    "unit": "₹ cr",
    "source": "NSDL, daily trends in FPI investment (equity, all routes)",
    "sourceUrl": "https://www.fpi.nsdl.co.in/web/Reports/Monthly.aspx",
-   "note": "Sum of 7 reporting days in 2026-12",
-   "updatedAt": "2026-12-09T13:40:40.479Z"
+   "note": "Sum of 8 reporting days in 2026-12",
+   "updatedAt": "2026-12-10T13:42:45.397Z"
   },
   "gold-ibja": {
    "label": "Gold 999 (IBJA, per 10 g)",
@@ -1395,6 +1395,10 @@
    [
     "2026-12-09",
     25963.35
+   ],
+   [
+    "2026-12-10",
+    25719.45
    ]
   ],
   "nifty-bank": [
@@ -2569,6 +2573,10 @@
    [
     "2026-12-09",
     64295.95
+   ],
+   [
+    "2026-12-10",
+    63869.55
    ]
   ],
   "nifty-it": [
@@ -3743,6 +3751,10 @@
    [
     "2026-12-09",
     35143.75
+   ],
+   [
+    "2026-12-10",
+    34495.1
    ]
   ],
   "nifty-midcap-150": [
@@ -4917,6 +4929,10 @@
    [
     "2026-12-09",
     22965.2
+   ],
+   [
+    "2026-12-10",
+    22787.6
    ]
   ],
   "nifty-smallcap-250": [
@@ -6091,6 +6107,10 @@
    [
     "2026-12-09",
     18253.1
+   ],
+   [
+    "2026-12-10",
+    18130.7
    ]
   ],
   "india-vix": [
@@ -7233,6 +7253,10 @@
    [
     "2026-12-09",
     14.45
+   ],
+   [
+    "2026-12-10",
+    14.52
    ]
   ],
   "sensex": [
@@ -7375,6 +7399,10 @@
    [
     "2026-12-09",
     84512.45
+   ],
+   [
+    "2026-12-10",
+    83839.77
    ]
   ],
   "usd-inr": [
@@ -7509,6 +7537,10 @@
    [
     "2026-12-09",
     92.4109
+   ],
+   [
+    "2026-12-10",
+    92.7148
    ]
   ],
   "jpy-inr": [
@@ -7643,6 +7675,10 @@
    [
     "2026-12-09",
     57.36
+   ],
+   [
+    "2026-12-10",
+    57.62
    ]
   ],
   "gbp-inr": [
@@ -7777,6 +7813,10 @@
    [
     "2026-12-09",
     120.2518
+   ],
+   [
+    "2026-12-10",
+    120.8778
    ]
   ],
   "eur-inr": [
@@ -7911,6 +7951,10 @@
    [
     "2026-12-09",
     100.3869
+   ],
+   [
+    "2026-12-10",
+    100.9024
    ]
   ],
   "dii-net": [
@@ -8049,6 +8093,10 @@
    [
     "2026-12-09",
     -654.44
+   ],
+   [
+    "2026-12-10",
+    3944.39
    ]
   ],
   "fii-net": [
@@ -8187,6 +8235,10 @@
    [
     "2026-12-09",
     3412.23
+   ],
+   [
+    "2026-12-10",
+    4985.56
    ]
   ],
   "brent-spot": [
@@ -8967,6 +9019,10 @@
    [
     "2026-12-09",
     4382.37
+   ],
+   [
+    "2026-12-10",
+    9755.98
    ]
   ],
   "gold-ibja": [
@@ -9280,6 +9336,6 @@
    ]
   ]
  },
- "updatedAt": "2026-12-10T04:28:22.559Z",
- "session": "2026-12-09"
+ "updatedAt": "2026-12-10T13:42:45.397Z",
+ "session": "2026-12-10"
 }
