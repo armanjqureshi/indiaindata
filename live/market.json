@@ -171,16 +171,16 @@
   },
   "brent-spot": {
    "label": "Brent crude spot (FOB)",
-   "value": 98.28,
-   "prev": 99.13,
-   "change": -0.85,
-   "changePct": -0.86,
-   "asOf": "2026-12-01",
+   "value": 101.36,
+   "prev": 95.19,
+   "change": 6.17,
+   "changePct": 6.48,
+   "asOf": "2026-12-08",
    "unit": "US$/bbl",
    "source": "US Energy Information Administration, Europe Brent spot price FOB",
    "sourceUrl": "https://www.eia.gov/dnav/pet/hist/rbrteD.htm",
    "note": "Physical spot price; EIA publishes it with a lag of several days. Futures prices quoted in the news can differ.",
-   "updatedAt": "2026-12-03T13:41:14.983Z"
+   "updatedAt": "2026-12-10T04:28:16.243Z"
   },
   "fpi-equity-mtd": {
    "label": "FPI net equity investment, month to date",
@@ -197,29 +197,29 @@
   },
   "gold-ibja": {
    "label": "Gold 999 (IBJA, per 10 g)",
-   "value": 128966,
-   "prev": 128945,
-   "change": 21,
-   "changePct": 0.02,
-   "asOf": "2026-12-08",
+   "value": 128701,
+   "prev": 128966,
+   "change": -265,
+   "changePct": -0.21,
+   "asOf": "2026-12-09",
    "unit": "₹",
    "source": "IBJA PM (closing) rate (excl. GST and making charges)",
    "sourceUrl": "https://ibjarates.com/",
    "note": null,
-   "updatedAt": "2026-12-09T00:16:28.260Z"
+   "updatedAt": "2026-12-10T04:28:16.065Z"
   },
   "silver-ibja": {
    "label": "Silver 999 (IBJA, per kg)",
-   "value": 157250,
-   "prev": 157533,
-   "change": -283,
-   "changePct": -0.18,
-   "asOf": "2026-12-08",
+   "value": 155650,
+   "prev": 157250,
+   "change": -1600,
+   "changePct": -1.02,
+   "asOf": "2026-12-09",
    "unit": "₹",
    "source": "IBJA PM (closing) rate (excl. GST and making charges)",
    "sourceUrl": "https://ibjarates.com/",
    "note": null,
-   "updatedAt": "2026-12-09T00:16:28.260Z"
+   "updatedAt": "2026-12-10T04:28:16.066Z"
   }
  },
  "history": {
@@ -8805,6 +8805,26 @@
    [
     "2026-12-01",
     98.28
+   ],
+   [
+    "2026-12-02",
+    101.81
+   ],
+   [
+    "2026-12-03",
+    99.52
+   ],
+   [
+    "2026-12-04",
+    96.89
+   ],
+   [
+    "2026-12-07",
+    95.19
+   ],
+   [
+    "2026-12-08",
+    101.36
    ]
   ],
   "fpi-equity-mtd": [
@@ -9093,6 +9113,10 @@
    [
     "2026-12-08",
     128966
+   ],
+   [
+    "2026-12-09",
+    128701
    ]
   ],
   "silver-ibja": [
@@ -9239,6 +9263,10 @@
    [
     "2026-12-08",
     157250
+   ],
+   [
+    "2026-12-09",
+    155650
    ]
   ],
   "fpi-equity-monthly": [
@@ -9252,6 +9280,6 @@
    ]
   ]
  },
- "updatedAt": "2026-12-09T13:40:40.479Z",
+ "updatedAt": "2026-12-10T04:28:22.559Z",
  "session": "2026-12-09"
 }
