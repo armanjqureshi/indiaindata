@@ -3,7 +3,7 @@
  "lotSize": 1153,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 33,500 million (Including Eligible Employee Reservation portion aggregating up to Rs.10 million)",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 33,500 million (Including Eligible Employee Reservation portion aggregating up to Rs. 10 million and Anchor Allocation portion of 1,15,92,69,231 Equity Shares)",
  "issueSize": {
   "freshCr": 3350,
   "ofsCr": 0,
@@ -27,9 +27,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_PRISMOYO.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_PRISMOYO.zip"
  },
- "fetchedAt": "2026-12-08T12:27:46.196Z",
+ "fetchedAt": "2026-12-10T18:35:32.706Z",
  "slug": "oravel-stays",
  "symbol": "PRISMOYO",
  "board": "mainboard",

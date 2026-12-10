@@ -3,7 +3,7 @@
  "lotSize": 118,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 4,250 million and Offer for Sale of up to 7,12,25,656 Equity Shares (Including Eligible Employee Reservation portion aggregating up to Rs. 40 million)",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 4,250 million and Offer for Sale of up to 7,12,25,656 Equity Shares (Including Eligible Employee Reservation portion aggregating up to Rs. 40 million and Anchor reservation portion of 4,69,61,517 Equity Shares)",
  "issueSize": {
   "freshCr": 425,
   "ofsCr": 904.57,
@@ -22,9 +22,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ATOMBERG.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ATOMBERG.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ATOMBERG.zip"
  },
- "fetchedAt": "2026-12-09T12:35:33.621Z",
+ "fetchedAt": "2026-12-10T18:35:32.292Z",
  "slug": "atomberg-technologies",
  "symbol": "ATOMBERG",
  "board": "mainboard",
