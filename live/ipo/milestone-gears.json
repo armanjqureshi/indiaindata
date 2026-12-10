@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 0.29,
+  "total": 0.89,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 9241705,
-    "bid": 6200448,
-    "times": 0.67
+    "bid": 23794782,
+    "times": 2.57
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 6931279,
-    "bid": 524878,
-    "times": 0.08
+    "bid": 1063223,
+    "times": 0.15
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 4620853,
-    "bid": 231284,
-    "times": 0.05
+    "bid": 499083,
+    "times": 0.11
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 2310426,
-    "bid": 293594,
-    "times": 0.13
+    "bid": 564140,
+    "times": 0.24
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 16172985,
-    "bid": 2792024,
-    "times": 0.17
+    "bid": 3792200,
+    "times": 0.23
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 32345969,
-    "bid": 9517350,
-    "times": 0.29
+    "bid": 28650205,
+    "times": 0.89
    }
   ],
-  "asOf": "10-Dec-2026 12:00:00",
+  "asOf": "10-Dec-2026 15:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 67,
@@ -74,7 +74,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_MILEGEARS.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_MILEGEARS.zip"
  },
- "fetchedAt": "2026-12-10T06:35:39.862Z",
+ "fetchedAt": "2026-12-10T09:35:42.263Z",
  "slug": "milestone-gears",
  "symbol": "MILEGEARS",
  "board": "mainboard",
