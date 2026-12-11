@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T18:36:43.948Z",
+ "updatedAt": "2026-12-11T00:37:25.544Z",
  "lastPriceSession": "2026-12-10",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -503,10 +503,10 @@
    "symbol": "INTEGRIS",
    "board": "mainboard",
    "name": "Integris Medtech Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-04",
    "close": "2026-12-08",
-   "listingDate": null,
+   "listingDate": "2026-12-11",
    "timetable": {
     "open": "2026-12-04",
     "close": "2026-12-08",
@@ -515,7 +515,6 @@
     "demat": "2026-12-10",
     "listing": "2026-12-11",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -523,7 +522,7 @@
    },
    "priceLow": 450,
    "priceHigh": 473,
-   "issuePrice": null,
+   "issuePrice": 473,
    "lotSize": 31,
    "lotValue": 14663,
    "sizeCr": 1112.6,
@@ -541,10 +540,10 @@
    "symbol": "SBTAPES",
    "board": "sme",
    "name": "Shree Balajee Tapes and Packaging Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-04",
    "close": "2026-12-08",
-   "listingDate": null,
+   "listingDate": "2026-12-11",
    "timetable": {
     "open": "2026-12-04",
     "close": "2026-12-08",
@@ -553,7 +552,6 @@
     "demat": "2026-12-10",
     "listing": "2026-12-11",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -561,7 +559,7 @@
    },
    "priceLow": 114,
    "priceHigh": 114,
-   "issuePrice": null,
+   "issuePrice": 114,
    "lotSize": 1200,
    "lotValue": 136800,
    "sizeCr": 16.54,
@@ -579,10 +577,10 @@
    "symbol": "TMCINDIA",
    "board": "mainboard",
    "name": "TMC Transformers (India) Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-04",
    "close": "2026-12-08",
-   "listingDate": null,
+   "listingDate": "2026-12-11",
    "timetable": {
     "open": "2026-12-04",
     "close": "2026-12-08",
@@ -591,7 +589,6 @@
     "demat": "2026-12-10",
     "listing": "2026-12-11",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -599,7 +596,7 @@
    },
    "priceLow": 611,
    "priceHigh": 642,
-   "issuePrice": null,
+   "issuePrice": 642,
    "lotSize": 23,
    "lotValue": 14766,
    "sizeCr": 550,
@@ -617,10 +614,10 @@
    "symbol": "TRAVELPLUS",
    "board": "mainboard",
    "name": "Travelstack Tech Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-04",
    "close": "2026-12-08",
-   "listingDate": null,
+   "listingDate": "2026-12-11",
    "timetable": {
     "open": "2026-12-04",
     "close": "2026-12-08",
@@ -629,7 +626,6 @@
     "demat": "2026-12-10",
     "listing": "2026-12-11",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -637,7 +633,7 @@
    },
    "priceLow": 166,
    "priceHigh": 175,
-   "issuePrice": null,
+   "issuePrice": 175,
    "lotSize": 85,
    "lotValue": 14875,
    "sizeCr": 662.65,
