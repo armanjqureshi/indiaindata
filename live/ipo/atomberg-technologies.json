@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 1.52,
+  "total": 2,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 31307679,
-    "bid": 20527870,
+    "bid": 20636666,
     "times": 0.66
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 15653838,
-    "bid": 27015982,
-    "times": 1.73
+    "bid": 42884976,
+    "times": 2.74
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 10435892,
-    "bid": 12742938,
-    "times": 1.22
+    "bid": 22588150,
+    "times": 2.16
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 5217946,
-    "bid": 14273044,
-    "times": 2.74
+    "bid": 20296826,
+    "times": 3.89
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 10435892,
-    "bid": 39880224,
-    "times": 3.82
+    "bid": 51306754,
+    "times": 4.92
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 338983,
-    "bid": 283436,
-    "times": 0.84
+    "bid": 356596,
+    "times": 1.05
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 57736392,
-    "bid": 87707512,
-    "times": 1.52
+    "bid": 115184992,
+    "times": 2
    }
   ],
-  "asOf": "11-Dec-2026 15:00:00",
+  "asOf": "11-Dec-2026 17:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 118,
@@ -81,7 +81,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ATOMBERG.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ATOMBERG.zip"
  },
- "fetchedAt": "2026-12-11T09:35:36.739Z",
+ "fetchedAt": "2026-12-11T11:50:16.843Z",
  "slug": "atomberg-technologies",
  "symbol": "ATOMBERG",
  "board": "mainboard",
