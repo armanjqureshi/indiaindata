@@ -1,5 +1,61 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.15,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 837250000,
+    "bid": 149926896,
+    "times": 0.18
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 418624999,
+    "bid": 9131760,
+    "times": 0.02
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 279083333,
+    "bid": 1932428,
+    "times": 0.01
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 139541666,
+    "bid": 7199332,
+    "times": 0.05
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 279083333,
+    "bid": 72837316,
+    "times": 0.26
+   },
+   {
+    "key": "employee",
+    "label": "Employees",
+    "offered": 909090,
+    "bid": 1610741,
+    "times": 1.77
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 1535867422,
+    "bid": 233506713,
+    "times": 0.15
+   }
+  ],
+  "asOf": "11-Dec-2026 12:00:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 1153,
  "faceValue": null,
  "issueType": "Book Building",
@@ -30,7 +86,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_PRISMOYO.zip"
  },
- "fetchedAt": "2026-12-10T18:35:32.706Z",
+ "fetchedAt": "2026-12-11T06:35:41.868Z",
  "slug": "oravel-stays",
  "symbol": "PRISMOYO",
  "board": "mainboard",

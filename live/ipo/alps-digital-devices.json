@@ -1,0 +1,31 @@
+{
+ "subscription": null,
+ "lotSize": 1200,
+ "faceValue": 0.1,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offering of Fresh Issue of up to 48,09,600 Equity Shares (Including Market Maker Reservation portion of 2,44,800 Equity shares)",
+ "issueSize": {
+  "freshCr": 56.75,
+  "ofsCr": 0,
+  "totalCr": 56.75,
+  "method": "Calculated at ₹118 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": null,
+ "leadManagers": [
+  "Indcap Advisors Private Limited",
+  "Hem Securities Limited"
+ ],
+ "registrar": "Cameo Corporate Services Limited",
+ "registrarContact": "K Sreepriya , 044 - 40020700, 28460390 , priya@cameoindia.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ADD.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ADD.zip"
+ },
+ "fetchedAt": "2026-12-11T06:35:30.581Z",
+ "slug": "alps-digital-devices",
+ "symbol": "ADD",
+ "board": "sme",
+ "name": "Alps Digital Devices Limited"
+}
