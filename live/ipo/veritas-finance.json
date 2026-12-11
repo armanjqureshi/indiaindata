@@ -46,7 +46,7 @@
     "times": 1.06
    }
   ],
-  "asOf": "11-Dec-2026 18:03:00",
+  "asOf": "11-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 42,
@@ -75,7 +75,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_VERITASFIN.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_VERITASFIN.zip"
  },
- "fetchedAt": "2026-12-11T12:36:01.137Z",
+ "fetchedAt": "2026-12-11T15:35:41.881Z",
  "slug": "veritas-finance",
  "symbol": "VERITASFIN",
  "board": "mainboard",
