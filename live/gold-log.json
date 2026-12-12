@@ -1,19 +1,14 @@
 {
- "runAt": "2026-12-11T19:55:46.650Z",
+ "runAt": "2026-12-12T00:27:49.871Z",
  "notes": [
-  "2026-12-11 pm g999: revised from 129157 to 127241 (chart)",
-  "2026-12-11 pm g916: revised from 118308 to 116553 (chart)",
-  "2026-12-11 pm silver: revised from 157405 to 152967 (chart)",
-  "2026-12-11 pm g995: revised from 128640 to 126732 (pdf)",
-  "2026-12-11 pm g750: revised from 96868 to 95431 (pdf)",
-  "2026-12-11 pm g585: revised from 75557 to 74436 (pdf)"
+  "2026-12-11 pm platinum: revised from 48047 to 47305 (previous)"
  ],
  "errors": [],
  "previousRows": 8,
- "chartDays": 83,
+ "chartDays": 82,
  "pdfRows": 23,
  "today": {
-  "status": "rates shown on a weekend, skipped"
+  "status": "not published (Rates are not published on Central Govt. Holidays & SAT/SUN)"
  },
  "days": 120,
  "latest": {
