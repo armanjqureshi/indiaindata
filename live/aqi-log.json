@@ -1,9 +1,9 @@
 {
- "runAt": "2026-12-13T04:00:28.331Z",
+ "runAt": "2026-12-13T05:40:54.269Z",
  "accepted": [],
  "notes": [],
  "errors": [
-  "2026-12-13: fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE unable to verify the first certificate)",
-  "2026-12-12: fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE unable to verify the first certificate)"
+  "2026-12-12: fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE unable to verify the first certificate)",
+  "2026-12-13: fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE unable to verify the first certificate)"
  ]
 }
