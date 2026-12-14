@@ -1,18 +1,19 @@
 {
- "runAt": "2026-12-12T00:27:49.871Z",
- "notes": [
-  "2026-12-11 pm platinum: revised from 48047 to 47305 (previous)"
- ],
+ "runAt": "2026-12-14T19:48:58.698Z",
+ "notes": [],
  "errors": [],
  "previousRows": 8,
- "chartDays": 82,
- "pdfRows": 23,
+ "chartDays": 81,
+ "pdfRows": 21,
  "today": {
-  "status": "not published (Rates are not published on Central Govt. Holidays & SAT/SUN)"
+  "status": "parsed",
+  "date": "2026-12-15",
+  "am": true,
+  "pm": true
  },
- "days": 120,
+ "days": 122,
  "latest": {
-  "d": "2026-12-11",
+  "d": "2026-12-15",
   "session": "pm"
  },
  "changed": true
