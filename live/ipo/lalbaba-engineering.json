@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 8.02,
+  "total": 27.26,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 4835002,
-    "bid": 5207020,
-    "times": 1.08
+    "bid": 158885895,
+    "times": 32.86
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 3626250,
-    "bid": 72897055,
-    "times": 20.1
+    "bid": 199180800,
+    "times": 54.93
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 2417500,
-    "bid": 49355075,
-    "times": 20.42
+    "bid": 146148205,
+    "times": 60.45
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 1208750,
-    "bid": 23541980,
-    "times": 19.48
+    "bid": 53032595,
+    "times": 43.87
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 8461250,
-    "bid": 57584205,
-    "times": 6.81
+    "bid": 103169500,
+    "times": 12.19
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 16922502,
-    "bid": 135688280,
-    "times": 8.02
+    "bid": 461236195,
+    "times": 27.26
    }
   ],
-  "asOf": "14-Dec-2026 12:15:00",
+  "asOf": "14-Dec-2026 15:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 35,
@@ -74,7 +74,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_LALBABA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_LALBABA.zip"
  },
- "fetchedAt": "2026-12-14T06:49:35.504Z",
+ "fetchedAt": "2026-12-14T09:35:38.176Z",
  "slug": "lalbaba-engineering",
  "symbol": "LALBABA",
  "board": "mainboard",
