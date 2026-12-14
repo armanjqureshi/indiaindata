@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 0.38,
+  "total": 0.54,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 15651497,
-    "bid": 18715587,
-    "times": 1.2
+    "bid": 22415312,
+    "times": 1.43
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 12183413,
-    "bid": 643167,
-    "times": 0.05
+    "bid": 3947729,
+    "times": 0.32
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 8122276,
-    "bid": 435335,
-    "times": 0.05
+    "bid": 2868148,
+    "times": 0.35
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 4061137,
-    "bid": 207832,
-    "times": 0.05
+    "bid": 1079581,
+    "times": 0.27
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 28427964,
-    "bid": 1746154,
-    "times": 0.06
+    "bid": 3996782,
+    "times": 0.14
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 261437,
-    "bid": 280872,
-    "times": 1.07
+    "bid": 356651,
+    "times": 1.36
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 56524311,
-    "bid": 21385780,
-    "times": 0.38
+    "bid": 30716474,
+    "times": 0.54
    }
   ],
-  "asOf": "11-Dec-2026 17:03:00",
+  "asOf": "14-Dec-2026 12:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 83,
@@ -82,7 +82,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_FIBE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_FIBE.zip"
  },
- "fetchedAt": "2026-12-11T11:50:27.271Z",
+ "fetchedAt": "2026-12-14T06:35:41.499Z",
  "slug": "social-worth-technologies",
  "symbol": "FIBE",
  "board": "mainboard",
