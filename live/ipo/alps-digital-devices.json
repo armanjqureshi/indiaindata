@@ -3,7 +3,7 @@
  "lotSize": 1200,
  "faceValue": 0.1,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offering of Fresh Issue of up to 48,09,600 Equity Shares (Including Market Maker Reservation portion of 2,44,800 Equity shares)",
+ "issueSizeText": "Initial Public offering of Fresh Issue of up to 48,09,600 Equity Shares (Including Market Maker Reservation portion of 2,44,800 Equity shares and Anchor allocation portion of 13,64,400 Equity Shares)",
  "issueSize": {
   "freshCr": 56.75,
   "ofsCr": 0,
@@ -21,9 +21,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ADD.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ADD.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ADD.zip"
  },
- "fetchedAt": "2026-12-11T06:35:30.581Z",
+ "fetchedAt": "2026-12-14T15:35:38.605Z",
  "slug": "alps-digital-devices",
  "symbol": "ADD",
  "board": "sme",

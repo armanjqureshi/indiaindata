@@ -1,0 +1,30 @@
+{
+ "subscription": null,
+ "lotSize": 208,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 2,558 million and Offer for Sale of up to 23,500,000 Equity shares",
+ "issueSize": {
+  "freshCr": 255.8,
+  "ofsCr": 169.2,
+  "totalCr": 425,
+  "method": "Calculated at ₹72 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "NA",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Pantomath Capital Advisors Private Limited"
+ ],
+ "registrar": "Bigshare Services Private Limited",
+ "registrarContact": "Babu Rapheal, +91 22 6263 8200, ipo@bigshareonline.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SILLVERTON.zip"
+ },
+ "fetchedAt": "2026-12-14T15:35:28.562Z",
+ "slug": "sillverton-industries",
+ "symbol": "SILLVERTON",
+ "board": "mainboard",
+ "name": "Sillverton Industries Limited"
+}

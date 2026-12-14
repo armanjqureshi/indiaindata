@@ -1,0 +1,34 @@
+{
+ "subscription": null,
+ "lotSize": 136,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue aggregating up to Rs. 13,650 million and Offer for sale up to Rs. 7,500 million (Including Eligible Employee Reservation portion aggregating up to Rs 121.00 million)",
+ "issueSize": {
+  "freshCr": 1365,
+  "ofsCr": 750,
+  "totalCr": 2115,
+  "method": "Calculated at ₹110 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "Rs. 10 per equity share to Eligible Employees",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Axis Capital Limited",
+  "Avendus Capital Private Limited",
+  "IIFL Capital Services Limited",
+  "Kotak Mahindra Capital Company Limited",
+  "SBI Capital Markets Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 810 811 4949 , svatantra.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SVATANTRA.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SVATANTRA.zip"
+ },
+ "fetchedAt": "2026-12-14T15:35:33.610Z",
+ "slug": "svatantra-microfin",
+ "symbol": "SVATANTRA",
+ "board": "mainboard",
+ "name": "Svatantra Microfin Limited"
+}
