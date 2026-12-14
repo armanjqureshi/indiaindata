@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T18:37:19.549Z",
+ "updatedAt": "2026-12-14T00:37:24.089Z",
  "lastPriceSession": "2026-12-11",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -427,10 +427,10 @@
    "symbol": "GUJVICTORY",
    "board": "mainboard",
    "name": "Gujarat Victory Forgings Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-07",
    "close": "2026-12-09",
-   "listingDate": null,
+   "listingDate": "2026-12-14",
    "timetable": {
     "open": "2026-12-07",
     "close": "2026-12-09",
@@ -439,7 +439,6 @@
     "demat": "2026-12-11",
     "listing": "2026-12-14",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -447,7 +446,7 @@
    },
    "priceLow": 142,
    "priceHigh": 152,
-   "issuePrice": null,
+   "issuePrice": 152,
    "lotSize": 98,
    "lotValue": 14896,
    "sizeCr": 281.2,
@@ -465,10 +464,10 @@
    "symbol": "SFABTECH",
    "board": "sme",
    "name": "Shreyas Fabtech Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-07",
    "close": "2026-12-09",
-   "listingDate": null,
+   "listingDate": "2026-12-14",
    "timetable": {
     "open": "2026-12-07",
     "close": "2026-12-09",
@@ -477,7 +476,6 @@
     "demat": "2026-12-11",
     "listing": "2026-12-14",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -485,7 +483,7 @@
    },
    "priceLow": 66,
    "priceHigh": 70,
-   "issuePrice": null,
+   "issuePrice": 70,
    "lotSize": 2000,
    "lotValue": 140000,
    "sizeCr": 40.4,
@@ -503,10 +501,10 @@
    "symbol": "YOGIRAJ",
    "board": "sme",
    "name": "Yogiraj Powertech Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-07",
    "close": "2026-12-09",
-   "listingDate": null,
+   "listingDate": "2026-12-14",
    "timetable": {
     "open": "2026-12-07",
     "close": "2026-12-09",
@@ -515,7 +513,6 @@
     "demat": "2026-12-11",
     "listing": "2026-12-14",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -523,7 +520,7 @@
    },
    "priceLow": 81,
    "priceHigh": 81,
-   "issuePrice": null,
+   "issuePrice": 81,
    "lotSize": 1600,
    "lotValue": 129600,
    "sizeCr": 52.73,
