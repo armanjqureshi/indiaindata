@@ -168,7 +168,7 @@
     ],
     [
      "2026-12-13",
-     47.91
+     47.83
     ]
    ],
    "Wheat": [
@@ -1868,7 +1868,7 @@
     ],
     [
      "2026-12-13",
-     224.84
+     224.44
     ]
    ],
    "Vanaspati (Packed)": [
@@ -3568,7 +3568,7 @@
     ],
     [
      "2026-12-13",
-     61.69
+     61.63
     ]
    ],
    "Tea Loose": [
@@ -7140,7 +7140,7 @@
     ],
     [
      "2026-12-13",
-     4297.66
+     4290.26
     ]
    ],
    "Wheat": [
@@ -8840,7 +8840,7 @@
     ],
     [
      "2026-12-13",
-     21225.54
+     21188.81
     ]
    ],
    "Vanaspati (Packed)": [
@@ -10540,7 +10540,7 @@
     ],
     [
      "2026-12-13",
-     5843.37
+     5837.57
     ]
    ],
    "Tea Loose": [
@@ -10888,7 +10888,7 @@
  "retail": {
   "asOf": "2026-12-13",
   "prices": {
-   "Rice": 47.91,
+   "Rice": 47.83,
    "Wheat": 33.17,
    "Atta (Wheat)": 38.43,
    "Gram Dal": 95.82,
@@ -10898,7 +10898,7 @@
    "Masoor Dal": 89.3,
    "Broken Rice": 33.55,
    "Groundnut Oil (Packed)": 211.84,
-   "Mustard Oil (Packed)": 224.84,
+   "Mustard Oil (Packed)": 224.44,
    "Vanaspati (Packed)": 167.9,
    "Soya Oil (Packed)": 169.28,
    "Sunflower Oil (Packed)": 190.01,
@@ -10908,7 +10908,7 @@
    "Tomato": 32.35,
    "Sugar": 60.65,
    "Gur": 66.28,
-   "Milk @": 61.69,
+   "Milk @": 61.63,
    "Tea Loose": 264.67,
    "Salt Pack (Iodised)": 22.9,
    "Bajra (whole)": 39.2,
@@ -10934,7 +10934,7 @@
  "wholesale": {
   "asOf": "2026-12-13",
   "prices": {
-   "Rice": 4297.66,
+   "Rice": 4290.26,
    "Wheat": 2983.06,
    "Atta (Wheat)": 3428.15,
    "Gram Dal": 8869.36,
@@ -10944,7 +10944,7 @@
    "Masoor Dal": 8116.26,
    "Broken Rice": 2955.73,
    "Groundnut Oil (Packed)": 20091.74,
-   "Mustard Oil (Packed)": 21225.54,
+   "Mustard Oil (Packed)": 21188.81,
    "Vanaspati (Packed)": 15759.04,
    "Soya Oil (Packed)": 15898.08,
    "Sunflower Oil (Packed)": 18140.08,
@@ -10954,12 +10954,12 @@
    "Tomato": 2515.65,
    "Sugar": 5642.78,
    "Gur": 5935.48,
-   "Milk @": 5843.37,
+   "Milk @": 5837.57,
    "Tea Loose": 23859.89,
    "Salt Pack (Iodised)": 1942.34
   }
  },
- "updatedAt": "2026-12-13T18:18:18.924Z",
+ "updatedAt": "2026-12-14T07:07:07.437Z",
  "source": {
   "name": "Department of Consumer Affairs, Price Monitoring Division",
   "url": "https://fcainfoweb.nic.in/",
