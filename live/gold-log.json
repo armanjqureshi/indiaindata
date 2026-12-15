@@ -1,23 +1,20 @@
 {
- "runAt": "2026-12-15T09:59:46.573Z",
+ "runAt": "2026-12-15T23:34:00.231Z",
  "notes": [
-  "2026-12-15 am g999: revised from 126178 to 125956 (today)",
-  "2026-12-15 am g995: revised from 125673 to 125452 (today)",
-  "2026-12-15 am g916: revised from 115579 to 115376 (today)",
-  "2026-12-15 am g750: revised from 94634 to 94467 (today)",
-  "2026-12-15 am g585: revised from 73814 to 73684 (today)",
-  "2026-12-15 am silver: revised from 149999 to 148001 (today)",
-  "2026-12-15 am platinum: revised from 46013 to 46345 (today)"
+  "2026-12-15 pm g999: revised from 125780 to 125691 (chart)",
+  "2026-12-15 pm g916: revised from 115214 to 115133 (chart)",
+  "2026-12-15 pm silver: revised from 148282 to 148246 (chart)",
+  "2026-12-15 pm g995: revised from 125276 to 125188 (pdf)",
+  "2026-12-15 pm g750: revised from 94335 to 94268 (pdf)",
+  "2026-12-15 pm g585: revised from 73581 to 73529 (pdf)",
+  "2026-12-15 pm platinum: revised from 45897 to 46063 (previous)"
  ],
  "errors": [],
  "previousRows": 8,
- "chartDays": 80,
- "pdfRows": 21,
+ "chartDays": 81,
+ "pdfRows": 22,
  "today": {
-  "status": "parsed",
-  "date": "2026-12-15",
-  "am": true,
-  "pm": false
+  "status": "not published (Rates will be uploaded soon)"
  },
  "days": 122,
  "latest": {
