@@ -11,7 +11,7 @@ import { AQI_CATS, aqiCat, AQI_HUB, aqiPath, TIER_LABEL } from '../data/aqi.js'
 // (daily history), written by scripts/data/update-aqi.mjs from CPCB's daily AQI bulletin.
 
 const SOURCE = 'Central Pollution Control Board (CPCB), daily AQI bulletin'
-const SOURCE_URL = 'https://cpcb.nic.in/AQI_Bulletin.php'
+const SOURCE_URL = 'https://oldwebsite.cpcb.gov.in/AQI_Bulletin.php'
 const longDate = (iso) => fmt.date(iso, { day: 'numeric', month: 'long', year: 'numeric' })
 const shortDate = (iso) => fmt.shortDate(iso)
 function ord(n) {

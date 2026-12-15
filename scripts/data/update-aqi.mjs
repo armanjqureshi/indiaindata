@@ -31,12 +31,16 @@ const HISTORY_MAX = 1200
 const BACKFILL = Math.max(0, Number(process.env.BACKFILL_DAYS ?? 1))
 const CONCURRENCY = 4
 const UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'
-const SOURCE = { name: 'Central Pollution Control Board (CPCB), daily AQI bulletin', url: 'https://cpcb.nic.in/AQI_Bulletin.php' }
+const SOURCE = { name: 'Central Pollution Control Board (CPCB), daily AQI bulletin', url: 'https://oldwebsite.cpcb.gov.in/AQI_Bulletin.php' }
 
 const log = { runAt: new Date().toISOString(), accepted: [], notes: [], errors: [] }
 let certNoted = false
 const certNote = (code) => { if (!certNoted) { certNoted = true; log.notes.push(`CPCB certificate problem (${code}); downloaded via expired-cert-fetch.mjs (missing intermediate fetched from AIA; only an expiry date is ever ignored; hostname always checked)`) } }
-const urlFor = (iso) => `https://cpcb.nic.in/upload/Downloads/AQI_Bulletin_${iso.replace(/-/g, '')}.pdf`
+// CPCB moved to a new site in Dec 2026; the bulletins stay on the old one, now oldwebsite.cpcb.gov.in.
+// The cpcb.nic.in path is kept as a fallback (it now returns the new site's 'page not found').
+const HOSTS = ['https://oldwebsite.cpcb.gov.in', 'https://cpcb.nic.in']
+const urlsFor = (iso) => HOSTS.map((h) => `${h}/upload/Downloads/AQI_Bulletin_${iso.replace(/-/g, '')}.pdf`)
+const urlFor = (iso) => urlsFor(iso)[0]
 const addDays = (iso, n) => new Date(Date.parse(iso + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10)
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'aqi-'))
 
@@ -55,7 +59,11 @@ async function bulletin(iso) {
   let last
   for (let a = 1; a <= 3; a++) {
     try {
-      const r = await download(urlFor(iso), { headers: { 'User-Agent': UA }, onExpired: certNote })
+      let r
+      for (const u of urlsFor(iso)) {
+        r = await download(u, { headers: { 'User-Agent': UA }, onExpired: certNote })
+        if (r.status === 200 && r.buffer.subarray(0, 4).toString() === '%PDF') break
+      }
       if (r.status === 404) return { missing: true }
       const buf = r.buffer
       if (r.status !== 200 || buf.subarray(0, 4).toString() !== '%PDF') return { missing: true, status: r.status }
