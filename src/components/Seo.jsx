@@ -20,5 +20,18 @@ export default function useSeo({ title, description }) {
       setMeta('meta[property="og:description"]', 'property', 'og:description', description)
     }
     setMeta('meta[property="og:title"]', 'property', 'og:title', fullTitle)
+
+    // canonical = this page's own URL with a trailing slash. Prerendered pages already carry it;
+    // this matters for pages served by a client-rendered shell (new IPOs between builds).
+    const path = window.location.pathname
+    const canonical = `https://indiaindata.online${path.endsWith('/') ? path : `${path}/`}`
+    let link = document.querySelector('link[rel="canonical"]')
+    if (!link) {
+      link = document.createElement('link')
+      link.setAttribute('rel', 'canonical')
+      document.head.appendChild(link)
+    }
+    link.setAttribute('href', canonical)
+    setMeta('meta[property="og:url"]', 'property', 'og:url', canonical)
   }, [title, description])
 }

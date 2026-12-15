@@ -35,7 +35,7 @@ const SOURCE = { name: 'Central Pollution Control Board (CPCB), daily AQI bullet
 
 const log = { runAt: new Date().toISOString(), accepted: [], notes: [], errors: [] }
 let certNoted = false
-const certNote = () => { if (!certNoted) { certNoted = true; log.notes.push('cpcb.nic.in certificate has expired; bulletins downloaded with the hostname checked and only the expiry ignored') } }
+const certNote = (code) => { if (!certNoted) { certNoted = true; log.notes.push(`CPCB certificate problem (${code}); downloaded via expired-cert-fetch.mjs (missing intermediate fetched from AIA; only an expiry date is ever ignored; hostname always checked)`) } }
 const urlFor = (iso) => `https://cpcb.nic.in/upload/Downloads/AQI_Bulletin_${iso.replace(/-/g, '')}.pdf`
 const addDays = (iso, n) => new Date(Date.parse(iso + 'T00:00:00Z') + n * 864e5).toISOString().slice(0, 10)
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'aqi-'))

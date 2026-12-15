@@ -20,6 +20,8 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 300 # enough history to find the last deployed commit (see the commit step)
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -34,7 +36,14 @@ jobs:
           git add live/ipos.json live/ipos-archive.json live/ipo
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
           git add live/ipos-log.json
-          git commit -qm "IPO data $(TZ=Asia/Kolkata date +%F' '%H:%M) IST [skip netlify]"
+          # Rebuild the site (see netlify.toml) when the set of IPOs changes, so new issues get
+          # prerendered pages and sitemap entries the same day, or when nothing has been deployed
+          # for 20 hours, so the HTML Google reads stays current.
+          changed=$(git show HEAD:live/ipos.json 2>/dev/null | node -e "let s='';process.stdin.on('data',d=>s+=d).on('end',()=>{const k=(j)=>j.ipos.map((i)=>i.slug).sort().join(',');let old='';try{old=k(JSON.parse(s))}catch{};const now=k(require('./live/ipos.json'));console.log(old===now?'no':'yes')})")
+          last=$(git log -300 --format='%ct %s' | grep -v 'skip netlify' | head -1 | cut -d' ' -f1)
+          tag='[skip netlify]'
+          if [ "$changed" = yes ] || [ -z "$last" ] || [ $(( $(date +%s) - last )) -gt 72000 ]; then tag='[rebuild]'; fi
+          git commit -qm "IPO data $(TZ=Asia/Kolkata date +%F' '%H:%M) IST $tag"
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && break; sleep 5; done
       - name: Refresh CDN copy
         run: |

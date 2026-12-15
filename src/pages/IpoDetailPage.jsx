@@ -207,14 +207,16 @@ export default function IpoDetailPage() {
               <p className="text-sm text-ink/60">{status === 'upcoming' ? 'Subscription figures appear once bidding opens.' : 'Category-wise subscription is not available for this issue.'}</p>
             )}
           </section>
-          <section>
-            <h2 className="mb-3 text-lg font-bold">How much you need</h2>
-            <LotCalculator lot={row.lotSize} price={price} board={row.board} />
-            {detail?.employeeDiscount && !/^(na|nil|-)$/i.test(detail.employeeDiscount) && <p className="mt-2 text-xs text-ink/60">Employee discount: {detail.employeeDiscount}</p>}
-          </section>
+          {row.lotSize > 0 && (
+            <section>
+              <h2 className="mb-3 text-lg font-bold">How much you need</h2>
+              <LotCalculator lot={row.lotSize} price={price} board={row.board} />
+              {detail?.employeeDiscount && !/^(na|nil|-)$/i.test(detail.employeeDiscount) && <p className="mt-2 text-xs text-ink/60">Employee discount: {detail.employeeDiscount}</p>}
+            </section>
+          )}
         </div>
 
-        {(ed?.description || ed?.highlights?.length) && (
+        {!!(ed?.description || ed?.highlights?.length) && (
           <section className="mt-10 max-w-3xl">
             <h2 className="mb-2 text-lg font-bold">About the company</h2>
             {ed.description && <p className="leading-body text-ink/80">{ed.description}</p>}
@@ -244,7 +246,7 @@ export default function IpoDetailPage() {
           </section>
         </div>
 
-        {(detail?.leadManagers?.length || detail?.registrar || Object.keys(detail?.documents || {}).length) && (
+        {!!(detail?.leadManagers?.length || detail?.registrar || Object.keys(detail?.documents || {}).length) && (
           <div className="mt-10 grid gap-8 border-t border-ink/10 pt-6 md:grid-cols-3">
             {detail?.leadManagers?.length > 0 && (
               <section>

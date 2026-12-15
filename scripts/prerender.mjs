@@ -64,7 +64,15 @@ async function main() {
 
   // Empty shell for IPO pages that are not prerendered (older issues and ones
   // that appeared after the last deploy): the browser renders them from live data.
-  fs.writeFileSync(path.join(clientDir, 'ipo-shell.html'), injectMeta(template, { path: '/ipo-dashboard', title: 'IPO', description: 'IPO details from NSE data on India in Data.' }))
+  // Shell for IPO pages not prerendered yet (new issues between builds). It must not carry a
+  // canonical: a fixed one pointed every new IPO at /ipo-dashboard/, so Google folded them into
+  // the dashboard. The page sets its own canonical, title and description once it renders.
+  fs.writeFileSync(
+    path.join(clientDir, 'ipo-shell.html'),
+    injectMeta(template, { path: '/ipo-dashboard', title: 'IPO details', description: 'IPO dates, price band, lot size, subscription and listing from NSE data.' })
+      .replace(/\s*<link id="seo-canonical"[^>]*>/, '')
+      .replace(/\s*<meta property="og:url"[^>]*>/, '')
+  )
 
   const routes = [...getRoutes(), getNotFoundRoute()]
   let ok = 0
