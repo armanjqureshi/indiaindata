@@ -1,0 +1,26 @@
+[
+ {
+  "u": "https://oldwebsite.cpcb.gov.in/upload/Downloads/AQI_Bulletin_20261214.pdf",
+  "status": 200,
+  "finalUrl": "https://oldwebsite.cpcb.gov.in/upload/Downloads/AQI_Bulletin_20261214.pdf",
+  "bytes": 311580,
+  "head": "%PDF",
+  "note": null
+ },
+ {
+  "u": "https://cpcb.gov.in/daily-aqi",
+  "status": 200,
+  "finalUrl": "https://cpcb.gov.in/daily-aqi",
+  "bytes": 50517,
+  "head": "<!DO",
+  "note": null
+ },
+ {
+  "u": "https://oldwebsite.cpcb.gov.in/AQI_Bulletin.php",
+  "status": 200,
+  "finalUrl": "https://oldwebsite.cpcb.gov.in/AQI_Bulletin.php",
+  "bytes": 314428,
+  "head": "<!DO",
+  "note": null
+ }
+]
