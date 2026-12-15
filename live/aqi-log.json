@@ -1,9 +1,37 @@
 {
- "runAt": "2026-12-14T17:51:27.595Z",
- "accepted": [],
- "notes": [],
- "errors": [
-  "2026-12-14: fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE unable to verify the first certificate)",
-  "2026-12-13: fetch failed (UNABLE_TO_VERIFY_LEAF_SIGNATURE unable to verify the first certificate)"
- ]
+ "runAt": "2026-12-15T06:56:15.983Z",
+ "accepted": [
+  "2026-12-13: 272 cities",
+  "2026-12-12: 279 cities",
+  "2026-12-14: 272 cities",
+  "2026-12-10: 279 cities",
+  "2026-12-11: 281 cities",
+  "2026-12-07: 277 cities",
+  "2026-12-09: 283 cities",
+  "2026-12-05: 281 cities",
+  "2026-12-06: 281 cities",
+  "2026-12-02: 283 cities",
+  "2026-12-08: 283 cities",
+  "2026-11-30: 269 cities",
+  "2026-12-03: 281 cities",
+  "2026-12-01: 289 cities",
+  "2026-12-04: 284 cities"
+ ],
+ "notes": [
+  "CPCB certificate problem (UNABLE_TO_VERIFY_LEAF_SIGNATURE); downloaded via expired-cert-fetch.mjs (missing intermediate fetched from AIA; only an expiry date is ever ignored; hostname always checked)",
+  "2026-12-10: Kalyan listed twice (AQI 119 on 2 stations, 124 on 1); kept the one with more stations",
+  "2026-12-07: Kalyan listed twice (AQI 91 on 2 stations, 87 on 1); kept the one with more stations",
+  "2026-12-15: bulletin not published (HTTP 200)",
+  "2026-12-09: Kalyan listed twice (AQI 114 on 2 stations, 133 on 1); kept the one with more stations",
+  "2026-12-05: Kalyan listed twice (AQI 92 on 2 stations, 98 on 1); kept the one with more stations",
+  "2026-12-06: Kalyan listed twice (AQI 78 on 2 stations, 83 on 1); kept the one with more stations",
+  "2026-12-02: Kalyan listed twice (AQI 170 on 1 stations, 227 on 1); kept the one with more stations",
+  "2026-12-08: Kalyan listed twice (AQI 112 on 2 stations, 118 on 1); kept the one with more stations",
+  "2026-11-30: Kalyan listed twice (AQI 200 on 2 stations, 138 on 1); kept the one with more stations",
+  "2026-12-03: Kalyan listed twice (AQI 117 on 2 stations, 203 on 1); kept the one with more stations",
+  "2026-12-01: Kalyan listed twice (AQI 172 on 2 stations, 165 on 1); kept the one with more stations",
+  "2026-12-04: Kalyan listed twice (AQI 92 on 2 stations, 145 on 1); kept the one with more stations",
+  "no state on file for: alibaug, bilaspur, jehanabad, neemrana, pratapgarh, sheohar, vasai-virar, banka, ramgarh"
+ ],
+ "errors": []
 }
