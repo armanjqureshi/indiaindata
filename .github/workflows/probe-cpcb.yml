@@ -1,0 +1,25 @@
+name: Probe CPCB
+# One-off: what CPCB's site returns for bulletin URLs ([skip netlify]).
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: 'Space-separated URLs'
+        required: true
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/probe/cpcb-url.mjs ${{ inputs.urls }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/raw/cpcb-probe
+          git diff --cached --quiet || (git commit -qm "CPCB probe [skip netlify]" && git pull --rebase -q && git push -q)
