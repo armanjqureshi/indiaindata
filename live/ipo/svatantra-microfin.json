@@ -3,7 +3,7 @@
  "lotSize": 136,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public Offer comprising of Fresh Issue aggregating up to Rs. 13,650 million and Offer for sale up to Rs. 7,500 million (Including Eligible Employee Reservation portion aggregating up to Rs 121.00 million)",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue aggregating up to Rs. 13,650 million and Offer for sale up to Rs. 7,500 million (Including Eligible Employee Reservation portion aggregating up to Rs 121.00 million and Anchor Allocation portion of 57,351,817 Equity Shares)",
  "issueSize": {
   "freshCr": 1365,
   "ofsCr": 750,
@@ -24,9 +24,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SVATANTRA.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SVATANTRA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SVATANTRA.zip"
  },
- "fetchedAt": "2026-12-14T15:35:33.610Z",
+ "fetchedAt": "2026-12-15T18:35:51.189Z",
  "slug": "svatantra-microfin",
  "symbol": "SVATANTRA",
  "board": "mainboard",
