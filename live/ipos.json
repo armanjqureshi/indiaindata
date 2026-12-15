@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T18:37:28.849Z",
+ "updatedAt": "2026-12-15T00:37:41.560Z",
  "lastPriceSession": "2026-12-14",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -427,10 +427,10 @@
    "symbol": "MEHTAHITEC",
    "board": "mainboard",
    "name": "Mehta Hitech Industries Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-08",
    "close": "2026-12-10",
-   "listingDate": null,
+   "listingDate": "2026-12-15",
    "timetable": {
     "open": "2026-12-08",
     "close": "2026-12-10",
@@ -439,7 +439,6 @@
     "demat": "2026-12-14",
     "listing": "2026-12-15",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -447,7 +446,7 @@
    },
    "priceLow": 225,
    "priceHigh": 240,
-   "issuePrice": null,
+   "issuePrice": 240,
    "lotSize": 60,
    "lotValue": 14400,
    "sizeCr": 153.5,
@@ -465,10 +464,10 @@
    "symbol": "MILEGEARS",
    "board": "mainboard",
    "name": "Milestone Gears Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-08",
    "close": "2026-12-10",
-   "listingDate": null,
+   "listingDate": "2026-12-15",
    "timetable": {
     "open": "2026-12-08",
     "close": "2026-12-10",
@@ -477,7 +476,6 @@
     "demat": "2026-12-14",
     "listing": "2026-12-15",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -485,7 +483,7 @@
    },
    "priceLow": 211,
    "priceHigh": 222,
-   "issuePrice": null,
+   "issuePrice": 222,
    "lotSize": 67,
    "lotValue": 14874,
    "sizeCr": 975,
