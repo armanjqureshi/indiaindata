@@ -16,9 +16,9 @@ const FAQ = [
 
 export default function GmpPage() {
   useSeo({
-    title: 'IPO GMP today: grey market premium for upcoming IPOs',
+    title: 'Upcoming IPOs and listing gains, with GMP where reported',
     description:
-      'Reported grey market premium (GMP) for open, upcoming and unlisted IPOs, with the source and time of each figure, and a record of how GMP compared with actual listing gains.',
+      'Open, upcoming and awaiting-listing mainboard IPOs with price band and dates, the grey market premium when a named source reports one, and how past GMP compared with actual listing gains.',
   })
   const data = useIpos()
   const gmp = useGmp()
@@ -42,7 +42,7 @@ export default function GmpPage() {
     <>
       <section className="border-b border-ink/10 bg-panel">
         <div className="mx-auto max-w-site px-4 py-10 sm:px-6">
-          <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl">IPO GMP today</h1>
+          <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl">Upcoming IPOs and GMP</h1>
           <p className="mt-3 max-w-2xl leading-body text-ink/70">
             Grey market premium for open, upcoming and awaiting-listing mainboard IPOs. Every figure shows its source and date. It is an unofficial, unverified number and not a forecast.
           </p>
@@ -138,7 +138,7 @@ export default function GmpPage() {
         </p>
         <DataPanel
           dataset={{
-            name: 'IPO GMP today: reported grey market premium for mainboard IPOs in India',
+            name: 'Reported grey market premium (GMP) for mainboard IPOs in India',
             description: 'Reported grey market premium (GMP) for open, upcoming and awaiting-listing mainboard IPOs in India, with the named source and date of each figure, and a record of the last reported GMP against the actual listing gain. GMP is unofficial and unverified. Compiled by India in Data.',
             path: '/ipo-gmp', asOf: istDateOf(data.updatedAt), source: 'Named published GMP sources (listed per figure); listing prices from NSE', liveFile: 'live/gmp.json',
             variables: ['Reported GMP', 'GMP as a share of issue price', 'Listing gain'], keywords: ['IPO GMP today', 'grey market premium'],

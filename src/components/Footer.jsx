@@ -12,7 +12,7 @@ const BROWSE = [
   { label: 'Infographics', to: '/infographics' },
   { label: 'IPO dashboard', to: '/ipo-dashboard' },
   { label: 'IPO subscription status', to: '/ipo-subscription-status' },
-  { label: 'IPO GMP today', to: '/ipo-gmp' },
+  { label: 'IPO GMP', to: '/ipo-gmp' },
   { label: 'SME IPO GMP', to: '/sme-ipo-gmp' },
   { label: 'Indian states ranked', to: '/states' },
   { label: 'Food prices today', to: '/food-prices-today' },

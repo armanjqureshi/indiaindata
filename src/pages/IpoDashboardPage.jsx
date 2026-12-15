@@ -216,7 +216,7 @@ export default function IpoDashboardPage() {
         </p>
 
         <p className="mt-10 max-w-3xl text-sm text-ink/70">
-          More: <Link to="/ipo-subscription-status" className="text-brand hover:underline">IPO subscription status</Link>, <Link to="/ipo-gmp" className="text-brand hover:underline">IPO GMP today</Link> and <Link to="/sme-ipo-gmp" className="text-brand hover:underline">SME IPO GMP</Link>.
+          More: <Link to="/ipo-subscription-status" className="text-brand hover:underline">IPO subscription status</Link>, <Link to="/ipo-gmp" className="text-brand hover:underline">IPO GMP</Link> and <Link to="/sme-ipo-gmp" className="text-brand hover:underline">SME IPO GMP</Link>.
         </p>
         <DataPanel
           dataset={{

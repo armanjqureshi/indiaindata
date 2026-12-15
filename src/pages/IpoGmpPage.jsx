@@ -59,7 +59,7 @@ export default function IpoGmpPage() {
     <>
       <header className="border-b border-ink/10 bg-panel">
         <div className="mx-auto max-w-site px-4 py-10 sm:px-6">
-          <p className="text-sm text-ink/60"><Link to="/ipo-gmp" className="hover:text-brand">IPO GMP today</Link></p>
+          <p className="text-sm text-ink/60"><Link to="/ipo-gmp" className="hover:text-brand">IPO GMP</Link></p>
           <h1 className="mt-3 font-display text-3xl font-semibold leading-tight sm:text-5xl">{name} IPO GMP today</h1>
           <p className="mt-3 max-w-2xl leading-body text-ink/70">
             Reported grey market premium for the {name} IPO, with the source and date. Unofficial and unverified.

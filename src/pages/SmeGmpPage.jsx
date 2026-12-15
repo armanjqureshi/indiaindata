@@ -30,9 +30,9 @@ const median = (a) => {
 
 export default function SmeGmpPage() {
   useSeo({
-    title: 'SME IPO GMP today: NSE Emerge grey market premium and listing gains',
+    title: 'SME IPO listing gains on NSE Emerge, with GMP where reported',
     description:
-      'SME IPO GMP for NSE Emerge issues, plus what the listing data shows: how many SME IPOs list below issue price, and how subscription relates to listing gain. Sourced from NSE.',
+      'How NSE Emerge SME IPOs have listed: how many list below issue price and how subscription relates to listing gain, plus current SME IPOs and the grey market premium when a named source reports one.',
   })
   const data = useIpos()
   const gmp = useGmp()
@@ -64,7 +64,7 @@ export default function SmeGmpPage() {
     <>
       <section className="border-b border-ink/10 bg-panel">
         <div className="mx-auto max-w-site px-4 py-10 sm:px-6">
-          <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl">SME IPO GMP today</h1>
+          <h1 className="font-display text-4xl font-semibold leading-tight sm:text-5xl">SME IPO listing gains and GMP</h1>
           <p className="mt-3 max-w-2xl leading-body text-ink/70">
             Grey market premium for SME IPOs on NSE Emerge, and what the listing record shows about them. GMP is unofficial and not a forecast.
           </p>

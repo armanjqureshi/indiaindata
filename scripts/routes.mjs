@@ -64,6 +64,13 @@ function readIndicators() {
 // IPO pages come from the scheduled NSE data job (live/ipos.json). Older
 // issues in live/ipos-archive.json are served by the client-side fallback
 // (see public/_redirects) instead of being prerendered one by one.
+// slugs with at least one reported GMP (live/gmp.json, entered by hand with a named source)
+function readGmpSlugs() {
+  const f = path.join(contentDir, '..', 'live', 'gmp.json')
+  if (!fs.existsSync(f)) return new Set()
+  return new Set((JSON.parse(fs.readFileSync(f, 'utf-8')).entries || []).map((e) => e.slug))
+}
+
 function readIpos() {
   const f = path.join(contentDir, '..', 'live', 'ipos.json')
   if (!fs.existsSync(f)) return []
@@ -184,12 +191,16 @@ export function getRoutes() {
   // One GMP page per current mainboard issue (open, upcoming, awaiting listing, and
   // the two weeks after listing), so people searching "<company> IPO GMP" land on it.
   const gmpCutoff = new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10)
+  // A page whose issue has no reported GMP promises what it cannot show, so it stays out of
+  // Google until a figure is added (decided 15 Dec 2026).
+  const gmpSlugs = readGmpSlugs()
   for (const ipo of ipoList) {
     if (ipo.board !== 'mainboard') continue
     const current = ['open', 'upcoming', 'closed'].includes(ipo.status) || (ipo.status === 'listed' && ipo.listingDate >= gmpCutoff)
     if (!current) continue
     const name = (ipo.name || '').replace(/\s+Limited$/i, '')
     routes.push({
+      ...(gmpSlugs.has(ipo.slug) ? {} : { noindexWhy: 'ipo-gmp: no GMP reported for this issue' }),
       path: `/ipo-gmp/${ipo.slug}`,
       title: `${name} IPO GMP today: grey market premium and listing price`,
       description: `${name} IPO GMP today: reported grey market premium with its source and date, implied listing price, price band, lot size, subscription status and listing date. Unofficial figure, not a forecast.`,
@@ -236,8 +247,8 @@ export function getRoutes() {
 
   routes.push({
     path: '/ipo-gmp',
-    title: 'IPO GMP today: grey market premium for upcoming IPOs',
-    description: 'Reported grey market premium (GMP) for open, upcoming and unlisted IPOs, with the source and time of each figure, and a record of how GMP compared with actual listing gains.',
+    title: 'Upcoming IPOs and listing gains, with GMP where reported',
+    description: 'Open, upcoming and awaiting-listing mainboard IPOs with price band and dates, the grey market premium when a named source reports one, and how past GMP compared with actual listing gains.',
     changefreq: 'daily',
     priority: 0.8,
   })
@@ -359,8 +370,8 @@ export function getRoutes() {
 
   routes.push({
     path: '/sme-ipo-gmp',
-    title: 'SME IPO GMP today: NSE Emerge grey market premium and listing gains',
-    description: 'SME IPO GMP for NSE Emerge issues, plus what the listing data shows: how many SME IPOs list below issue price, and how subscription relates to listing gain. Sourced from NSE.',
+    title: 'SME IPO listing gains on NSE Emerge, with GMP where reported',
+    description: 'How NSE Emerge SME IPOs have listed: how many list below issue price and how subscription relates to listing gain, plus current SME IPOs and the grey market premium when a named source reports one.',
     changefreq: 'daily',
     priority: 0.8,
   })
