@@ -1,0 +1,32 @@
+{
+ "subscription": null,
+ "lotSize": 35,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Offer for Sale of up to 86,418,887 Equity Shares",
+ "issueSize": {
+  "freshCr": 0,
+  "ofsCr": 3672.8,
+  "totalCr": 3672.8,
+  "method": "Calculated at ₹425 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "NA",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Kotak Mahindra Capital Company Limited",
+  "Citigroup Global Markets India Private Limited",
+  "J.P. Morgan India Private Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 810 811 4949, carlsberg.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_CARLINDIA.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_CARLINDIA.zip"
+ },
+ "fetchedAt": "2026-12-15T09:35:36.399Z",
+ "slug": "carlsberg-india",
+ "symbol": "CARLINDIA",
+ "board": "mainboard",
+ "name": "Carlsberg India Limited"
+}
