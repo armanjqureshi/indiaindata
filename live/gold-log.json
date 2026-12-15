@@ -1,15 +1,12 @@
 {
- "runAt": "2026-12-14T19:48:58.698Z",
+ "runAt": "2026-12-15T03:35:02.621Z",
  "notes": [],
  "errors": [],
  "previousRows": 8,
- "chartDays": 81,
+ "chartDays": 80,
  "pdfRows": 21,
  "today": {
-  "status": "parsed",
-  "date": "2026-12-15",
-  "am": true,
-  "pm": true
+  "status": "not published (Rates will be uploaded soon)"
  },
  "days": 122,
  "latest": {
