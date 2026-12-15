@@ -1,12 +1,23 @@
 {
- "runAt": "2026-12-15T03:35:02.621Z",
- "notes": [],
+ "runAt": "2026-12-15T09:59:46.573Z",
+ "notes": [
+  "2026-12-15 am g999: revised from 126178 to 125956 (today)",
+  "2026-12-15 am g995: revised from 125673 to 125452 (today)",
+  "2026-12-15 am g916: revised from 115579 to 115376 (today)",
+  "2026-12-15 am g750: revised from 94634 to 94467 (today)",
+  "2026-12-15 am g585: revised from 73814 to 73684 (today)",
+  "2026-12-15 am silver: revised from 149999 to 148001 (today)",
+  "2026-12-15 am platinum: revised from 46013 to 46345 (today)"
+ ],
  "errors": [],
  "previousRows": 8,
  "chartDays": 80,
  "pdfRows": 21,
  "today": {
-  "status": "not published (Rates will be uploaded soon)"
+  "status": "parsed",
+  "date": "2026-12-15",
+  "am": true,
+  "pm": false
  },
  "days": 122,
  "latest": {
