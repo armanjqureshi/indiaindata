@@ -13,7 +13,7 @@ import http from 'node:http'
 import tls from 'node:tls'
 import { X509Certificate } from 'node:crypto'
 
-const ALLOWED = new Set(['cpcb.nic.in', 'www.cpcb.nic.in', 'cpcb.gov.in', 'www.cpcb.gov.in'])
+const ALLOWED = new Set(['cpcb.nic.in', 'www.cpcb.nic.in', 'cpcb.gov.in', 'www.cpcb.gov.in', 'oldwebsite.cpcb.gov.in'])
 const TOLERATED = new Set(['CERT_HAS_EXPIRED', 'UNABLE_TO_VERIFY_LEAF_SIGNATURE'])
 const extraCa = new Map() // hostname -> PEM intermediates fetched via AIA
 
