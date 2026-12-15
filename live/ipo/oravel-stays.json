@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 0.8,
+  "total": 1.08,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 837250000,
-    "bid": 684145233,
-    "times": 0.82
+    "bid": 895852175,
+    "times": 1.07
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 418624999,
-    "bid": 169289225,
-    "times": 0.4
+    "bid": 260656404,
+    "times": 0.62
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 279083333,
-    "bid": 88989693,
-    "times": 0.32
+    "bid": 135045125,
+    "times": 0.48
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 139541666,
-    "bid": 80299532,
-    "times": 0.58
+    "bid": 125611279,
+    "times": 0.9
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 279083333,
-    "bid": 370132601,
-    "times": 1.33
+    "bid": 492525857,
+    "times": 1.76
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 909090,
-    "bid": 6828066,
-    "times": 7.51
+    "bid": 8558719,
+    "times": 9.41
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 1535867422,
-    "bid": 1230395125,
-    "times": 0.8
+    "bid": 1657593155,
+    "times": 1.08
    }
   ],
-  "asOf": "14-Dec-2026 17:00:00",
+  "asOf": "15-Dec-2026 12:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1153,
@@ -86,7 +86,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_PRISMOYO.zip"
  },
- "fetchedAt": "2026-12-14T15:35:49.102Z",
+ "fetchedAt": "2026-12-15T06:35:31.605Z",
  "slug": "oravel-stays",
  "symbol": "PRISMOYO",
  "board": "mainboard",
