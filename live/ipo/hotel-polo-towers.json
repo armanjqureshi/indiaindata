@@ -1,0 +1,31 @@
+{
+ "subscription": null,
+ "lotSize": 55,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offering comprising of Fresh issue aggregating up to Rs. 2,500 million and offer for sale up to 6,268,652 Equity shares.",
+ "issueSize": {
+  "freshCr": 250,
+  "ofsCr": 168,
+  "totalCr": 418,
+  "method": "Calculated at ₹268 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Equirus Capital Limited",
+  "Motilal Oswal Investment Advisors Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 81081 14949, hotelpolo.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_HOTELPOLO.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_HOTELPOLO.zip"
+ },
+ "fetchedAt": "2026-12-15T12:35:43.828Z",
+ "slug": "hotel-polo-towers",
+ "symbol": "HOTELPOLO",
+ "board": "mainboard",
+ "name": "Hotel Polo Towers Limited"
+}

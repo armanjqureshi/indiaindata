@@ -1,0 +1,31 @@
+{
+ "subscription": null,
+ "lotSize": 18,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue aggregating up to 12,30,000 Equity Shares and Offer for sale upto 25,15,000 Equity shares",
+ "issueSize": {
+  "freshCr": 100.74,
+  "ofsCr": 205.98,
+  "totalCr": 306.72,
+  "method": "Calculated at ₹819 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": "NA",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Cumulative Capital Private Limited",
+  "Shannon Advisors Private Limited"
+ ],
+ "registrar": "Bigshare Services Private Limited",
+ "registrarContact": "Mr. Sagar Pathare , +91 22 6263 8200, ipo@bigshareonline.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_APPLCONTNR.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_APPLCONTNR.zip"
+ },
+ "fetchedAt": "2026-12-15T12:35:33.406Z",
+ "slug": "appl-containers",
+ "symbol": "APPLCONTNR",
+ "board": "mainboard",
+ "name": "APPL Containers Limited"
+}
