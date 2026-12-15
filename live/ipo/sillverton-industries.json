@@ -3,7 +3,7 @@
  "lotSize": 208,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 2,558 million and Offer for Sale of up to 23,500,000 Equity shares",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 2,558 million and Offer for Sale of up to 23,500,000 Equity shares (Including Anchor reservation portion of 1,77,08,332 equity shares)",
  "issueSize": {
   "freshCr": 255.8,
   "ofsCr": 169.2,
@@ -20,9 +20,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SILLVERTON.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SILLVERTON.zip"
  },
- "fetchedAt": "2026-12-14T15:35:28.562Z",
+ "fetchedAt": "2026-12-15T15:35:54.704Z",
  "slug": "sillverton-industries",
  "symbol": "SILLVERTON",
  "board": "mainboard",

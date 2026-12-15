@@ -14,7 +14,7 @@
     "key": "nii",
     "label": "NII",
     "offered": 418624999,
-    "bid": 612033154,
+    "bid": 612186503,
     "times": 1.46
    },
    {
@@ -28,32 +28,32 @@
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 139541666,
-    "bid": 262881694,
+    "bid": 263035043,
     "times": 1.88
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 279083333,
-    "bid": 734555546,
-    "times": 2.63
+    "bid": 735612847,
+    "times": 2.64
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 909090,
-    "bid": 11883971,
-    "times": 13.07
+    "bid": 11920867,
+    "times": 13.11
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 1535867422,
-    "bid": 2678707250,
+    "bid": 2679954796,
     "times": 1.74
    }
   ],
-  "asOf": "15-Dec-2026 18:00:00",
+  "asOf": "15-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1153,
@@ -86,7 +86,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_PRISMOYO.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_PRISMOYO.zip"
  },
- "fetchedAt": "2026-12-15T12:36:05.045Z",
+ "fetchedAt": "2026-12-15T15:36:06.004Z",
  "slug": "oravel-stays",
  "symbol": "PRISMOYO",
  "board": "mainboard",
