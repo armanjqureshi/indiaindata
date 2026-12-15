@@ -1,0 +1,34 @@
+[
+ {
+  "u": "https://cpcb.nic.in/upload/Downloads/AQI_Bulletin_20261214.pdf",
+  "status": 200,
+  "finalUrl": "https://cpcb.gov.in/upload/Downloads/AQI_Bulletin_20261214.pdf",
+  "bytes": 425750,
+  "head": "<!DO",
+  "note": null
+ },
+ {
+  "u": "https://cpcb.nic.in/AQI_Bulletin.php",
+  "status": 200,
+  "finalUrl": "https://cpcb.gov.in/AQI_Bulletin.php",
+  "bytes": 27780,
+  "head": "<!DO",
+  "note": null
+ },
+ {
+  "u": "https://cpcb.gov.in/",
+  "status": 200,
+  "finalUrl": "https://cpcb.gov.in/",
+  "bytes": 425693,
+  "head": "<!DO",
+  "note": null
+ },
+ {
+  "u": "https://cpcb.nic.in/upload/Downloads/AQI_Bulletin_20261201.pdf",
+  "status": 200,
+  "finalUrl": "https://cpcb.gov.in/upload/Downloads/AQI_Bulletin_20261201.pdf",
+  "bytes": 425750,
+  "head": "<!DO",
+  "note": null
+ }
+]
