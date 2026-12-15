@@ -151,6 +151,9 @@ export default function ArticlePage() {
             }
             if (block.type === 'table') {
               const rows = String(block.rows || '').split('\n').map((r) => r.split('|').map((c) => c.trim())).filter((r) => r.length > 1)
+              // right-align a column only when every cell in it is a number; text columns stay left
+              const isNum = (c) => /^[\s₹$+\-−–]*[\d.,]+/.test(c) || /^[—–-]$/.test(c)
+              const numCol = (j) => j > 0 && rows.every((r) => r[j] === undefined || isNum(r[j]))
               return (
                 <figure key={i} className="my-8">
                   <div className="overflow-x-auto rounded-sm border border-ink/10">
@@ -158,7 +161,7 @@ export default function ArticlePage() {
                       <thead className="bg-raise text-xs text-ink/70">
                         <tr>
                           {(block.columns || []).map((c, j) => (
-                            <th key={j} className={`p-3 font-semibold ${j > 0 ? 'text-right' : ''}`}>{c}</th>
+                            <th key={j} className={`p-3 font-semibold ${numCol(j) ? 'text-right' : ''}`}>{c}</th>
                           ))}
                         </tr>
                       </thead>
@@ -166,7 +169,7 @@ export default function ArticlePage() {
                         {rows.map((r, ri) => (
                           <tr key={ri} className="border-t border-ink/10">
                             {r.map((c, j) => (
-                              <td key={j} className={`p-3 ${j > 0 ? 'num text-right' : 'font-semibold'}`}>{c}</td>
+                              <td key={j} className={`p-3 ${j === 0 ? 'font-semibold' : numCol(j) ? 'num text-right' : 'text-ink/80'}`}>{c}</td>
                             ))}
                           </tr>
                         ))}
