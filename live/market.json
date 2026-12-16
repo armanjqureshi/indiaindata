@@ -171,16 +171,16 @@
   },
   "brent-spot": {
    "label": "Brent crude spot (FOB)",
-   "value": 101.36,
-   "prev": 95.19,
-   "change": 6.17,
-   "changePct": 6.48,
-   "asOf": "2026-12-08",
+   "value": 83.33,
+   "prev": 84.28,
+   "change": -0.95,
+   "changePct": -1.13,
+   "asOf": "2026-12-15",
    "unit": "US$/bbl",
    "source": "US Energy Information Administration, Europe Brent spot price FOB",
    "sourceUrl": "https://www.eia.gov/dnav/pet/hist/rbrteD.htm",
    "note": "Physical spot price; EIA publishes it with a lag of several days. Futures prices quoted in the news can differ.",
-   "updatedAt": "2026-12-10T04:28:16.243Z"
+   "updatedAt": "2026-12-16T21:53:51.244Z"
   },
   "fpi-equity-mtd": {
    "label": "FPI net equity investment, month to date",
@@ -9085,6 +9085,26 @@
    [
     "2026-12-08",
     101.36
+   ],
+   [
+    "2026-12-09",
+    95.7
+   ],
+   [
+    "2026-12-10",
+    90.83
+   ],
+   [
+    "2026-12-11",
+    84.37
+   ],
+   [
+    "2026-12-14",
+    84.28
+   ],
+   [
+    "2026-12-15",
+    83.33
    ]
   ],
   "fpi-equity-mtd": [
@@ -9592,6 +9612,6 @@
    ]
   ]
  },
- "updatedAt": "2026-12-16T13:40:43.499Z",
+ "updatedAt": "2026-12-16T21:53:55.791Z",
  "session": "2026-12-16"
 }
