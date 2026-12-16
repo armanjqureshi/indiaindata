@@ -1,20 +1,20 @@
 {
- "runAt": "2026-12-16T06:42:54.236Z",
+ "runAt": "2026-12-16T14:41:28.126Z",
  "notes": [],
  "errors": [],
  "previousRows": 8,
- "chartDays": 81,
- "pdfRows": 22,
+ "chartDays": 82,
+ "pdfRows": 23,
  "today": {
   "status": "parsed",
   "date": "2026-12-16",
   "am": true,
-  "pm": false
+  "pm": true
  },
  "days": 123,
  "latest": {
   "d": "2026-12-16",
-  "session": "am"
+  "session": "pm"
  },
  "changed": true
 }
