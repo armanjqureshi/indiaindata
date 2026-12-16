@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 0.76,
+  "total": 1.06,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 11808823,
-    "bid": 8014240,
-    "times": 0.68
+    "bid": 8894912,
+    "times": 0.75
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 9167648,
-    "bid": 13421200,
-    "times": 1.46
+    "bid": 22634144,
+    "times": 2.47
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 6111766,
-    "bid": 11360336,
-    "times": 1.86
+    "bid": 19905392,
+    "times": 3.26
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 3055882,
-    "bid": 2060864,
-    "times": 0.67
+    "bid": 2728752,
+    "times": 0.89
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 21391177,
-    "bid": 10967216,
-    "times": 0.51
+    "bid": 13293280,
+    "times": 0.62
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 42367648,
-    "bid": 32402656,
-    "times": 0.76
+    "bid": 44822336,
+    "times": 1.06
    }
   ],
-  "asOf": "16-Dec-2026 15:03:00",
+  "asOf": "16-Dec-2026 17:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 208,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SILLVERTON.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SILLVERTON.zip"
  },
- "fetchedAt": "2026-12-16T09:35:49.009Z",
+ "fetchedAt": "2026-12-16T12:35:40.125Z",
  "slug": "sillverton-industries",
  "symbol": "SILLVERTON",
  "board": "mainboard",

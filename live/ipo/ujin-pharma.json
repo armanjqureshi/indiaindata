@@ -3,7 +3,7 @@
  "lotSize": 90,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising Fresh Issue of up to 11,869,100 Equity Shares and Offer for Sale up to 7,282,300 Equity Shares",
+ "issueSizeText": "Initial Public offer comprising Fresh Issue of up to 11,869,100 Equity Shares and Offer for Sale up to 7,282,300 Equity Shares (Anchor Allocation portion of 57,45,420 Equity Shares)",
  "issueSize": {
   "freshCr": 181.6,
   "ofsCr": 111.42,
@@ -21,9 +21,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_UJINPHARMA.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_UJINPHARMA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_UJINPHARMA.zip"
  },
- "fetchedAt": "2026-12-15T12:35:49.284Z",
+ "fetchedAt": "2026-12-16T12:35:39.835Z",
  "slug": "ujin-pharma",
  "symbol": "UJINPHARMA",
  "board": "mainboard",
