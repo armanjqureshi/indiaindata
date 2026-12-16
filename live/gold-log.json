@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-16T14:41:28.126Z",
+ "runAt": "2026-12-16T18:30:26.860Z",
  "notes": [],
  "errors": [],
  "previousRows": 8,
@@ -7,13 +7,13 @@
  "pdfRows": 23,
  "today": {
   "status": "parsed",
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "am": true,
   "pm": true
  },
- "days": 123,
+ "days": 124,
  "latest": {
-  "d": "2026-12-16",
+  "d": "2026-12-17",
   "session": "pm"
  },
  "changed": true
