@@ -1,9 +1,37 @@
 {
- "updatedAt": "2026-12-16T12:37:04.003Z",
+ "updatedAt": "2026-12-16T18:37:36.957Z",
  "lastPriceSession": "2026-12-16",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
  "ipos": [
+  {
+   "slug": "ksh-international",
+   "symbol": "KSHINTL",
+   "board": "mainboard",
+   "name": "KSH International Limited",
+   "status": "listed",
+   "open": "2025-12-16",
+   "close": "2025-12-18",
+   "listingDate": "2025-12-23",
+   "priceLow": 365,
+   "priceHigh": 384,
+   "issuePrice": 384,
+   "lotSize": null,
+   "lotValue": null,
+   "sizeCr": null,
+   "subscription": null,
+   "subscriptionAsOf": null,
+   "listing": {
+    "date": "2025-12-23",
+    "open": 370,
+    "close": 355,
+    "source": "NSE end-of-day file for the listing date"
+   },
+   "listingGainPct": -3.6,
+   "lastClose": 1034.9,
+   "lastCloseDate": "2026-12-16",
+   "gainPct": 169.5
+  },
   {
    "slug": "ashwini-container-movers",
    "symbol": "ASHWINI",
