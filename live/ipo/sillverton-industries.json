@@ -1,5 +1,54 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.29,
+  "totalMethod": "NSE",
+  "categories": [
+   {
+    "key": "qib",
+    "label": "QIB",
+    "offered": 11808823,
+    "bid": 304928,
+    "times": 0.03
+   },
+   {
+    "key": "nii",
+    "label": "NII",
+    "offered": 9167648,
+    "bid": 6397040,
+    "times": 0.7
+   },
+   {
+    "key": "bnii",
+    "label": "NII above ₹10 lakh",
+    "offered": 6111766,
+    "bid": 5422768,
+    "times": 0.89
+   },
+   {
+    "key": "snii",
+    "label": "NII ₹2–10 lakh",
+    "offered": 3055882,
+    "bid": 974272,
+    "times": 0.32
+   },
+   {
+    "key": "retail",
+    "label": "Retail",
+    "offered": 21391177,
+    "bid": 5763264,
+    "times": 0.27
+   },
+   {
+    "key": "total",
+    "label": "Total",
+    "offered": 42367648,
+    "bid": 12465232,
+    "times": 0.29
+   }
+  ],
+  "asOf": "16-Dec-2026 12:00:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 208,
  "faceValue": null,
  "issueType": "Book Building",
@@ -23,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SILLVERTON.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SILLVERTON.zip"
  },
- "fetchedAt": "2026-12-15T15:35:54.704Z",
+ "fetchedAt": "2026-12-16T06:35:56.140Z",
  "slug": "sillverton-industries",
  "symbol": "SILLVERTON",
  "board": "mainboard",
