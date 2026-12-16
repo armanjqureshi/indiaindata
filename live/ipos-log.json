@@ -1,9 +1,10 @@
 {
- "runAt": "2026-12-15T18:35:25.922Z",
+ "runAt": "2026-12-16T00:35:24.185Z",
  "notes": [
-  "NSE past issues: 1521; series {\"Equity\":596,\"DEBT\":119,\"SME\":792,\"InvIT\":8,\"REIT\":6}; keys company,htmSym,ipoEndDate,ipoStartDate,issuePrice,issueType,linkRemovalDate,listingDate,priceRange,securityType,symbol,symbolOld",
+  "NSE past issues: 1521; series {\"Equity\":593,\"DEBT\":122,\"SME\":792,\"InvIT\":8,\"REIT\":6}; keys company,htmSym,ipoEndDate,ipoStartDate,issuePrice,issueType,linkRemovalDate,listingDate,priceRange,securityType,symbol,symbolOld",
   "main bhavcopy 2026-12-16: HTTP 404",
-  "1390 issues; 27 detail pages refreshed; last price session 2026-12-15"
+  "kept 1 stored issues that are missing from NSE's lists",
+  "1390 issues; 28 detail pages refreshed; last price session 2026-12-15"
  ],
  "errors": []
 }
