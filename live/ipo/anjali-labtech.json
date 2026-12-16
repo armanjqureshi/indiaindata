@@ -1,0 +1,31 @@
+{
+ "subscription": null,
+ "lotSize": 27,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offering comprising of Fresh issue aggregating up to Rs. 9,250 million and offer for sale aggregating up to Rs. 1,750 million.",
+ "issueSize": {
+  "freshCr": 925,
+  "ofsCr": 175,
+  "totalCr": 1100,
+  "method": "Calculated at ₹539 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "IIFL Capital Services Limited",
+  "Axis Capital Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 810 811 4949, anjalilabtech.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ANJALILAB.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ANJALILAB.zip"
+ },
+ "fetchedAt": "2026-12-16T15:35:30.377Z",
+ "slug": "anjali-labtech",
+ "symbol": "ANJALILAB",
+ "board": "mainboard",
+ "name": "Anjali Labtech Limited"
+}

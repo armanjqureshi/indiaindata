@@ -3,7 +3,7 @@
  "lotSize": 55,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offering comprising of Fresh issue aggregating up to Rs. 2,500 million and offer for sale up to 6,268,652 Equity shares.",
+ "issueSizeText": "Initial Public offering comprising of Fresh issue aggregating up to Rs. 2,500 million and offer for sale of up to 6,268,652 Equity shares (Including Anchor portion 46,79,102 Equity Shares)",
  "issueSize": {
   "freshCr": 250,
   "ofsCr": 168,
@@ -21,9 +21,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_HOTELPOLO.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_HOTELPOLO.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_HOTELPOLO.zip"
  },
- "fetchedAt": "2026-12-15T12:35:43.828Z",
+ "fetchedAt": "2026-12-16T15:35:31.377Z",
  "slug": "hotel-polo-towers",
  "symbol": "HOTELPOLO",
  "board": "mainboard",
