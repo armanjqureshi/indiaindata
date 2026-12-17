@@ -1,9 +1,9 @@
 {
  "subscription": {
-  "total": 2.06,
+  "total": 2.07,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "17-Dec-2026 16:45:00",
+  "asOf": "17-Dec-2026 18:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 600,
@@ -28,7 +28,7 @@
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_DASRA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_DASRA.zip"
  },
- "fetchedAt": "2026-12-17T11:18:43.573Z",
+ "fetchedAt": "2026-12-17T12:36:17.781Z",
  "slug": "dasra-healthcare",
  "symbol": "DASRA",
  "board": "sme",

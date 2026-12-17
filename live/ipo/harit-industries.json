@@ -3,7 +3,7 @@
   "total": 1.19,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "17-Dec-2026 16:42:00",
+  "asOf": "17-Dec-2026 17:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1200,
@@ -28,7 +28,7 @@
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_HARITIND.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_HARITIND.zip"
  },
- "fetchedAt": "2026-12-17T11:18:42.350Z",
+ "fetchedAt": "2026-12-17T12:36:00.405Z",
  "slug": "harit-industries",
  "symbol": "HARITIND",
  "board": "sme",
