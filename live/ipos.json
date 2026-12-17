@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T18:37:44.445Z",
+ "updatedAt": "2026-12-17T23:14:11.055Z",
  "lastPriceSession": "2026-12-17",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -389,10 +389,10 @@
    "symbol": "ATOMBERG",
    "board": "mainboard",
    "name": "Atomberg Technologies Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
-   "listingDate": null,
+   "listingDate": "2026-12-18",
    "timetable": {
     "open": "2026-12-11",
     "close": "2026-12-15",
@@ -401,7 +401,6 @@
     "demat": "2026-12-17",
     "listing": "2026-12-18",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -409,7 +408,7 @@
    },
    "priceLow": 120,
    "priceHigh": 127,
-   "issuePrice": null,
+   "issuePrice": 127,
    "lotSize": 118,
    "lotValue": 14986,
    "sizeCr": 1329.57,
@@ -427,10 +426,10 @@
    "symbol": "PRISMOYO",
    "board": "mainboard",
    "name": "Oravel Stays Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
-   "listingDate": null,
+   "listingDate": "2026-12-18",
    "timetable": {
     "open": "2026-12-11",
     "close": "2026-12-15",
@@ -439,7 +438,6 @@
     "demat": "2026-12-17",
     "listing": "2026-12-18",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -447,7 +445,7 @@
    },
    "priceLow": 12,
    "priceHigh": 13,
-   "issuePrice": null,
+   "issuePrice": 13,
    "lotSize": 1153,
    "lotValue": 14989,
    "sizeCr": 3350,
