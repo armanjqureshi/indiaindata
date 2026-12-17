@@ -1,5 +1,11 @@
 {
- "subscription": null,
+ "subscription": {
+  "total": 0.35,
+  "totalMethod": "NSE",
+  "categories": [],
+  "asOf": "17-Dec-2026 12:03:00",
+  "scope": "NSE and BSE combined"
+ },
  "lotSize": 1200,
  "faceValue": 0.1,
  "issueType": "Book Building",
@@ -22,7 +28,7 @@
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_HARITIND.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_HARITIND.zip"
  },
- "fetchedAt": "2026-12-16T15:35:36.717Z",
+ "fetchedAt": "2026-12-17T06:35:44.152Z",
  "slug": "harit-industries",
  "symbol": "HARITIND",
  "board": "sme",
