@@ -1,9 +1,9 @@
 {
  "subscription": {
-  "total": 1.84,
+  "total": 8.28,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "17-Dec-2026 12:03:00",
+  "asOf": "17-Dec-2026 15:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1200,
@@ -30,7 +30,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ADD.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ADD.zip"
  },
- "fetchedAt": "2026-12-17T06:35:45.121Z",
+ "fetchedAt": "2026-12-17T09:35:43.440Z",
  "slug": "alps-digital-devices",
  "symbol": "ADD",
  "board": "sme",

@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 0.12,
+  "total": 0.35,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 3830280,
-    "bid": 0,
-    "times": 0
+    "bid": 653670,
+    "times": 0.17
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 2872710,
-    "bid": 946440,
-    "times": 0.33
+    "bid": 2939580,
+    "times": 1.02
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 1915140,
-    "bid": 917460,
-    "times": 0.48
+    "bid": 2833200,
+    "times": 1.48
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 957570,
-    "bid": 28980,
-    "times": 0.03
+    "bid": 106380,
+    "times": 0.11
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 6702990,
-    "bid": 671760,
-    "times": 0.1
+    "bid": 1079730,
+    "times": 0.16
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 13405980,
-    "bid": 1618200,
-    "times": 0.12
+    "bid": 4672980,
+    "times": 0.35
    }
   ],
-  "asOf": "17-Dec-2026 12:03:00",
+  "asOf": "17-Dec-2026 15:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 90,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_UJINPHARMA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_UJINPHARMA.zip"
  },
- "fetchedAt": "2026-12-17T06:35:43.826Z",
+ "fetchedAt": "2026-12-17T09:35:37.373Z",
  "slug": "ujin-pharma",
  "symbol": "UJINPHARMA",
  "board": "mainboard",

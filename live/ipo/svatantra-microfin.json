@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 0.42,
+  "total": 0.45,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 40440384,
-    "bid": 43184488,
-    "times": 1.07
+    "bid": 43603640,
+    "times": 1.08
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 30330288,
-    "bid": 2783104,
-    "times": 0.09
+    "bid": 3448552,
+    "times": 0.11
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 20220192,
-    "bid": 1164976,
-    "times": 0.06
+    "bid": 1461184,
+    "times": 0.07
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 10110096,
-    "bid": 1618128,
-    "times": 0.16
+    "bid": 1987368,
+    "times": 0.2
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 70770672,
-    "bid": 12991400,
-    "times": 0.18
+    "bid": 16125520,
+    "times": 0.23
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 1287234,
-    "bid": 639744,
-    "times": 0.5
+    "bid": 796416,
+    "times": 0.62
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 142828578,
-    "bid": 59598736,
-    "times": 0.42
+    "bid": 63974128,
+    "times": 0.45
    }
   ],
-  "asOf": "17-Dec-2026 12:03:00",
+  "asOf": "17-Dec-2026 15:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 136,
@@ -83,7 +83,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SVATANTRA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SVATANTRA.zip"
  },
- "fetchedAt": "2026-12-17T06:35:44.825Z",
+ "fetchedAt": "2026-12-17T09:35:43.027Z",
  "slug": "svatantra-microfin",
  "symbol": "SVATANTRA",
  "board": "mainboard",
