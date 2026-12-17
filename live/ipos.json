@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T15:36:56.518Z",
+ "updatedAt": "2026-12-17T18:37:44.445Z",
  "lastPriceSession": "2026-12-17",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -9,7 +9,7 @@
    "symbol": "ANJALILAB",
    "board": "mainboard",
    "name": "Anjali Labtech Limited",
-   "status": "upcoming",
+   "status": "open",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "listingDate": null,
@@ -313,7 +313,7 @@
    "symbol": "ADD",
    "board": "sme",
    "name": "Alps Digital Devices Limited",
-   "status": "open",
+   "status": "closed",
    "open": "2026-12-15",
    "close": "2026-12-17",
    "listingDate": null,
@@ -351,7 +351,7 @@
    "symbol": "DASRA",
    "board": "sme",
    "name": "Dasra Healthcare Limited",
-   "status": "open",
+   "status": "closed",
    "open": "2026-12-15",
    "close": "2026-12-17",
    "listingDate": null,
@@ -9187,44 +9187,6 @@
    "lastClose": 31.05,
    "lastCloseDate": "2026-12-17",
    "gainPct": -63.9,
-   "hasDetail": false
-  },
-  {
-   "slug": "marc-technocrats",
-   "symbol": "MARC",
-   "board": "sme",
-   "name": "Marc Technocrats Limited",
-   "status": "listed",
-   "open": "2025-12-17",
-   "close": "2025-12-19",
-   "listingDate": "2025-12-24",
-   "timetable": {
-    "open": "2025-12-17",
-    "close": "2025-12-19",
-    "allotment": null,
-    "refunds": null,
-    "demat": null,
-    "listing": "2025-12-24",
-    "expected": {}
-   },
-   "priceLow": 88,
-   "priceHigh": 93,
-   "issuePrice": 93,
-   "lotSize": null,
-   "lotValue": null,
-   "sizeCr": null,
-   "subscription": null,
-   "subscriptionAsOf": null,
-   "listing": {
-    "date": "2025-12-24",
-    "open": 74.4,
-    "close": 70.7,
-    "source": "NSE end-of-day file for the listing date"
-   },
-   "listingGainPct": -20,
-   "lastClose": 124,
-   "lastCloseDate": "2026-12-17",
-   "gainPct": 33.3,
    "hasDetail": false
   }
  ]
