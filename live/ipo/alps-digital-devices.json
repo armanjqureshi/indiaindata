@@ -3,7 +3,7 @@
   "total": 20.44,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "17-Dec-2026 18:00:00",
+  "asOf": "17-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1200,
@@ -30,7 +30,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ADD.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ADD.zip"
  },
- "fetchedAt": "2026-12-17T12:36:12.595Z",
+ "fetchedAt": "2026-12-17T15:35:31.766Z",
  "slug": "alps-digital-devices",
  "symbol": "ADD",
  "board": "sme",
