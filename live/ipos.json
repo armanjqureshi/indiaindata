@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T18:37:36.953Z",
+ "updatedAt": "2026-12-17T00:37:56.912Z",
  "lastPriceSession": "2026-12-16",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -465,10 +465,10 @@
    "symbol": "LALBABA",
    "board": "mainboard",
    "name": "Lalbaba Engineering Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-10",
    "close": "2026-12-14",
-   "listingDate": null,
+   "listingDate": "2026-12-17",
    "timetable": {
     "open": "2026-12-10",
     "close": "2026-12-14",
@@ -477,7 +477,6 @@
     "demat": "2026-12-16",
     "listing": "2026-12-17",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -485,7 +484,7 @@
    },
    "priceLow": 400,
    "priceHigh": 422,
-   "issuePrice": null,
+   "issuePrice": 422,
    "lotSize": 35,
    "lotValue": 14770,
    "sizeCr": 967,
@@ -503,10 +502,10 @@
    "symbol": "FIBE",
    "board": "mainboard",
    "name": "Social Worth Technologies Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-10",
    "close": "2026-12-14",
-   "listingDate": null,
+   "listingDate": "2026-12-17",
    "timetable": {
     "open": "2026-12-10",
     "close": "2026-12-14",
@@ -515,7 +514,6 @@
     "demat": "2026-12-16",
     "listing": "2026-12-17",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -523,7 +521,7 @@
    },
    "priceLow": 170,
    "priceHigh": 179,
-   "issuePrice": null,
+   "issuePrice": 179,
    "lotSize": 83,
    "lotValue": 14857,
    "sizeCr": 1418.39,
