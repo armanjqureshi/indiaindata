@@ -1,6 +1,6 @@
 {
  "subscription": {
-  "total": 0.05,
+  "total": 0.08,
   "totalMethod": "NSE",
   "categories": [
    {
@@ -14,39 +14,39 @@
     "key": "nii",
     "label": "NII",
     "offered": 2410886,
-    "bid": 362945,
-    "times": 0.15
+    "bid": 563530,
+    "times": 0.23
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 1607258,
-    "bid": 350680,
-    "times": 0.22
+    "bid": 546645,
+    "times": 0.34
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 803628,
-    "bid": 12265,
+    "bid": 16885,
     "times": 0.02
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 5625401,
-    "bid": 228250,
-    "times": 0.04
+    "bid": 331210,
+    "times": 0.06
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 11154928,
-    "bid": 591195,
-    "times": 0.05
+    "bid": 894740,
+    "times": 0.08
    }
   ],
-  "asOf": "17-Dec-2026 17:03:00",
+  "asOf": "18-Dec-2026 12:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 55,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_HOTELPOLO.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_HOTELPOLO.zip"
  },
- "fetchedAt": "2026-12-17T12:35:50.049Z",
+ "fetchedAt": "2026-12-18T06:35:43.972Z",
  "slug": "hotel-polo-towers",
  "symbol": "HOTELPOLO",
  "board": "mainboard",
