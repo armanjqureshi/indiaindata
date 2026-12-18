@@ -35,25 +35,25 @@
     "key": "retail",
     "label": "Retail",
     "offered": 70770672,
-    "bid": 75711336,
+    "bid": 75712968,
     "times": 1.07
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 1287234,
-    "bid": 1620032,
+    "bid": 1620168,
     "times": 1.26
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 142828578,
-    "bid": 330415808,
+    "bid": 330417576,
     "times": 2.31
    }
   ],
-  "asOf": "18-Dec-2026 18:00:00",
+  "asOf": "18-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 136,
@@ -83,7 +83,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SVATANTRA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SVATANTRA.zip"
  },
- "fetchedAt": "2026-12-18T12:35:43.273Z",
+ "fetchedAt": "2026-12-18T14:29:07.662Z",
  "slug": "svatantra-microfin",
  "symbol": "SVATANTRA",
  "board": "mainboard",
