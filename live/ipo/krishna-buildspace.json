@@ -1,0 +1,30 @@
+{
+ "subscription": null,
+ "lotSize": 110,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue of up to 90,00,000 Equity Shares and offer for sale of up to 9,00,000 Equity Shares",
+ "issueSize": {
+  "freshCr": 122.4,
+  "ofsCr": 12.24,
+  "totalCr": 134.64,
+  "method": "Calculated at ₹136 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Mefcom Capital Markets Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 81081 14949, krishnabuildspace@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_KBUILD.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_KBUILD.zip"
+ },
+ "fetchedAt": "2026-12-18T12:35:34.544Z",
+ "slug": "krishna-buildspace",
+ "symbol": "KBUILD",
+ "board": "mainboard",
+ "name": "Krishna Buildspace Limited"
+}

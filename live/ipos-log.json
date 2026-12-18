@@ -1,10 +1,9 @@
 {
- "runAt": "2026-12-18T09:35:34.081Z",
+ "runAt": "2026-12-18T12:35:31.568Z",
  "notes": [
   "NSE past issues: 1523; series {\"SME\":794,\"Equity\":592,\"DEBT\":123,\"InvIT\":8,\"REIT\":6}; keys companyName,ipoEndDate,ipoStartDate,issuePrice,issueType,listingDate,oldSymbol,priceRange,securityType,symbol,company",
-  "main bhavcopy 2026-12-18: HTTP 404",
   "kept 2 stored issues that are missing from NSE's lists",
-  "1394 issues; 29 detail pages refreshed; last price session 2026-12-17"
+  "1396 issues; 31 detail pages refreshed; last price session 2026-12-18"
  ],
  "errors": []
 }
