@@ -1,0 +1,30 @@
+{
+ "subscription": null,
+ "lotSize": 1200,
+ "faceValue": 0.1,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offer comprising of Fresh issue of up to 60,02,400 Equity Shares (including Market Maker portion of 3,01,200 Equity shares)",
+ "issueSize": {
+  "freshCr": 64.83,
+  "ofsCr": 0,
+  "totalCr": 64.83,
+  "method": "Calculated at ₹108 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": null,
+ "leadManagers": [
+  "Arihant Capital Markets Limited"
+ ],
+ "registrar": "Skyline Financial Services Private Limited",
+ "registrarContact": "Anuj Rana,+91 11 40450193-97 , ipo@skylinerta.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ECOFUEL.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ECOFUEL.zip"
+ },
+ "fetchedAt": "2026-12-18T07:24:19.342Z",
+ "slug": "eco-fuel-systems-india",
+ "symbol": "ECOFUEL",
+ "board": "sme",
+ "name": "Eco Fuel Systems (India) Limited"
+}
