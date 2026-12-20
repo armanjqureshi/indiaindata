@@ -1,9 +1,8 @@
 {
- "runAt": "2026-12-20T17:59:29.391Z",
+ "runAt": "2026-12-20T18:35:29.405Z",
  "notes": [
-  "NSE past issues: 1523; series {\"SME\":794,\"Equity\":592,\"DEBT\":123,\"InvIT\":8,\"REIT\":6}; keys companyName,ipoEndDate,ipoStartDate,issuePrice,issueType,listingDate,oldSymbol,priceRange,securityType,symbol,company",
-  "kept SILLVERTON: not in NSE lists, bidding closed 2026-12-18, not yet listed",
-  "kept SVATANTRA: not in NSE lists, bidding closed 2026-12-18, not yet listed",
+  "NSE past issues: 1525; series {\"Equity\":594,\"SME\":794,\"DEBT\":123,\"InvIT\":8,\"REIT\":6}; keys company,htmSym,ipoEndDate,ipoStartDate,issuePrice,issueType,linkRemovalDate,listingDate,priceRange,securityType,symbol,symbolOld",
+  "main bhavcopy 2026-12-21: HTTP 404",
   "kept 2 stored issues that are missing from NSE's lists",
   "1396 issues; 27 detail pages refreshed; last price session 2026-12-18"
  ],
