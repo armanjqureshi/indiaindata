@@ -1,11 +1,11 @@
 {
- "runAt": "2026-12-21T09:24:56.230Z",
+ "runAt": "2026-12-21T20:52:51.406Z",
  "accepted": [
-  "2026-12-20: 274 cities"
+  "2026-12-21: 272 cities"
  ],
  "notes": [
   "CPCB certificate problem (UNABLE_TO_VERIFY_LEAF_SIGNATURE); downloaded via expired-cert-fetch.mjs (missing intermediate fetched from AIA; only an expiry date is ever ignored; hostname always checked)",
-  "2026-12-21: bulletin not published (HTTP 200)",
+  "2026-12-22: bulletin not published (HTTP 200)",
   "no state on file for: alibaug, banka, bilaspur, jehanabad, neemrana, pratapgarh, ramgarh, sheohar, supaul, vasai-virar"
  ],
  "errors": []
