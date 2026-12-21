@@ -1,28 +1,20 @@
 {
- "runAt": "2026-12-18T13:49:40.423Z",
- "notes": [
-  "2026-12-18 pm g999: revised from 125548 to 124974 (chart)",
-  "2026-12-18 pm g916: revised from 115002 to 114476 (chart)",
-  "2026-12-18 pm silver: revised from 149272 to 147330 (chart)",
-  "2026-12-18 pm g995: revised from 125045 to 124474 (pdf)",
-  "2026-12-18 pm g750: revised from 94161 to 93731 (pdf)",
-  "2026-12-18 pm g585: revised from 73446 to 73110 (pdf)",
-  "2026-12-18 pm platinum: revised from 47228 to 48468 (today)"
- ],
+ "runAt": "2026-12-21T10:58:23.670Z",
+ "notes": [],
  "errors": [],
  "previousRows": 8,
- "chartDays": 83,
+ "chartDays": 80,
  "pdfRows": 24,
  "today": {
   "status": "parsed",
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "am": true,
-  "pm": true
+  "pm": false
  },
- "days": 125,
+ "days": 126,
  "latest": {
-  "d": "2026-12-18",
-  "session": "pm"
+  "d": "2026-12-21",
+  "session": "am"
  },
  "changed": true
 }
