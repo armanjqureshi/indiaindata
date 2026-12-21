@@ -35,18 +35,18 @@
     "key": "retail",
     "label": "Retail",
     "offered": 5625401,
-    "bid": 1972575,
+    "bid": 1973785,
     "times": 0.35
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 11154928,
-    "bid": 12205160,
+    "bid": 12206370,
     "times": 1.09
    }
   ],
-  "asOf": "21-Dec-2026 18:03:00",
+  "asOf": "21-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 55,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_HOTELPOLO.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_HOTELPOLO.zip"
  },
- "fetchedAt": "2026-12-21T12:36:12.517Z",
+ "fetchedAt": "2026-12-21T15:36:05.617Z",
  "slug": "hotel-polo-towers",
  "symbol": "HOTELPOLO",
  "board": "mainboard",

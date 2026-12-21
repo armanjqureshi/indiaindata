@@ -35,18 +35,18 @@
     "key": "retail",
     "label": "Retail",
     "offered": 1310750,
-    "bid": 6437448,
+    "bid": 6440328,
     "times": 4.91
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 2621500,
-    "bid": 22409100,
+    "bid": 22411980,
     "times": 8.55
    }
   ],
-  "asOf": "21-Dec-2026 18:03:00",
+  "asOf": "21-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 18,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_APPLCONTNR.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_APPLCONTNR.zip"
  },
- "fetchedAt": "2026-12-21T12:36:06.570Z",
+ "fetchedAt": "2026-12-21T15:36:00.064Z",
  "slug": "appl-containers",
  "symbol": "APPLCONTNR",
  "board": "mainboard",

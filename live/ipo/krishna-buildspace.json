@@ -3,7 +3,7 @@
  "lotSize": 110,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public Offer comprising of Fresh Issue of up to 90,00,000 Equity Shares and offer for sale of up to 9,00,000 Equity Shares",
+ "issueSizeText": "Initial Public Offer comprising of Fresh Issue of up to 90,00,000 Equity Shares and offer for sale of up to 9,00,000 Equity Shares (including Anchor Allocation portion of 29,70,000 Equity Shares)",
  "issueSize": {
   "freshCr": 122.4,
   "ofsCr": 12.24,
@@ -20,9 +20,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_KBUILD.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_KBUILD.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_KBUILD.zip"
  },
- "fetchedAt": "2026-12-18T12:35:34.544Z",
+ "fetchedAt": "2026-12-21T15:35:43.441Z",
  "slug": "krishna-buildspace",
  "symbol": "KBUILD",
  "board": "mainboard",

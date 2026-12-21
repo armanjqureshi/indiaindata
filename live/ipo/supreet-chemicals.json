@@ -3,7 +3,7 @@
  "lotSize": 105,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public Offering comprising of Fresh Issue aggregating up to Rs. 4,000 million.",
+ "issueSizeText": "Initial Public Offering comprising of Fresh Issue aggregating up to Rs. 4,000 million. (Including Anchor Allocation portion of 84,50,703 Equity Shares)",
  "issueSize": {
   "freshCr": 400,
   "ofsCr": 0,
@@ -20,9 +20,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SUPREET.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SUPREET.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SUPREET.zip"
  },
- "fetchedAt": "2026-12-18T09:35:41.940Z",
+ "fetchedAt": "2026-12-21T15:35:49.036Z",
  "slug": "supreet-chemicals",
  "symbol": "SUPREET",
  "board": "mainboard",
