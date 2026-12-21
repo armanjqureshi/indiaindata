@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 8.52,
+  "total": 10.5,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 4296875,
-    "bid": 122553,
-    "times": 0.03
+    "bid": 304263,
+    "times": 0.07
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 3222656,
-    "bid": 75877020,
-    "times": 23.54
+    "bid": 94234995,
+    "times": 29.24
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 2148438,
-    "bid": 46222407,
-    "times": 21.51
+    "bid": 57744090,
+    "times": 26.88
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 1074218,
-    "bid": 29654613,
-    "times": 27.61
+    "bid": 36490905,
+    "times": 33.97
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 7519531,
-    "bid": 52161489,
-    "times": 6.94
+    "bid": 63348615,
+    "times": 8.42
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 15039062,
-    "bid": 128161062,
-    "times": 8.52
+    "bid": 157887873,
+    "times": 10.5
    }
   ],
-  "asOf": "21-Dec-2026 12:03:00",
+  "asOf": "21-Dec-2026 13:24:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 27,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_ANJALILAB.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ANJALILAB.zip"
  },
- "fetchedAt": "2026-12-21T06:35:52.769Z",
+ "fetchedAt": "2026-12-21T07:58:45.211Z",
  "slug": "anjali-labtech",
  "symbol": "ANJALILAB",
  "board": "mainboard",
