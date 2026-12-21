@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 26.57,
+  "total": 64.76,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 17283777,
-    "bid": 860725110,
-    "times": 49.8
+    "bid": 3076511130,
+    "times": 178
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 12962834,
-    "bid": 546939750,
-    "times": 42.19
+    "bid": 603689800,
+    "times": 46.57
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 8641890,
-    "bid": 423064915,
-    "times": 48.96
+    "bid": 464171890,
+    "times": 53.71
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 4320944,
-    "bid": 123874835,
-    "times": 28.67
+    "bid": 139517910,
+    "times": 32.29
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 30246611,
-    "bid": 199754625,
-    "times": 6.6
+    "bid": 237038725,
+    "times": 7.84
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 60493222,
-    "bid": 1607419485,
-    "times": 26.57
+    "bid": 3917239655,
+    "times": 64.76
    }
   ],
-  "asOf": "21-Dec-2026 15:00:00",
+  "asOf": "21-Dec-2026 18:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 35,
@@ -74,7 +74,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_CARLINDIA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_CARLINDIA.zip"
  },
- "fetchedAt": "2026-12-21T09:35:51.733Z",
+ "fetchedAt": "2026-12-21T12:36:12.056Z",
  "slug": "carlsberg-india",
  "symbol": "CARLINDIA",
  "board": "mainboard",
