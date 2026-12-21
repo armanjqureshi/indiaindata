@@ -197,29 +197,29 @@
   },
   "gold-ibja": {
    "label": "Gold 999 (IBJA, per 10 g)",
-   "value": 124974,
-   "prev": 125548,
-   "change": -574,
-   "changePct": -0.46,
-   "asOf": "2026-12-18",
+   "value": 124890,
+   "prev": 124974,
+   "change": -84,
+   "changePct": -0.07,
+   "asOf": "2026-12-21",
    "unit": "₹",
    "source": "IBJA PM (closing) rate (excl. GST and making charges)",
    "sourceUrl": "https://ibjarates.com/",
    "note": null,
-   "updatedAt": "2026-12-19T04:30:53.004Z"
+   "updatedAt": "2026-12-21T23:01:29.949Z"
   },
   "silver-ibja": {
    "label": "Silver 999 (IBJA, per kg)",
-   "value": 147330,
-   "prev": 149272,
-   "change": -1942,
-   "changePct": -1.3,
-   "asOf": "2026-12-18",
+   "value": 148050,
+   "prev": 147330,
+   "change": 720,
+   "changePct": 0.49,
+   "asOf": "2026-12-21",
    "unit": "₹",
    "source": "IBJA PM (closing) rate (excl. GST and making charges)",
    "sourceUrl": "https://ibjarates.com/",
    "note": null,
-   "updatedAt": "2026-12-19T04:30:53.004Z"
+   "updatedAt": "2026-12-21T23:01:29.949Z"
   }
  },
  "history": {
@@ -9609,6 +9609,10 @@
    [
     "2026-12-18",
     124974
+   ],
+   [
+    "2026-12-21",
+    124890
    ]
   ],
   "silver-ibja": [
@@ -9787,6 +9791,10 @@
    [
     "2026-12-18",
     147330
+   ],
+   [
+    "2026-12-21",
+    148050
    ]
   ],
   "fpi-equity-monthly": [
@@ -9800,6 +9808,6 @@
    ]
   ]
  },
- "updatedAt": "2026-12-21T13:40:55.702Z",
+ "updatedAt": "2026-12-21T23:01:43.369Z",
  "session": "2026-12-21"
 }
