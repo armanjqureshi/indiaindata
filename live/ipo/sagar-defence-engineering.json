@@ -3,7 +3,7 @@
  "lotSize": 153,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offering comprising of Fresh issue aggregating up to Rs. 12,000 million and Offer for sale aggregating up to Rs. 22,095 million (Including Eligible Employee Reservation portion aggregating up to Rs. 22.50 million)",
+ "issueSizeText": "Initial Public offering comprising of Fresh issue aggregating up to Rs. 12,000 million and Offer for sale aggregating up to Rs. 22,095 million (Including Eligible Employee Reservation portion aggregating up to Rs. 22.50 million and Anchor reservation portion of 153,905,452 Equity Shares)",
  "issueSize": {
   "freshCr": 1200,
   "ofsCr": 2209.5,
@@ -23,9 +23,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SDE.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SDE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SDE.zip"
  },
- "fetchedAt": "2026-12-18T12:35:34.928Z",
+ "fetchedAt": "2026-12-21T18:35:50.858Z",
  "slug": "sagar-defence-engineering",
  "symbol": "SDE",
  "board": "mainboard",
