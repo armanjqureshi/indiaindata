@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 3.73,
+  "total": 5.01,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 749000,
-    "bid": 8019162,
+    "bid": 8021898,
     "times": 10.71
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 561750,
-    "bid": 399996,
-    "times": 0.71
+    "bid": 1929186,
+    "times": 3.43
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 374500,
-    "bid": 202500,
-    "times": 0.54
+    "bid": 1193868,
+    "times": 3.19
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 187250,
-    "bid": 197496,
-    "times": 1.05
+    "bid": 735318,
+    "times": 3.93
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 1310750,
-    "bid": 1354392,
-    "times": 1.03
+    "bid": 3189906,
+    "times": 2.43
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 2621500,
-    "bid": 9773550,
-    "times": 3.73
+    "bid": 13140990,
+    "times": 5.01
    }
   ],
-  "asOf": "18-Dec-2026 17:00:00",
+  "asOf": "21-Dec-2026 12:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 18,
@@ -73,7 +73,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_APPLCONTNR.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_APPLCONTNR.zip"
  },
- "fetchedAt": "2026-12-18T12:35:40.991Z",
+ "fetchedAt": "2026-12-21T06:35:53.163Z",
  "slug": "appl-containers",
  "symbol": "APPLCONTNR",
  "board": "mainboard",
