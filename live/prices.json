@@ -196,7 +196,7 @@
     ],
     [
      "2026-12-20",
-     47.68
+     47.71
     ]
    ],
    "Wheat": [
@@ -4156,7 +4156,7 @@
     ],
     [
      "2026-12-20",
-     61.79
+     61.69
     ]
    ],
    "Tea Loose": [
@@ -8316,7 +8316,7 @@
     ],
     [
      "2026-12-20",
-     4292.97
+     4293.61
     ]
    ],
    "Wheat": [
@@ -12276,7 +12276,7 @@
     ],
     [
      "2026-12-20",
-     5858.02
+     5851.28
     ]
    ],
    "Tea Loose": [
@@ -12680,7 +12680,7 @@
  "retail": {
   "asOf": "2026-12-20",
   "prices": {
-   "Rice": 47.68,
+   "Rice": 47.71,
    "Wheat": 33.14,
    "Atta (Wheat)": 38.65,
    "Gram Dal": 95.91,
@@ -12700,7 +12700,7 @@
    "Tomato": 31.2,
    "Sugar": 60.71,
    "Gur": 65.87,
-   "Milk @": 61.79,
+   "Milk @": 61.69,
    "Tea Loose": 264.46,
    "Salt Pack (Iodised)": 23,
    "Bajra (whole)": 39.28,
@@ -12726,7 +12726,7 @@
  "wholesale": {
   "asOf": "2026-12-20",
   "prices": {
-   "Rice": 4292.97,
+   "Rice": 4293.61,
    "Wheat": 2987.81,
    "Atta (Wheat)": 3447.95,
    "Gram Dal": 8895.08,
@@ -12746,12 +12746,12 @@
    "Tomato": 2414.73,
    "Sugar": 5649.94,
    "Gur": 5907.29,
-   "Milk @": 5858.02,
+   "Milk @": 5851.28,
    "Tea Loose": 23835.36,
    "Salt Pack (Iodised)": 1949.84
   }
  },
- "updatedAt": "2026-12-20T17:52:03.349Z",
+ "updatedAt": "2026-12-21T11:04:39.876Z",
  "source": {
   "name": "Department of Consumer Affairs, Price Monitoring Division",
   "url": "https://fcainfoweb.nic.in/",
