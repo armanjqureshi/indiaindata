@@ -1,0 +1,25 @@
+{
+ "subscription": null,
+ "lotSize": 56,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public Offering comprising of Offer of sale up to 16,191,500 Equity Shares.",
+ "issueSize": null,
+ "employeeDiscount": "NA",
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Motilal Oswal Investment Advisors Limited"
+ ],
+ "registrar": "Bigshare Services Private Limited",
+ "registrarContact": "Vinayak Morbale, +91 22 6263 8200 , ipo@bigshareonline.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TRANSLINE.zip"
+ },
+ "fetchedAt": "2026-12-22T08:04:57.847Z",
+ "slug": "transline-technologies",
+ "symbol": "TRANSLINE",
+ "board": "mainboard",
+ "name": "Transline Technologies Limited"
+}
