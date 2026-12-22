@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 0.08,
+  "total": 0.1,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 112598278,
-    "bid": 0,
+    "bid": 17442,
     "times": 0
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 54955643,
-    "bid": 3753396,
-    "times": 0.07
+    "bid": 5400288,
+    "times": 0.1
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 36637096,
-    "bid": 1523880,
-    "times": 0.04
+    "bid": 2609721,
+    "times": 0.07
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 18318547,
-    "bid": 2229516,
-    "times": 0.12
+    "bid": 2790567,
+    "times": 0.15
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 36637095,
-    "bid": 12577059,
-    "times": 0.34
+    "bid": 14708502,
+    "times": 0.4
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 267857,
-    "bid": 393516,
-    "times": 1.47
+    "bid": 411417,
+    "times": 1.54
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 204458873,
-    "bid": 16723971,
-    "times": 0.08
+    "bid": 20537649,
+    "times": 0.1
    }
   ],
-  "asOf": "22-Dec-2026 15:00:00",
+  "asOf": "22-Dec-2026 17:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 153,
@@ -82,7 +82,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SDE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SDE.zip"
  },
- "fetchedAt": "2026-12-22T09:35:34.428Z",
+ "fetchedAt": "2026-12-22T12:35:37.047Z",
  "slug": "sagar-defence-engineering",
  "symbol": "SDE",
  "board": "mainboard",
