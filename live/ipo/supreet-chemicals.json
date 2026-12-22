@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 0.45,
+  "total": 0.66,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 5970149,
-    "bid": 4915155,
-    "times": 0.82
+    "bid": 7971180,
+    "times": 1.34
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 4477612,
-    "bid": 1512735,
-    "times": 0.34
+    "bid": 2058630,
+    "times": 0.46
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 2985075,
-    "bid": 1113525,
-    "times": 0.37
+    "bid": 1594005,
+    "times": 0.53
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 1492537,
-    "bid": 399210,
-    "times": 0.27
+    "bid": 464625,
+    "times": 0.31
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 10447762,
-    "bid": 3032610,
-    "times": 0.29
+    "bid": 3806775,
+    "times": 0.36
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 20895523,
-    "bid": 9460500,
-    "times": 0.45
+    "bid": 13836585,
+    "times": 0.66
    }
   ],
-  "asOf": "22-Dec-2026 13:30:00",
+  "asOf": "22-Dec-2026 15:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 105,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SUPREET.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SUPREET.zip"
  },
- "fetchedAt": "2026-12-22T08:05:08.976Z",
+ "fetchedAt": "2026-12-22T09:35:34.735Z",
  "slug": "supreet-chemicals",
  "symbol": "SUPREET",
  "board": "mainboard",
