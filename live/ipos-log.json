@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-22T12:35:33.196Z",
+ "runAt": "2026-12-22T15:35:29.878Z",
  "notes": [
   "NSE past issues: 1530; series {\"Equity\":598,\"SME\":795,\"DEBT\":123,\"InvIT\":8,\"REIT\":6}; keys company,htmSym,ipoEndDate,ipoStartDate,issuePrice,issueType,linkRemovalDate,listingDate,priceRange,securityType,symbol,symbolOld",
   "kept 2 stored issues that are missing from NSE's lists",

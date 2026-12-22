@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:37:15.764Z",
+ "updatedAt": "2026-12-22T15:36:55.796Z",
  "lastPriceSession": "2026-12-22",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -262,7 +262,7 @@
    "lotValue": 14553,
    "sizeCr": 1100,
    "subscription": 103.27,
-   "subscriptionAsOf": "22-Dec-2026 18:03:00",
+   "subscriptionAsOf": "22-Dec-2026 19:00:00",
    "listing": null,
    "listingGainPct": null,
    "lastClose": null,
