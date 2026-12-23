@@ -1,0 +1,30 @@
+{
+ "subscription": null,
+ "lotSize": 141,
+ "faceValue": null,
+ "issueType": "Book Building",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 3,000.00 million and Offer for Sale of up to 12,736,000 Equity shares",
+ "issueSize": {
+  "freshCr": 300,
+  "ofsCr": 135,
+  "totalCr": 435,
+  "method": "Calculated at ₹106 per share from the issue size NSE publishes"
+ },
+ "employeeDiscount": null,
+ "retailMax": "Rs. 2,00,000",
+ "leadManagers": [
+  "Pantomath Capital Advisors Private Limited"
+ ],
+ "registrar": "MUFG Intime India Private Limited",
+ "registrarContact": "Shanti Gopalkrishnan, +91 81081 14949, oswalcables.ipo@in.mpms.mufg.com",
+ "marketTimings": "10.00 a.m. to 5.00 p.m.",
+ "documents": {
+  "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_OSWALCABLE.zip",
+  "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_OSWALCABLE.zip"
+ },
+ "fetchedAt": "2026-12-23T12:35:36.476Z",
+ "slug": "oswal-cables",
+ "symbol": "OSWALCABLE",
+ "board": "mainboard",
+ "name": "Oswal Cables Limited"
+}
