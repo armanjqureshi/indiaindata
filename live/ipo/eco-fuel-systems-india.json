@@ -1,9 +1,9 @@
 {
  "subscription": {
-  "total": 2.07,
+  "total": 2.92,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "23-Dec-2026 13:24:00",
+  "asOf": "23-Dec-2026 15:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1200,
@@ -28,7 +28,7 @@
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_ECOFUEL.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_ECOFUEL.zip"
  },
- "fetchedAt": "2026-12-23T07:57:20.616Z",
+ "fetchedAt": "2026-12-23T09:35:47.780Z",
  "slug": "eco-fuel-systems-india",
  "symbol": "ECOFUEL",
  "board": "sme",
