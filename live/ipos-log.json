@@ -1,5 +1,5 @@
 {
- "runAt": "2026-12-23T03:35:33.221Z",
+ "runAt": "2026-12-23T06:35:29.906Z",
  "notes": [
   "NSE past issues: 1531; series {\"Equity\":599,\"SME\":795,\"DEBT\":123,\"InvIT\":8,\"REIT\":6}; keys company,htmSym,ipoEndDate,ipoStartDate,issuePrice,issueType,linkRemovalDate,listingDate,priceRange,securityType,symbol,symbolOld",
   "main bhavcopy 2026-12-23: HTTP 404",
