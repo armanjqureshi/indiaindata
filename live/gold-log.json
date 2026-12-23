@@ -1,6 +1,14 @@
 {
- "runAt": "2026-12-22T19:14:40.193Z",
- "notes": [],
+ "runAt": "2026-12-23T10:37:00.687Z",
+ "notes": [
+  "2026-12-23 am g999: revised from 123539 to 123685 (today)",
+  "2026-12-23 am g995: revised from 123044 to 123190 (today)",
+  "2026-12-23 am g916: revised from 113162 to 113295 (today)",
+  "2026-12-23 am g750: revised from 92654 to 92764 (today)",
+  "2026-12-23 am g585: revised from 72270 to 72356 (today)",
+  "2026-12-23 am silver: revised from 145200 to 143179 (today)",
+  "2026-12-23 am platinum: revised from 48715 to 48082 (today)"
+ ],
  "errors": [],
  "previousRows": 8,
  "chartDays": 81,
@@ -9,7 +17,7 @@
   "status": "parsed",
   "date": "2026-12-23",
   "am": true,
-  "pm": true
+  "pm": false
  },
  "days": 128,
  "latest": {
