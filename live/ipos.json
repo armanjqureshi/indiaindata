@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T15:24:39.733Z",
+ "updatedAt": "2026-12-23T18:36:19.978Z",
  "lastPriceSession": "2026-12-23",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -275,7 +275,7 @@
    "symbol": "ECOFUEL",
    "board": "sme",
    "name": "Eco Fuel Systems (India) Limited",
-   "status": "open",
+   "status": "closed",
    "open": "2026-12-21",
    "close": "2026-12-23",
    "listingDate": null,
@@ -9325,44 +9325,6 @@
    "lastClose": 237,
    "lastCloseDate": "2026-12-23",
    "gainPct": 36.2,
-   "hasDetail": false
-  },
-  {
-   "slug": "dhara-rail-projects",
-   "symbol": "DHARARAIL",
-   "board": "sme",
-   "name": "Dhara Rail Projects Limited",
-   "status": "listed",
-   "open": "2025-12-23",
-   "close": "2025-12-26",
-   "listingDate": "2025-12-31",
-   "timetable": {
-    "open": "2025-12-23",
-    "close": "2025-12-26",
-    "allotment": null,
-    "refunds": null,
-    "demat": null,
-    "listing": "2025-12-31",
-    "expected": {}
-   },
-   "priceLow": 120,
-   "priceHigh": 126,
-   "issuePrice": 126,
-   "lotSize": null,
-   "lotValue": null,
-   "sizeCr": null,
-   "subscription": null,
-   "subscriptionAsOf": null,
-   "listing": {
-    "date": "2025-12-31",
-    "open": 150,
-    "close": 157.5,
-    "source": "NSE end-of-day file for the listing date"
-   },
-   "listingGainPct": 19,
-   "lastClose": null,
-   "lastCloseDate": null,
-   "gainPct": null,
    "hasDetail": false
   }
  ]

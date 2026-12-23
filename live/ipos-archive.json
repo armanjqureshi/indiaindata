@@ -1,9 +1,37 @@
 {
- "updatedAt": "2026-12-23T12:36:39.237Z",
+ "updatedAt": "2026-12-23T18:36:19.985Z",
  "lastPriceSession": "2026-12-23",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
  "ipos": [
+  {
+   "slug": "dhara-rail-projects",
+   "symbol": "DHARARAIL",
+   "board": "sme",
+   "name": "Dhara Rail Projects Limited",
+   "status": "listed",
+   "open": "2025-12-23",
+   "close": "2025-12-26",
+   "listingDate": "2025-12-31",
+   "priceLow": 120,
+   "priceHigh": 126,
+   "issuePrice": 126,
+   "lotSize": null,
+   "lotValue": null,
+   "sizeCr": null,
+   "subscription": null,
+   "subscriptionAsOf": null,
+   "listing": {
+    "date": "2025-12-31",
+    "open": 150,
+    "close": 157.5,
+    "source": "NSE end-of-day file for the listing date"
+   },
+   "listingGainPct": 19,
+   "lastClose": null,
+   "lastCloseDate": null,
+   "gainPct": null
+  },
   {
    "slug": "epw-india",
    "symbol": "EPWINDIA",
