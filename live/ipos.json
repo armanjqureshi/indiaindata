@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T18:37:02.554Z",
+ "updatedAt": "2026-12-23T00:01:23.366Z",
  "lastPriceSession": "2026-12-22",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -465,10 +465,10 @@
    "symbol": "SILLVERTON",
    "board": "mainboard",
    "name": "Sillverton Industries Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-16",
    "close": "2026-12-18",
-   "listingDate": null,
+   "listingDate": "2026-12-23",
    "timetable": {
     "open": "2026-12-16",
     "close": "2026-12-18",
@@ -477,7 +477,6 @@
     "demat": "2026-12-22",
     "listing": "2026-12-23",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -485,7 +484,7 @@
    },
    "priceLow": 68,
    "priceHigh": 72,
-   "issuePrice": null,
+   "issuePrice": 72,
    "lotSize": 208,
    "lotValue": 14976,
    "sizeCr": 425,
@@ -503,10 +502,10 @@
    "symbol": "SVATANTRA",
    "board": "mainboard",
    "name": "Svatantra Microfin Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-16",
    "close": "2026-12-18",
-   "listingDate": null,
+   "listingDate": "2026-12-23",
    "timetable": {
     "open": "2026-12-16",
     "close": "2026-12-18",
@@ -515,7 +514,6 @@
     "demat": "2026-12-22",
     "listing": "2026-12-23",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -523,7 +521,7 @@
    },
    "priceLow": 104,
    "priceHigh": 110,
-   "issuePrice": null,
+   "issuePrice": 110,
    "lotSize": 136,
    "lotValue": 14960,
    "sizeCr": 2115,
