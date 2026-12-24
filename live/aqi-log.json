@@ -1,12 +1,12 @@
 {
- "runAt": "2026-12-24T18:25:05.850Z",
+ "runAt": "2026-12-24T20:03:56.901Z",
  "accepted": [
-  "2026-12-24: 273 cities",
-  "2026-12-23: 281 cities"
+  "2026-12-24: 273 cities"
  ],
  "notes": [
+  "CPCB certificate problem (UNABLE_TO_VERIFY_LEAF_SIGNATURE); downloaded via expired-cert-fetch.mjs (missing intermediate fetched from AIA; only an expiry date is ever ignored; hostname always checked)",
+  "2026-12-25: bulletin not published (HTTP 200)",
   "2026-12-24: Kalyan listed twice (AQI 134 on 2 stations, 141 on 1); kept the one with more stations",
-  "2026-12-23: Kalyan listed twice (AQI 103 on 1 stations, 115 on 1); kept the one with more stations",
   "no state on file for: alibaug, banka, bilaspur, jehanabad, neemrana, pratapgarh, ramgarh, sheohar, supaul, vasai-virar"
  ],
  "errors": []
