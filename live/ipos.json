@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T18:36:19.978Z",
+ "updatedAt": "2026-12-24T00:36:41.063Z",
  "lastPriceSession": "2026-12-23",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -351,10 +351,10 @@
    "symbol": "APPLCONTNR",
    "board": "mainboard",
    "name": "APPL Containers Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "listingDate": null,
+   "listingDate": "2026-12-24",
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
@@ -363,7 +363,6 @@
     "demat": "2026-12-23",
     "listing": "2026-12-24",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -371,7 +370,7 @@
    },
    "priceLow": 774,
    "priceHigh": 819,
-   "issuePrice": null,
+   "issuePrice": 819,
    "lotSize": 18,
    "lotValue": 14742,
    "sizeCr": 306.72,
@@ -389,10 +388,10 @@
    "symbol": "CARLINDIA",
    "board": "mainboard",
    "name": "Carlsberg India Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "listingDate": null,
+   "listingDate": "2026-12-24",
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
@@ -401,7 +400,6 @@
     "demat": "2026-12-23",
     "listing": "2026-12-24",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -409,7 +407,7 @@
    },
    "priceLow": 404,
    "priceHigh": 425,
-   "issuePrice": null,
+   "issuePrice": 425,
    "lotSize": 35,
    "lotValue": 14875,
    "sizeCr": 3672.8,
@@ -427,10 +425,10 @@
    "symbol": "HARITIND",
    "board": "sme",
    "name": "Harit Industries Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "listingDate": null,
+   "listingDate": "2026-12-24",
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
@@ -439,7 +437,6 @@
     "demat": "2026-12-23",
     "listing": "2026-12-24",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -447,7 +444,7 @@
    },
    "priceLow": 114,
    "priceHigh": 120,
-   "issuePrice": null,
+   "issuePrice": 120,
    "lotSize": 1200,
    "lotValue": 144000,
    "sizeCr": 70,
@@ -465,10 +462,10 @@
    "symbol": "HOTELPOLO",
    "board": "mainboard",
    "name": "Hotel Polo Towers Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "listingDate": null,
+   "listingDate": "2026-12-24",
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
@@ -477,7 +474,6 @@
     "demat": "2026-12-23",
     "listing": "2026-12-24",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -485,7 +481,7 @@
    },
    "priceLow": 255,
    "priceHigh": 268,
-   "issuePrice": null,
+   "issuePrice": 268,
    "lotSize": 55,
    "lotValue": 14740,
    "sizeCr": 418,
@@ -503,10 +499,10 @@
    "symbol": "UJINPHARMA",
    "board": "mainboard",
    "name": "Ujin Pharma Limited",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
-   "listingDate": null,
+   "listingDate": "2026-12-24",
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
@@ -515,7 +511,6 @@
     "demat": "2026-12-23",
     "listing": "2026-12-24",
     "expected": {
-     "listing": true,
      "demat": true,
      "refunds": true,
      "allotment": true
@@ -523,7 +518,7 @@
    },
    "priceLow": 145,
    "priceHigh": 153,
-   "issuePrice": null,
+   "issuePrice": 153,
    "lotSize": 90,
    "lotValue": 13770,
    "sizeCr": 293.02,
