@@ -35,18 +35,18 @@
     "key": "retail",
     "label": "Retail",
     "offered": 3465000,
-    "bid": 26499330,
+    "bid": 26499440,
     "times": 7.65
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 6930000,
-    "bid": 45166990,
+    "bid": 45167100,
     "times": 6.52
    }
   ],
-  "asOf": "24-Dec-2026 18:03:00",
+  "asOf": "24-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 110,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_KBUILD.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_KBUILD.zip"
  },
- "fetchedAt": "2026-12-24T12:35:56.455Z",
+ "fetchedAt": "2026-12-24T15:35:45.006Z",
  "slug": "krishna-buildspace",
  "symbol": "KBUILD",
  "board": "mainboard",

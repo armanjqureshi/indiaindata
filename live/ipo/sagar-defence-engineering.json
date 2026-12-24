@@ -35,7 +35,7 @@
     "key": "retail",
     "label": "Retail",
     "offered": 36637095,
-    "bid": 103094001,
+    "bid": 103094154,
     "times": 2.81
    },
    {
@@ -49,11 +49,11 @@
     "key": "total",
     "label": "Total",
     "offered": 204458873,
-    "bid": 356170842,
+    "bid": 356170995,
     "times": 1.74
    }
   ],
-  "asOf": "24-Dec-2026 18:03:00",
+  "asOf": "24-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 153,
@@ -82,7 +82,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SDE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SDE.zip"
  },
- "fetchedAt": "2026-12-24T12:35:56.774Z",
+ "fetchedAt": "2026-12-24T15:35:45.337Z",
  "slug": "sagar-defence-engineering",
  "symbol": "SDE",
  "board": "mainboard",

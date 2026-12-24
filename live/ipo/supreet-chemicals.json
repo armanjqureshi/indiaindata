@@ -35,18 +35,18 @@
     "key": "retail",
     "label": "Retail",
     "offered": 10447762,
-    "bid": 197866095,
+    "bid": 197866935,
     "times": 18.94
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 20895523,
-    "bid": 891996000,
+    "bid": 891996840,
     "times": 42.69
    }
   ],
-  "asOf": "24-Dec-2026 18:03:00",
+  "asOf": "24-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 105,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_SUPREET.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SUPREET.zip"
  },
- "fetchedAt": "2026-12-24T12:35:57.055Z",
+ "fetchedAt": "2026-12-24T15:35:45.699Z",
  "slug": "supreet-chemicals",
  "symbol": "SUPREET",
  "board": "mainboard",
