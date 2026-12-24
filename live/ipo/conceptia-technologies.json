@@ -3,7 +3,7 @@
  "lotSize": 1600,
  "faceValue": 0.1,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public Offer comprising of Fresh issue of up to 26,01,600 Equity Shares (including Market Maker portion of 1,31,200 Equity Shares)",
+ "issueSizeText": "Initial Public Offer comprising of Fresh issue of up to 26,01,600 Equity Shares (including Market Maker portion of 1,31,200 Equity Shares and Anchor Allocation 7,36,000 Equity Shares)",
  "issueSize": {
   "freshCr": 21.07,
   "ofsCr": 0,
@@ -20,9 +20,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m. (Bidding Timings on Issue Closure upto 4:00 P.M.)",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_CONCEPTIA.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_CONCEPTIA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_CONCEPTIA.zip"
  },
- "fetchedAt": "2026-12-22T12:35:36.424Z",
+ "fetchedAt": "2026-12-24T11:59:13.863Z",
  "slug": "conceptia-technologies",
  "symbol": "CONCEPTIA",
  "board": "sme",
