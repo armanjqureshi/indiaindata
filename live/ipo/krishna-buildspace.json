@@ -46,7 +46,7 @@
     "times": 6.52
    }
   ],
-  "asOf": "24-Dec-2026 17:24:00",
+  "asOf": "24-Dec-2026 18:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 110,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_KBUILD.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_KBUILD.zip"
  },
- "fetchedAt": "2026-12-24T11:59:14.214Z",
+ "fetchedAt": "2026-12-24T12:35:56.455Z",
  "slug": "krishna-buildspace",
  "symbol": "KBUILD",
  "board": "mainboard",

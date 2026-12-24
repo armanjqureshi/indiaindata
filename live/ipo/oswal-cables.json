@@ -3,7 +3,7 @@
  "lotSize": 141,
  "faceValue": null,
  "issueType": "Book Building",
- "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 3,000.00 million and Offer for Sale of up to 12,736,000 Equity shares",
+ "issueSizeText": "Initial Public offer comprising of Fresh issue aggregating up to Rs. 3,000.00 million and Offer for Sale of up to 12,736,000 Equity shares (Anchor Allocation portion of 1,23,11,365 Equity Shares)",
  "issueSize": {
   "freshCr": 300,
   "ofsCr": 135,
@@ -20,9 +20,10 @@
  "marketTimings": "10.00 a.m. to 5.00 p.m.",
  "documents": {
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_OSWALCABLE.zip",
+  "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_OSWALCABLE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_OSWALCABLE.zip"
  },
- "fetchedAt": "2026-12-23T12:35:36.476Z",
+ "fetchedAt": "2026-12-24T12:35:40.828Z",
  "slug": "oswal-cables",
  "symbol": "OSWALCABLE",
  "board": "mainboard",
