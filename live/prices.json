@@ -628,7 +628,7 @@
     ],
     [
      "2026-12-23",
-     38.12
+     38.11
     ]
    ],
    "Gram Dal": [
@@ -9240,7 +9240,7 @@
     ],
     [
      "2026-12-23",
-     3393.77
+     3392.9
     ]
    ],
    "Gram Dal": [
@@ -13450,7 +13450,7 @@
   "prices": {
    "Rice": 48.46,
    "Wheat": 32.87,
-   "Atta (Wheat)": 38.12,
+   "Atta (Wheat)": 38.11,
    "Gram Dal": 96.71,
    "Tur/Arhar Dal": 137.51,
    "Urad Dal": 127.58,
@@ -13496,7 +13496,7 @@
   "prices": {
    "Rice": 4370.73,
    "Wheat": 2956.18,
-   "Atta (Wheat)": 3393.77,
+   "Atta (Wheat)": 3392.9,
    "Gram Dal": 8897.77,
    "Tur/Arhar Dal": 12870.71,
    "Urad Dal": 11873.74,
@@ -13519,7 +13519,7 @@
    "Salt Pack (Iodised)": 1888.58
   }
  },
- "updatedAt": "2026-12-23T19:38:54.224Z",
+ "updatedAt": "2026-12-24T10:50:38.845Z",
  "source": {
   "name": "Department of Consumer Affairs, Price Monitoring Division",
   "url": "https://fcainfoweb.nic.in/",
