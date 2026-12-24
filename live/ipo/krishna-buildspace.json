@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 1.01,
+  "total": 1.94,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 1980000,
-    "bid": 1987700,
+    "bid": 1989240,
     "times": 1
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 1485000,
-    "bid": 900460,
-    "times": 0.61
+    "bid": 2415490,
+    "times": 1.63
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 990000,
-    "bid": 555390,
-    "times": 0.56
+    "bid": 1183600,
+    "times": 1.2
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 495000,
-    "bid": 345070,
-    "times": 0.7
+    "bid": 1231890,
+    "times": 2.49
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 3465000,
-    "bid": 4094200,
-    "times": 1.18
+    "bid": 9010210,
+    "times": 2.6
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 6930000,
-    "bid": 6982360,
-    "times": 1.01
+    "bid": 13414940,
+    "times": 1.94
    }
   ],
-  "asOf": "23-Dec-2026 17:00:00",
+  "asOf": "24-Dec-2026 12:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 110,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_KBUILD.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_KBUILD.zip"
  },
- "fetchedAt": "2026-12-23T12:35:47.378Z",
+ "fetchedAt": "2026-12-24T06:35:43.993Z",
  "slug": "krishna-buildspace",
  "symbol": "KBUILD",
  "board": "mainboard",
