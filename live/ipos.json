@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T18:37:20.228Z",
+ "updatedAt": "2026-12-26T18:37:04.463Z",
  "lastPriceSession": "2026-12-24",
  "holidaysKnownFor": "2026",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
@@ -9307,44 +9307,6 @@
    "lastClose": 13.05,
    "lastCloseDate": "2026-12-24",
    "gainPct": -68.2,
-   "hasDetail": false
-  },
-  {
-   "slug": "e-to-e-transportation-infrastructure",
-   "symbol": "E2ERAIL",
-   "board": "sme",
-   "name": "E TO E Transportation Infrastructure Limited",
-   "status": "listed",
-   "open": "2025-12-26",
-   "close": "2025-12-30",
-   "listingDate": "2026-01-02",
-   "timetable": {
-    "open": "2025-12-26",
-    "close": "2025-12-30",
-    "allotment": null,
-    "refunds": null,
-    "demat": null,
-    "listing": "2026-01-02",
-    "expected": {}
-   },
-   "priceLow": 164,
-   "priceHigh": 174,
-   "issuePrice": 174,
-   "lotSize": null,
-   "lotValue": null,
-   "sizeCr": null,
-   "subscription": null,
-   "subscriptionAsOf": null,
-   "listing": {
-    "date": "2026-01-02",
-    "open": 330.6,
-    "close": 327.8,
-    "source": "NSE end-of-day file for the listing date"
-   },
-   "listingGainPct": 90,
-   "lastClose": 228.9,
-   "lastCloseDate": "2026-12-24",
-   "gainPct": 31.6,
    "hasDetail": false
   }
  ]
