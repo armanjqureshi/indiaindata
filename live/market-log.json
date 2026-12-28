@@ -1,12 +1,23 @@
 {
- "runAt": "2026-12-25T13:40:37.207Z",
+ "runAt": "2026-12-28T13:40:39.355Z",
  "accepted": [
-  "gold-ibja = 125452 (2026-12-24)",
-  "silver-ibja = 147800 (2026-12-24)"
+  "nifty-50 = 25390.65 (2026-12-28)",
+  "nifty-bank = 63391.75 (2026-12-28)",
+  "nifty-it = 31871.55 (2026-12-28)",
+  "nifty-midcap-150 = 22373.65 (2026-12-28)",
+  "nifty-smallcap-250 = 17822.85 (2026-12-28)",
+  "india-vix = 12.95 (2026-12-28)",
+  "sensex = 82519.08 (2026-12-28)",
+  "usd-inr = 93.3745 (2026-12-28)",
+  "jpy-inr = 57.46 (2026-12-28)",
+  "gbp-inr = 119.303 (2026-12-28)",
+  "eur-inr = 99.8703 (2026-12-28)",
+  "dii-net = -441.85 (2026-12-28)",
+  "fii-net = 1297.94 (2026-12-28)",
+  "fpi-equity-mtd = 30615.87 (2026-12-28)"
  ],
  "skipped": [],
  "errors": [
-  "india-vix: continuity check failed (source prev 13.08, stored 13.07 on 2026-12-23)",
   "EIA Brent: HTTP 403 for https://www.eia.gov/dnav/pet/hist/rbrteD.htm"
  ]
 }
