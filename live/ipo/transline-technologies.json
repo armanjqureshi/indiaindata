@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 0.57,
+  "total": 1.13,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 3238300,
-    "bid": 1056552,
-    "times": 0.33
+    "bid": 2017008,
+    "times": 0.62
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 2428725,
-    "bid": 3839080,
-    "times": 1.58
+    "bid": 8185352,
+    "times": 3.37
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 1619150,
-    "bid": 3525536,
-    "times": 2.18
+    "bid": 7579376,
+    "times": 4.68
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 809575,
-    "bid": 313544,
-    "times": 0.39
+    "bid": 605976,
+    "times": 0.75
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 5667025,
-    "bid": 1532160,
-    "times": 0.27
+    "bid": 2562560,
+    "times": 0.45
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 11334050,
-    "bid": 6427792,
-    "times": 0.57
+    "bid": 12764920,
+    "times": 1.13
    }
   ],
-  "asOf": "28-Dec-2026 12:03:00",
+  "asOf": "28-Dec-2026 14:21:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 56,
@@ -67,7 +67,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_TRANSLINE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_TRANSLINE.zip"
  },
- "fetchedAt": "2026-12-28T06:35:41.828Z",
+ "fetchedAt": "2026-12-28T08:54:47.486Z",
  "slug": "transline-technologies",
  "symbol": "TRANSLINE",
  "board": "mainboard",

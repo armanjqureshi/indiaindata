@@ -1,9 +1,9 @@
 {
  "subscription": {
-  "total": 8.73,
+  "total": 20.78,
   "totalMethod": "NSE",
   "categories": [],
-  "asOf": "28-Dec-2026 12:00:00",
+  "asOf": "28-Dec-2026 14:21:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 1600,
@@ -29,7 +29,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_CONCEPTIA.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_CONCEPTIA.zip"
  },
- "fetchedAt": "2026-12-28T06:35:42.164Z",
+ "fetchedAt": "2026-12-28T08:54:52.935Z",
  "slug": "conceptia-technologies",
  "symbol": "CONCEPTIA",
  "board": "sme",
