@@ -1,7 +1,11 @@
 {
- "runAt": "2026-12-14T20:56:28.540Z",
- "notes": [
-  "wrote 50 cities, latest quarter 2026-09-30"
- ],
- "errors": []
+ "runAt": "2026-12-28T13:11:30.266Z",
+ "notes": [],
+ "errors": [
+  "price4q: HTTP 503",
+  "priceCq: HTTP 503",
+  "index: HTTP 503",
+  "ucPrice: HTTP 503",
+  "ucIndex: HTTP 503"
+ ]
 }
