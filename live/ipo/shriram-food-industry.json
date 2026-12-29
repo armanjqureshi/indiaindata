@@ -1,59 +1,59 @@
 {
  "subscription": {
-  "total": 5.03,
+  "total": 5.71,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 263000,
-    "bid": 4139980,
-    "times": 15.74
+    "bid": 4157660,
+    "times": 15.81
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 7627000,
-    "bid": 93934360,
-    "times": 12.32
+    "bid": 105555060,
+    "times": 13.84
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 5084667,
-    "bid": 87593220,
-    "times": 17.23
+    "bid": 97717360,
+    "times": 19.22
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 2542333,
-    "bid": 6341140,
-    "times": 2.49
+    "bid": 7837700,
+    "times": 3.08
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 18410000,
-    "bid": 34461180,
-    "times": 1.87
+    "bid": 40710540,
+    "times": 2.21
    },
    {
     "key": "employee",
     "label": "Employees",
     "offered": 100000,
-    "bid": 340340,
-    "times": 3.4
+    "bid": 380900,
+    "times": 3.81
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 26400000,
-    "bid": 132875860,
-    "times": 5.03
+    "bid": 150804160,
+    "times": 5.71
    }
   ],
-  "asOf": "29-Dec-2026 15:00:00",
+  "asOf": "29-Dec-2026 17:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 260,
@@ -78,7 +78,7 @@
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SFIL.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SFIL.zip"
  },
- "fetchedAt": "2026-12-29T09:35:37.466Z",
+ "fetchedAt": "2026-12-29T12:35:42.392Z",
  "slug": "shriram-food-industry",
  "symbol": "SFIL",
  "board": "mainboard",

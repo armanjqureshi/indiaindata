@@ -1,52 +1,52 @@
 {
  "subscription": {
-  "total": 1.09,
+  "total": 1.35,
   "totalMethod": "NSE",
   "categories": [
    {
     "key": "qib",
     "label": "QIB",
     "offered": 8317953,
-    "bid": 2373594,
-    "times": 0.29
+    "bid": 3796566,
+    "times": 0.46
    },
    {
     "key": "nii",
     "label": "NII",
     "offered": 6410400,
-    "bid": 8172078,
-    "times": 1.27
+    "bid": 11139000,
+    "times": 1.74
    },
    {
     "key": "bnii",
     "label": "NII above ₹10 lakh",
     "offered": 4273600,
-    "bid": 4403571,
-    "times": 1.03
+    "bid": 6224586,
+    "times": 1.46
    },
    {
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 2136800,
-    "bid": 3768507,
-    "times": 1.76
+    "bid": 4914414,
+    "times": 2.3
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 14957600,
-    "bid": 21736842,
-    "times": 1.45
+    "bid": 25007619,
+    "times": 1.67
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 29685953,
-    "bid": 32282514,
-    "times": 1.09
+    "bid": 39943185,
+    "times": 1.35
    }
   ],
-  "asOf": "29-Dec-2026 15:00:00",
+  "asOf": "29-Dec-2026 17:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 141,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_OSWALCABLE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_OSWALCABLE.zip"
  },
- "fetchedAt": "2026-12-29T09:35:36.974Z",
+ "fetchedAt": "2026-12-29T12:35:41.986Z",
  "slug": "oswal-cables",
  "symbol": "OSWALCABLE",
  "board": "mainboard",
