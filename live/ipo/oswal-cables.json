@@ -14,7 +14,7 @@
     "key": "nii",
     "label": "NII",
     "offered": 6410400,
-    "bid": 89821794,
+    "bid": 89823768,
     "times": 14.01
    },
    {
@@ -28,25 +28,25 @@
     "key": "snii",
     "label": "NII ₹2–10 lakh",
     "offered": 2136800,
-    "bid": 28706895,
-    "times": 13.43
+    "bid": 28708869,
+    "times": 13.44
    },
    {
     "key": "retail",
     "label": "Retail",
     "offered": 14957600,
-    "bid": 73124292,
+    "bid": 73146429,
     "times": 4.89
    },
    {
     "key": "total",
     "label": "Total",
     "offered": 29685953,
-    "bid": 174889068,
+    "bid": 174913179,
     "times": 5.89
    }
   ],
-  "asOf": "30-Dec-2026 18:03:00",
+  "asOf": "30-Dec-2026 19:00:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 141,
@@ -72,7 +72,7 @@
   "Anchor allocation": "https://nsearchives.nseindia.com/content/ipo/ANCHOR_OSWALCABLE.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_OSWALCABLE.zip"
  },
- "fetchedAt": "2026-12-30T12:35:33.989Z",
+ "fetchedAt": "2026-12-30T15:35:37.782Z",
  "slug": "oswal-cables",
  "symbol": "OSWALCABLE",
  "board": "mainboard",
