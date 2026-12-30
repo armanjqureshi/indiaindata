@@ -53,7 +53,7 @@
     "times": 12.51
    }
   ],
-  "asOf": "30-Dec-2026 17:48:00",
+  "asOf": "30-Dec-2026 18:03:00",
   "scope": "NSE and BSE combined"
  },
  "lotSize": 260,
@@ -78,7 +78,7 @@
   "Red herring prospectus": "https://nsearchives.nseindia.com/content/ipo/RHP_SFIL.zip",
   "Basis of issue price": "https://nsearchives.nseindia.com/content/ipo/RATIOS_SFIL.zip"
  },
- "fetchedAt": "2026-12-30T12:22:09.253Z",
+ "fetchedAt": "2026-12-30T12:35:34.333Z",
  "slug": "shriram-food-industry",
  "symbol": "SFIL",
  "board": "mainboard",
