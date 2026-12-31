@@ -1,7 +1,7 @@
 {
- "updatedAt": "2026-12-31T12:36:37.631Z",
+ "updatedAt": "2026-12-31T18:36:16.140Z",
  "lastPriceSession": "2026-12-31",
- "holidaysKnownFor": "2026",
+ "holidaysKnownFor": "2027",
  "coverage": "All public issues listed on NSE (mainboard and NSE Emerge SME) since 2015. Issues listed only on BSE are not included.",
  "ipos": [
   {
@@ -16,16 +16,11 @@
    "timetable": {
     "open": "2026-12-28",
     "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "refunds": "2027-01-01",
-    "demat": "2027-01-01",
-    "listing": "2027-01-04",
-    "expected": {
-     "listing": true,
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
+    "listing": null,
+    "expected": {}
    },
    "priceLow": 77,
    "priceHigh": 81,
@@ -54,16 +49,11 @@
    "timetable": {
     "open": "2026-12-28",
     "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "refunds": "2027-01-01",
-    "demat": "2027-01-01",
-    "listing": "2027-01-04",
-    "expected": {
-     "listing": true,
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
+    "listing": null,
+    "expected": {}
    },
    "priceLow": 100,
    "priceHigh": 106,
@@ -92,16 +82,11 @@
    "timetable": {
     "open": "2026-12-28",
     "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "refunds": "2027-01-01",
-    "demat": "2027-01-01",
-    "listing": "2027-01-04",
-    "expected": {
-     "listing": true,
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
+    "listing": null,
+    "expected": {}
    },
    "priceLow": 52,
    "priceHigh": 57,
@@ -130,16 +115,11 @@
    "timetable": {
     "open": "2026-12-28",
     "close": "2026-12-30",
-    "allotment": "2026-12-31",
-    "refunds": "2027-01-01",
-    "demat": "2027-01-01",
-    "listing": "2027-01-04",
-    "expected": {
-     "listing": true,
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
+    "listing": null,
+    "expected": {}
    },
    "priceLow": 252,
    "priceHigh": 265,
@@ -168,15 +148,11 @@
    "timetable": {
     "open": "2026-12-22",
     "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refunds": "2026-12-29",
-    "demat": "2026-12-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 129,
    "priceHigh": 136,
@@ -210,15 +186,11 @@
    "timetable": {
     "open": "2026-12-22",
     "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refunds": "2026-12-29",
-    "demat": "2026-12-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 93,
    "priceHigh": 98,
@@ -252,15 +224,11 @@
    "timetable": {
     "open": "2026-12-22",
     "close": "2026-12-24",
-    "allotment": "2026-12-28",
-    "refunds": "2026-12-29",
-    "demat": "2026-12-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 134,
    "priceHigh": 142,
@@ -294,15 +262,11 @@
    "timetable": {
     "open": "2026-12-21",
     "close": "2026-12-23",
-    "allotment": "2026-12-24",
-    "refunds": "2026-12-28",
-    "demat": "2026-12-28",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-29",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 102,
    "priceHigh": 108,
@@ -336,15 +300,11 @@
    "timetable": {
     "open": "2026-12-18",
     "close": "2026-12-22",
-    "allotment": "2026-12-23",
-    "refunds": "2026-12-24",
-    "demat": "2026-12-24",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-28",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 512,
    "priceHigh": 539,
@@ -378,15 +338,11 @@
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refunds": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 774,
    "priceHigh": 819,
@@ -420,15 +376,11 @@
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refunds": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 404,
    "priceHigh": 425,
@@ -462,15 +414,11 @@
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refunds": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 114,
    "priceHigh": 120,
@@ -504,15 +452,11 @@
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refunds": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 255,
    "priceHigh": 268,
@@ -546,15 +490,11 @@
    "timetable": {
     "open": "2026-12-17",
     "close": "2026-12-21",
-    "allotment": "2026-12-22",
-    "refunds": "2026-12-23",
-    "demat": "2026-12-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 145,
    "priceHigh": 153,
@@ -588,15 +528,11 @@
    "timetable": {
     "open": "2026-12-16",
     "close": "2026-12-18",
-    "allotment": "2026-12-21",
-    "refunds": "2026-12-22",
-    "demat": "2026-12-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 68,
    "priceHigh": 72,
@@ -630,15 +566,11 @@
    "timetable": {
     "open": "2026-12-16",
     "close": "2026-12-18",
-    "allotment": "2026-12-21",
-    "refunds": "2026-12-22",
-    "demat": "2026-12-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 104,
    "priceHigh": 110,
@@ -672,15 +604,11 @@
    "timetable": {
     "open": "2026-12-15",
     "close": "2026-12-17",
-    "allotment": "2026-12-18",
-    "refunds": "2026-12-21",
-    "demat": "2026-12-21",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-22",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 112,
    "priceHigh": 118,
@@ -714,15 +642,11 @@
    "timetable": {
     "open": "2026-12-15",
     "close": "2026-12-17",
-    "allotment": "2026-12-18",
-    "refunds": "2026-12-21",
-    "demat": "2026-12-21",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-22",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 184,
    "priceHigh": 194,
@@ -756,15 +680,11 @@
    "timetable": {
     "open": "2026-12-11",
     "close": "2026-12-15",
-    "allotment": "2026-12-16",
-    "refunds": "2026-12-17",
-    "demat": "2026-12-17",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-18",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 120,
    "priceHigh": 127,
@@ -798,15 +718,11 @@
    "timetable": {
     "open": "2026-12-11",
     "close": "2026-12-15",
-    "allotment": "2026-12-16",
-    "refunds": "2026-12-17",
-    "demat": "2026-12-17",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-18",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 12,
    "priceHigh": 13,
@@ -840,15 +756,11 @@
    "timetable": {
     "open": "2026-12-10",
     "close": "2026-12-14",
-    "allotment": "2026-12-15",
-    "refunds": "2026-12-16",
-    "demat": "2026-12-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 400,
    "priceHigh": 422,
@@ -882,15 +794,11 @@
    "timetable": {
     "open": "2026-12-10",
     "close": "2026-12-14",
-    "allotment": "2026-12-15",
-    "refunds": "2026-12-16",
-    "demat": "2026-12-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 170,
    "priceHigh": 179,
@@ -924,15 +832,11 @@
    "timetable": {
     "open": "2026-12-09",
     "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refunds": "2026-12-15",
-    "demat": "2026-12-15",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 101,
    "priceHigh": 106,
@@ -966,15 +870,11 @@
    "timetable": {
     "open": "2026-12-09",
     "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refunds": "2026-12-15",
-    "demat": "2026-12-15",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 123,
    "priceHigh": 130,
@@ -1008,15 +908,11 @@
    "timetable": {
     "open": "2026-12-09",
     "close": "2026-12-11",
-    "allotment": "2026-12-14",
-    "refunds": "2026-12-15",
-    "demat": "2026-12-15",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 333,
    "priceHigh": 351,
@@ -1050,15 +946,11 @@
    "timetable": {
     "open": "2026-12-08",
     "close": "2026-12-10",
-    "allotment": "2026-12-11",
-    "refunds": "2026-12-14",
-    "demat": "2026-12-14",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-15",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 225,
    "priceHigh": 240,
@@ -1092,15 +984,11 @@
    "timetable": {
     "open": "2026-12-08",
     "close": "2026-12-10",
-    "allotment": "2026-12-11",
-    "refunds": "2026-12-14",
-    "demat": "2026-12-14",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-15",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 211,
    "priceHigh": 222,
@@ -1134,15 +1022,11 @@
    "timetable": {
     "open": "2026-12-07",
     "close": "2026-12-09",
-    "allotment": "2026-12-10",
-    "refunds": "2026-12-11",
-    "demat": "2026-12-11",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-14",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 142,
    "priceHigh": 152,
@@ -1176,15 +1060,11 @@
    "timetable": {
     "open": "2026-12-07",
     "close": "2026-12-09",
-    "allotment": "2026-12-10",
-    "refunds": "2026-12-11",
-    "demat": "2026-12-11",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-14",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 66,
    "priceHigh": 70,
@@ -1218,15 +1098,11 @@
    "timetable": {
     "open": "2026-12-07",
     "close": "2026-12-09",
-    "allotment": "2026-12-10",
-    "refunds": "2026-12-11",
-    "demat": "2026-12-11",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-14",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 81,
    "priceHigh": 81,
@@ -1260,15 +1136,11 @@
    "timetable": {
     "open": "2026-12-04",
     "close": "2026-12-08",
-    "allotment": "2026-12-09",
-    "refunds": "2026-12-10",
-    "demat": "2026-12-10",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-11",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 450,
    "priceHigh": 473,
@@ -1302,15 +1174,11 @@
    "timetable": {
     "open": "2026-12-04",
     "close": "2026-12-08",
-    "allotment": "2026-12-09",
-    "refunds": "2026-12-10",
-    "demat": "2026-12-10",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-11",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 114,
    "priceHigh": 114,
@@ -1344,15 +1212,11 @@
    "timetable": {
     "open": "2026-12-04",
     "close": "2026-12-08",
-    "allotment": "2026-12-09",
-    "refunds": "2026-12-10",
-    "demat": "2026-12-10",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-11",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 611,
    "priceHigh": 642,
@@ -1386,15 +1250,11 @@
    "timetable": {
     "open": "2026-12-04",
     "close": "2026-12-08",
-    "allotment": "2026-12-09",
-    "refunds": "2026-12-10",
-    "demat": "2026-12-10",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-11",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 166,
    "priceHigh": 175,
@@ -1428,15 +1288,11 @@
    "timetable": {
     "open": "2026-12-03",
     "close": "2026-12-07",
-    "allotment": "2026-12-08",
-    "refunds": "2026-12-09",
-    "demat": "2026-12-09",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-10",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 625,
    "priceHigh": 657,
@@ -1470,15 +1326,11 @@
    "timetable": {
     "open": "2026-12-02",
     "close": "2026-12-04",
-    "allotment": "2026-12-07",
-    "refunds": "2026-12-08",
-    "demat": "2026-12-08",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-09",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 60,
    "priceHigh": 65,
@@ -1512,15 +1364,11 @@
    "timetable": {
     "open": "2026-12-02",
     "close": "2026-12-04",
-    "allotment": "2026-12-07",
-    "refunds": "2026-12-08",
-    "demat": "2026-12-08",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-09",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 105,
    "priceHigh": 111,
@@ -1554,15 +1402,11 @@
    "timetable": {
     "open": "2026-12-01",
     "close": "2026-12-03",
-    "allotment": "2026-12-04",
-    "refunds": "2026-12-07",
-    "demat": "2026-12-07",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-08",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 175,
    "priceHigh": 180,
@@ -1596,15 +1440,11 @@
    "timetable": {
     "open": "2026-12-01",
     "close": "2026-12-03",
-    "allotment": "2026-12-04",
-    "refunds": "2026-12-07",
-    "demat": "2026-12-07",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-08",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 163,
    "priceHigh": 172,
@@ -1638,15 +1478,11 @@
    "timetable": {
     "open": "2026-11-27",
     "close": "2026-12-01",
-    "allotment": "2026-12-02",
-    "refunds": "2026-12-03",
-    "demat": "2026-12-03",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-04",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 99,
    "priceHigh": 99,
@@ -1680,15 +1516,11 @@
    "timetable": {
     "open": "2026-11-26",
     "close": "2026-11-30",
-    "allotment": "2026-12-01",
-    "refunds": "2026-12-02",
-    "demat": "2026-12-02",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-03",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 181,
    "priceHigh": 191,
@@ -1722,15 +1554,11 @@
    "timetable": {
     "open": "2026-11-25",
     "close": "2026-11-27",
-    "allotment": "2026-11-30",
-    "refunds": "2026-12-01",
-    "demat": "2026-12-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-12-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 130,
    "priceHigh": 142,
@@ -1764,15 +1592,11 @@
    "timetable": {
     "open": "2026-11-19",
     "close": "2026-11-23",
-    "allotment": "2026-11-25",
-    "refunds": "2026-11-26",
-    "demat": "2026-11-26",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-27",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 129,
    "priceHigh": 136,
@@ -1806,15 +1630,11 @@
    "timetable": {
     "open": "2026-11-19",
     "close": "2026-11-23",
-    "allotment": "2026-11-25",
-    "refunds": "2026-11-26",
-    "demat": "2026-11-26",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-27",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 232,
    "priceHigh": 245,
@@ -1848,15 +1668,11 @@
    "timetable": {
     "open": "2026-11-18",
     "close": "2026-11-20",
-    "allotment": "2026-11-23",
-    "refunds": "2026-11-25",
-    "demat": "2026-11-25",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-26",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 259,
    "priceHigh": 272,
@@ -1890,15 +1706,11 @@
    "timetable": {
     "open": "2026-11-02",
     "close": "2026-11-04",
-    "allotment": "2026-11-05",
-    "refunds": "2026-11-06",
-    "demat": "2026-11-06",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-09",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 88,
    "priceHigh": 94,
@@ -1932,15 +1744,11 @@
    "timetable": {
     "open": "2026-10-30",
     "close": "2026-11-03",
-    "allotment": "2026-11-04",
-    "refunds": "2026-11-05",
-    "demat": "2026-11-05",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-06",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 114,
    "priceHigh": 120,
@@ -1974,15 +1782,11 @@
    "timetable": {
     "open": "2026-10-30",
     "close": "2026-11-03",
-    "allotment": "2026-11-04",
-    "refunds": "2026-11-05",
-    "demat": "2026-11-05",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-06",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 150,
    "priceHigh": 158,
@@ -2016,15 +1820,11 @@
    "timetable": {
     "open": "2026-10-29",
     "close": "2026-11-02",
-    "allotment": "2026-11-03",
-    "refunds": "2026-11-04",
-    "demat": "2026-11-04",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 78,
    "priceHigh": 82,
@@ -2058,15 +1858,11 @@
    "timetable": {
     "open": "2026-10-28",
     "close": "2026-10-30",
-    "allotment": "2026-11-02",
-    "refunds": "2026-11-03",
-    "demat": "2026-11-03",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-04",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 153,
    "priceHigh": 162,
@@ -2100,15 +1896,11 @@
    "timetable": {
     "open": "2026-10-27",
     "close": "2026-10-29",
-    "allotment": "2026-10-30",
-    "refunds": "2026-11-02",
-    "demat": "2026-11-02",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-03",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 142,
    "priceHigh": 150,
@@ -2142,15 +1934,11 @@
    "timetable": {
     "open": "2026-10-27",
     "close": "2026-10-29",
-    "allotment": "2026-10-30",
-    "refunds": "2026-11-02",
-    "demat": "2026-11-02",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-03",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 313,
    "priceHigh": 330,
@@ -2184,15 +1972,11 @@
    "timetable": {
     "open": "2026-10-26",
     "close": "2026-10-28",
-    "allotment": "2026-10-29",
-    "refunds": "2026-10-30",
-    "demat": "2026-10-30",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-11-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 1585,
    "priceHigh": 1665,
@@ -2226,15 +2010,11 @@
    "timetable": {
     "open": "2026-10-21",
     "close": "2026-10-23",
-    "allotment": "2026-10-26",
-    "refunds": "2026-10-27",
-    "demat": "2026-10-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-28",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 1065,
    "priceHigh": 1119,
@@ -2268,15 +2048,11 @@
    "timetable": {
     "open": "2026-10-21",
     "close": "2026-10-23",
-    "allotment": "2026-10-26",
-    "refunds": "2026-10-27",
-    "demat": "2026-10-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-28",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 660,
    "priceHigh": 693,
@@ -2310,15 +2086,11 @@
    "timetable": {
     "open": "2026-10-15",
     "close": "2026-10-19",
-    "allotment": "2026-10-21",
-    "refunds": "2026-10-22",
-    "demat": "2026-10-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 558,
    "priceHigh": 586,
@@ -2352,15 +2124,11 @@
    "timetable": {
     "open": "2026-10-15",
     "close": "2026-10-19",
-    "allotment": "2026-10-21",
-    "refunds": "2026-10-22",
-    "demat": "2026-10-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 327,
    "priceHigh": 344,
@@ -2394,15 +2162,11 @@
    "timetable": {
     "open": "2026-10-15",
     "close": "2026-10-19",
-    "allotment": "2026-10-21",
-    "refunds": "2026-10-22",
-    "demat": "2026-10-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 665,
    "priceHigh": 700,
@@ -2436,15 +2200,11 @@
    "timetable": {
     "open": "2026-10-15",
     "close": "2026-10-19",
-    "allotment": "2026-10-21",
-    "refunds": "2026-10-22",
-    "demat": "2026-10-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 143,
    "priceHigh": 151,
@@ -2478,15 +2238,11 @@
    "timetable": {
     "open": "2026-10-14",
     "close": "2026-10-16",
-    "allotment": "2026-10-19",
-    "refunds": "2026-10-21",
-    "demat": "2026-10-21",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-22",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 275,
    "priceHigh": 289,
@@ -2520,15 +2276,11 @@
    "timetable": {
     "open": "2026-10-14",
     "close": "2026-10-16",
-    "allotment": "2026-10-19",
-    "refunds": "2026-10-21",
-    "demat": "2026-10-21",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-22",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 105,
    "priceHigh": 112,
@@ -2562,15 +2314,11 @@
    "timetable": {
     "open": "2026-10-13",
     "close": "2026-10-15",
-    "allotment": "2026-10-16",
-    "refunds": "2026-10-19",
-    "demat": "2026-10-19",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-21",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 258,
    "priceHigh": 271,
@@ -2604,15 +2352,11 @@
    "timetable": {
     "open": "2026-10-13",
     "close": "2026-10-15",
-    "allotment": "2026-10-16",
-    "refunds": "2026-10-19",
-    "demat": "2026-10-19",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-21",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 51,
    "priceHigh": 54,
@@ -2646,15 +2390,11 @@
    "timetable": {
     "open": "2026-10-05",
     "close": "2026-10-07",
-    "allotment": "2026-10-08",
-    "refunds": "2026-10-09",
-    "demat": "2026-10-09",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-12",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 77,
    "priceHigh": 82,
@@ -2688,15 +2428,11 @@
    "timetable": {
     "open": "2026-09-30",
     "close": "2026-10-05",
-    "allotment": "2026-10-06",
-    "refunds": "2026-10-07",
-    "demat": "2026-10-07",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-08",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 112,
    "priceHigh": 118,
@@ -2730,15 +2466,11 @@
    "timetable": {
     "open": "2026-09-30",
     "close": "2026-10-05",
-    "allotment": "2026-10-06",
-    "refunds": "2026-10-07",
-    "demat": "2026-10-07",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-08",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 70,
    "priceHigh": 75,
@@ -2772,15 +2504,11 @@
    "timetable": {
     "open": "2026-09-30",
     "close": "2026-10-05",
-    "allotment": "2026-10-06",
-    "refunds": "2026-10-07",
-    "demat": "2026-10-07",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-08",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 208,
    "priceHigh": 220,
@@ -2814,15 +2542,11 @@
    "timetable": {
     "open": "2026-09-29",
     "close": "2026-10-01",
-    "allotment": "2026-10-05",
-    "refunds": "2026-10-06",
-    "demat": "2026-10-06",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-07",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 69,
    "priceHigh": 72,
@@ -2856,15 +2580,11 @@
    "timetable": {
     "open": "2026-09-28",
     "close": "2026-09-30",
-    "allotment": "2026-10-01",
-    "refunds": "2026-10-05",
-    "demat": "2026-10-05",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-06",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 159,
    "priceHigh": 167,
@@ -2898,15 +2618,11 @@
    "timetable": {
     "open": "2026-09-28",
     "close": "2026-09-30",
-    "allotment": "2026-10-01",
-    "refunds": "2026-10-05",
-    "demat": "2026-10-05",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-06",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 123,
    "priceHigh": 130,
@@ -2940,15 +2656,11 @@
    "timetable": {
     "open": "2026-09-25",
     "close": "2026-09-29",
-    "allotment": "2026-09-30",
-    "refunds": "2026-10-01",
-    "demat": "2026-10-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 30,
    "priceHigh": 32,
@@ -2982,15 +2694,11 @@
    "timetable": {
     "open": "2026-09-25",
     "close": "2026-09-29",
-    "allotment": "2026-09-30",
-    "refunds": "2026-10-01",
-    "demat": "2026-10-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 104,
    "priceHigh": 110,
@@ -3024,15 +2732,11 @@
    "timetable": {
     "open": "2026-09-25",
     "close": "2026-09-29",
-    "allotment": "2026-09-30",
-    "refunds": "2026-10-01",
-    "demat": "2026-10-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 132,
    "priceHigh": 139,
@@ -3066,15 +2770,11 @@
    "timetable": {
     "open": "2026-09-25",
     "close": "2026-09-29",
-    "allotment": "2026-09-30",
-    "refunds": "2026-10-01",
-    "demat": "2026-10-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 98,
    "priceHigh": 103,
@@ -3108,15 +2808,11 @@
    "timetable": {
     "open": "2026-09-25",
     "close": "2026-09-29",
-    "allotment": "2026-09-30",
-    "refunds": "2026-10-01",
-    "demat": "2026-10-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 258,
    "priceHigh": 272,
@@ -3150,15 +2846,11 @@
    "timetable": {
     "open": "2026-09-25",
     "close": "2026-09-29",
-    "allotment": "2026-09-30",
-    "refunds": "2026-10-01",
-    "demat": "2026-10-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 290,
    "priceHigh": 302,
@@ -3192,15 +2884,11 @@
    "timetable": {
     "open": "2026-09-24",
     "close": "2026-09-28",
-    "allotment": "2026-09-29",
-    "refunds": "2026-09-30",
-    "demat": "2026-09-30",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 385,
    "priceHigh": 405,
@@ -3234,15 +2922,11 @@
    "timetable": {
     "open": "2026-09-24",
     "close": "2026-10-01",
-    "allotment": "2026-10-05",
-    "refunds": "2026-10-06",
-    "demat": "2026-10-06",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-07",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 84,
    "priceHigh": 89,
@@ -3276,15 +2960,11 @@
    "timetable": {
     "open": "2026-09-24",
     "close": "2026-09-28",
-    "allotment": "2026-09-29",
-    "refunds": "2026-09-30",
-    "demat": "2026-09-30",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-10-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 32,
    "priceHigh": 34,
@@ -3318,15 +2998,11 @@
    "timetable": {
     "open": "2026-09-23",
     "close": "2026-09-25",
-    "allotment": "2026-09-28",
-    "refunds": "2026-09-29",
-    "demat": "2026-09-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 126,
    "priceHigh": 134,
@@ -3360,15 +3036,11 @@
    "timetable": {
     "open": "2026-09-23",
     "close": "2026-09-25",
-    "allotment": "2026-09-28",
-    "refunds": "2026-09-29",
-    "demat": "2026-09-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 350,
    "priceHigh": 375,
@@ -3402,15 +3074,11 @@
    "timetable": {
     "open": "2026-09-23",
     "close": "2026-09-25",
-    "allotment": "2026-09-28",
-    "refunds": "2026-09-29",
-    "demat": "2026-09-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 74,
    "priceHigh": 78,
@@ -3444,15 +3112,11 @@
    "timetable": {
     "open": "2026-09-23",
     "close": "2026-09-25",
-    "allotment": "2026-09-28",
-    "refunds": "2026-09-29",
-    "demat": "2026-09-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 343,
    "priceHigh": 362,
@@ -3486,15 +3150,11 @@
    "timetable": {
     "open": "2026-09-23",
     "close": "2026-09-25",
-    "allotment": "2026-09-28",
-    "refunds": "2026-09-29",
-    "demat": "2026-09-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 109,
    "priceHigh": 115,
@@ -3528,15 +3188,11 @@
    "timetable": {
     "open": "2026-09-23",
     "close": "2026-09-25",
-    "allotment": "2026-09-28",
-    "refunds": "2026-09-29",
-    "demat": "2026-09-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 175,
    "priceHigh": 185,
@@ -3570,15 +3226,11 @@
    "timetable": {
     "open": "2026-09-22",
     "close": "2026-09-24",
-    "allotment": "2026-09-25",
-    "refunds": "2026-09-28",
-    "demat": "2026-09-28",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-29",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 140,
    "priceHigh": 148,
@@ -3612,15 +3264,11 @@
    "timetable": {
     "open": "2026-09-18",
     "close": "2026-09-22",
-    "allotment": "2026-09-23",
-    "refunds": "2026-09-24",
-    "demat": "2026-09-24",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-25",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 51,
    "priceHigh": 54,
@@ -3654,15 +3302,11 @@
    "timetable": {
     "open": "2026-09-17",
     "close": "2026-09-21",
-    "allotment": "2026-09-22",
-    "refunds": "2026-09-23",
-    "demat": "2026-09-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 96,
    "priceHigh": 101,
@@ -3696,16 +3340,11 @@
    "timetable": {
     "open": "2026-09-17",
     "close": "2026-09-21",
-    "allotment": "2026-09-22",
-    "refunds": "2026-09-23",
-    "demat": "2026-09-23",
-    "listing": "2026-09-24",
-    "expected": {
-     "listing": true,
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
+    "listing": null,
+    "expected": {}
    },
    "priceLow": 1700,
    "priceHigh": 1785,
@@ -3734,15 +3373,11 @@
    "timetable": {
     "open": "2026-09-17",
     "close": "2026-09-21",
-    "allotment": "2026-09-22",
-    "refunds": "2026-09-23",
-    "demat": "2026-09-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 94,
    "priceHigh": 99,
@@ -3776,15 +3411,11 @@
    "timetable": {
     "open": "2026-09-17",
     "close": "2026-09-21",
-    "allotment": "2026-09-22",
-    "refunds": "2026-09-23",
-    "demat": "2026-09-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 112,
    "priceHigh": 118,
@@ -3818,15 +3449,11 @@
    "timetable": {
     "open": "2026-09-16",
     "close": "2026-09-18",
-    "allotment": "2026-09-21",
-    "refunds": "2026-09-22",
-    "demat": "2026-09-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 79,
    "priceHigh": 84,
@@ -3860,15 +3487,11 @@
    "timetable": {
     "open": "2026-09-16",
     "close": "2026-09-18",
-    "allotment": "2026-09-21",
-    "refunds": "2026-09-22",
-    "demat": "2026-09-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 88,
    "priceHigh": 93,
@@ -3902,15 +3525,11 @@
    "timetable": {
     "open": "2026-09-16",
     "close": "2026-09-18",
-    "allotment": "2026-09-21",
-    "refunds": "2026-09-22",
-    "demat": "2026-09-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 403,
    "priceHigh": 424,
@@ -3944,15 +3563,11 @@
    "timetable": {
     "open": "2026-09-11",
     "close": "2026-09-16",
-    "allotment": "2026-09-17",
-    "refunds": "2026-09-18",
-    "demat": "2026-09-18",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-21",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 40,
    "priceHigh": 43,
@@ -3986,15 +3601,11 @@
    "timetable": {
     "open": "2026-09-10",
     "close": "2026-09-15",
-    "allotment": "2026-09-16",
-    "refunds": "2026-09-17",
-    "demat": "2026-09-17",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-18",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 130,
    "priceHigh": 140,
@@ -4028,15 +3639,11 @@
    "timetable": {
     "open": "2026-09-09",
     "close": "2026-09-11",
-    "allotment": "2026-09-15",
-    "refunds": "2026-09-16",
-    "demat": "2026-09-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 132,
    "priceHigh": 139,
@@ -4070,15 +3677,11 @@
    "timetable": {
     "open": "2026-09-09",
     "close": "2026-09-11",
-    "allotment": "2026-09-15",
-    "refunds": "2026-09-16",
-    "demat": "2026-09-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 241,
    "priceHigh": 254,
@@ -4112,15 +3715,11 @@
    "timetable": {
     "open": "2026-09-09",
     "close": "2026-09-11",
-    "allotment": "2026-09-15",
-    "refunds": "2026-09-16",
-    "demat": "2026-09-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 139,
    "priceHigh": 146,
@@ -4154,15 +3753,11 @@
    "timetable": {
     "open": "2026-09-09",
     "close": "2026-09-11",
-    "allotment": "2026-09-15",
-    "refunds": "2026-09-16",
-    "demat": "2026-09-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 322,
    "priceHigh": 339,
@@ -4196,15 +3791,11 @@
    "timetable": {
     "open": "2026-09-09",
     "close": "2026-09-11",
-    "allotment": "2026-09-15",
-    "refunds": "2026-09-16",
-    "demat": "2026-09-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 384,
    "priceHigh": 404,
@@ -4238,15 +3829,11 @@
    "timetable": {
     "open": "2026-09-09",
     "close": "2026-09-11",
-    "allotment": "2026-09-15",
-    "refunds": "2026-09-16",
-    "demat": "2026-09-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 77,
    "priceHigh": 81,
@@ -4280,15 +3867,11 @@
    "timetable": {
     "open": "2026-09-09",
     "close": "2026-09-11",
-    "allotment": "2026-09-15",
-    "refunds": "2026-09-16",
-    "demat": "2026-09-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 94,
    "priceHigh": 94,
@@ -4322,15 +3905,11 @@
    "timetable": {
     "open": "2026-09-08",
     "close": "2026-09-10",
-    "allotment": "2026-09-11",
-    "refunds": "2026-09-15",
-    "demat": "2026-09-15",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 172,
    "priceHigh": 182,
@@ -4364,15 +3943,11 @@
    "timetable": {
     "open": "2026-09-08",
     "close": "2026-09-10",
-    "allotment": "2026-09-11",
-    "refunds": "2026-09-15",
-    "demat": "2026-09-15",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 601,
    "priceHigh": 632,
@@ -4406,15 +3981,11 @@
    "timetable": {
     "open": "2026-09-08",
     "close": "2026-09-10",
-    "allotment": "2026-09-11",
-    "refunds": "2026-09-15",
-    "demat": "2026-09-15",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 643,
    "priceHigh": 676,
@@ -4448,15 +4019,11 @@
    "timetable": {
     "open": "2026-09-07",
     "close": "2026-09-09",
-    "allotment": "2026-09-10",
-    "refunds": "2026-09-11",
-    "demat": "2026-09-11",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-15",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 118,
    "priceHigh": 124,
@@ -4490,15 +4057,11 @@
    "timetable": {
     "open": "2026-09-04",
     "close": "2026-09-08",
-    "allotment": "2026-09-09",
-    "refunds": "2026-09-10",
-    "demat": "2026-09-10",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-11",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 120,
    "priceHigh": 127,
@@ -4532,15 +4095,11 @@
    "timetable": {
     "open": "2026-09-01",
     "close": "2026-09-03",
-    "allotment": "2026-09-04",
-    "refunds": "2026-09-07",
-    "demat": "2026-09-07",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-08",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 168,
    "priceHigh": 177,
@@ -4574,16 +4133,11 @@
    "timetable": {
     "open": "2026-09-01",
     "close": "2026-09-03",
-    "allotment": "2026-09-04",
-    "refunds": "2026-09-07",
-    "demat": "2026-09-07",
-    "listing": "2026-09-08",
-    "expected": {
-     "listing": true,
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
+    "listing": null,
+    "expected": {}
    },
    "priceLow": 227,
    "priceHigh": 239,
@@ -4612,15 +4166,11 @@
    "timetable": {
     "open": "2026-08-31",
     "close": "2026-09-02",
-    "allotment": "2026-09-03",
-    "refunds": "2026-09-04",
-    "demat": "2026-09-04",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-07",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 87,
    "priceHigh": 92,
@@ -4654,15 +4204,11 @@
    "timetable": {
     "open": "2026-08-31",
     "close": "2026-09-02",
-    "allotment": "2026-09-03",
-    "refunds": "2026-09-04",
-    "demat": "2026-09-04",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-07",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 546,
    "priceHigh": 575,
@@ -4696,15 +4242,11 @@
    "timetable": {
     "open": "2026-08-31",
     "close": "2026-09-02",
-    "allotment": "2026-09-03",
-    "refunds": "2026-09-04",
-    "demat": "2026-09-04",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-07",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 79,
    "priceHigh": 83,
@@ -4738,15 +4280,11 @@
    "timetable": {
     "open": "2026-08-28",
     "close": "2026-09-01",
-    "allotment": "2026-09-02",
-    "refunds": "2026-09-03",
-    "demat": "2026-09-03",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-04",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 408,
    "priceHigh": 429,
@@ -4780,15 +4318,11 @@
    "timetable": {
     "open": "2026-08-28",
     "close": "2026-09-01",
-    "allotment": "2026-09-02",
-    "refunds": "2026-09-03",
-    "demat": "2026-09-03",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-04",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 190,
    "priceHigh": 200,
@@ -4822,15 +4356,11 @@
    "timetable": {
     "open": "2026-08-27",
     "close": "2026-08-31",
-    "allotment": "2026-09-01",
-    "refunds": "2026-09-02",
-    "demat": "2026-09-02",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-03",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 78,
    "priceHigh": 82,
@@ -4864,15 +4394,11 @@
    "timetable": {
     "open": "2026-08-25",
     "close": "2026-08-28",
-    "allotment": "2026-08-31",
-    "refunds": "2026-09-01",
-    "demat": "2026-09-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 94,
    "priceHigh": 99,
@@ -4906,15 +4432,11 @@
    "timetable": {
     "open": "2026-08-25",
     "close": "2026-08-28",
-    "allotment": "2026-08-31",
-    "refunds": "2026-09-01",
-    "demat": "2026-09-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 95,
    "priceHigh": 101,
@@ -4948,15 +4470,11 @@
    "timetable": {
     "open": "2026-08-24",
     "close": "2026-08-27",
-    "allotment": "2026-08-28",
-    "refunds": "2026-08-31",
-    "demat": "2026-08-31",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 96,
    "priceHigh": 102,
@@ -4990,15 +4508,11 @@
    "timetable": {
     "open": "2026-08-24",
     "close": "2026-08-27",
-    "allotment": "2026-08-28",
-    "refunds": "2026-08-31",
-    "demat": "2026-08-31",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 50,
    "priceHigh": 53,
@@ -5032,15 +4546,11 @@
    "timetable": {
     "open": "2026-08-24",
     "close": "2026-08-27",
-    "allotment": "2026-08-28",
-    "refunds": "2026-08-31",
-    "demat": "2026-08-31",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 95,
    "priceHigh": 100,
@@ -5074,15 +4584,11 @@
    "timetable": {
     "open": "2026-08-24",
     "close": "2026-08-27",
-    "allotment": "2026-08-28",
-    "refunds": "2026-08-31",
-    "demat": "2026-08-31",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 131,
    "priceHigh": 138,
@@ -5116,15 +4622,11 @@
    "timetable": {
     "open": "2026-08-24",
     "close": "2026-08-27",
-    "allotment": "2026-08-28",
-    "refunds": "2026-08-31",
-    "demat": "2026-08-31",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-09-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 938,
    "priceHigh": 988,
@@ -5158,15 +4660,11 @@
    "timetable": {
     "open": "2026-08-21",
     "close": "2026-08-25",
-    "allotment": "2026-08-26",
-    "refunds": "2026-08-27",
-    "demat": "2026-08-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-31",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 750,
    "priceHigh": 788,
@@ -5200,15 +4698,11 @@
    "timetable": {
     "open": "2026-08-20",
     "close": "2026-08-24",
-    "allotment": "2026-08-25",
-    "refunds": "2026-08-26",
-    "demat": "2026-08-26",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-28",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 285,
    "priceHigh": 300,
@@ -5242,15 +4736,11 @@
    "timetable": {
     "open": "2026-08-19",
     "close": "2026-08-21",
-    "allotment": "2026-08-24",
-    "refunds": "2026-08-25",
-    "demat": "2026-08-25",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-26",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 152,
    "priceHigh": 160,
@@ -5284,15 +4774,11 @@
    "timetable": {
     "open": "2026-08-18",
     "close": "2026-08-20",
-    "allotment": "2026-08-21",
-    "refunds": "2026-08-24",
-    "demat": "2026-08-24",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-25",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 88,
    "priceHigh": 93,
@@ -5326,15 +4812,11 @@
    "timetable": {
     "open": "2026-08-18",
     "close": "2026-08-20",
-    "allotment": "2026-08-21",
-    "refunds": "2026-08-24",
-    "demat": "2026-08-24",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-25",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 342,
    "priceHigh": 360,
@@ -5368,15 +4850,11 @@
    "timetable": {
     "open": "2026-08-17",
     "close": "2026-08-19",
-    "allotment": "2026-08-20",
-    "refunds": "2026-08-21",
-    "demat": "2026-08-21",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 57,
    "priceHigh": 60,
@@ -5410,15 +4888,11 @@
    "timetable": {
     "open": "2026-08-17",
     "close": "2026-08-19",
-    "allotment": "2026-08-20",
-    "refunds": "2026-08-21",
-    "demat": "2026-08-21",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 190,
    "priceHigh": 201,
@@ -5452,15 +4926,11 @@
    "timetable": {
     "open": "2026-08-14",
     "close": "2026-08-18",
-    "allotment": "2026-08-19",
-    "refunds": "2026-08-20",
-    "demat": "2026-08-20",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-21",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 73,
    "priceHigh": 77,
@@ -5494,15 +4964,11 @@
    "timetable": {
     "open": "2026-08-13",
     "close": "2026-08-17",
-    "allotment": "2026-08-18",
-    "refunds": "2026-08-19",
-    "demat": "2026-08-19",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-20",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 179,
    "priceHigh": 189,
@@ -5536,15 +5002,11 @@
    "timetable": {
     "open": "2026-08-12",
     "close": "2026-08-14",
-    "allotment": "2026-08-17",
-    "refunds": "2026-08-18",
-    "demat": "2026-08-18",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-19",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 271,
    "priceHigh": 285,
@@ -5578,15 +5040,11 @@
    "timetable": {
     "open": "2026-08-12",
     "close": "2026-08-14",
-    "allotment": "2026-08-17",
-    "refunds": "2026-08-18",
-    "demat": "2026-08-18",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-19",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 110,
    "priceHigh": 118,
@@ -5620,15 +5078,11 @@
    "timetable": {
     "open": "2026-08-12",
     "close": "2026-08-14",
-    "allotment": "2026-08-17",
-    "refunds": "2026-08-18",
-    "demat": "2026-08-18",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-19",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 92,
    "priceHigh": 97,
@@ -5662,15 +5116,11 @@
    "timetable": {
     "open": "2026-08-11",
     "close": "2026-08-19",
-    "allotment": "2026-08-20",
-    "refunds": "2026-08-21",
-    "demat": "2026-08-21",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 142,
    "priceHigh": 151,
@@ -5704,15 +5154,11 @@
    "timetable": {
     "open": "2026-08-11",
     "close": "2026-08-13",
-    "allotment": "2026-08-14",
-    "refunds": "2026-08-17",
-    "demat": "2026-08-17",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-18",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 133,
    "priceHigh": 140,
@@ -5746,15 +5192,11 @@
    "timetable": {
     "open": "2026-08-10",
     "close": "2026-08-12",
-    "allotment": "2026-08-13",
-    "refunds": "2026-08-14",
-    "demat": "2026-08-14",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 829,
    "priceHigh": 871,
@@ -5788,15 +5230,11 @@
    "timetable": {
     "open": "2026-08-10",
     "close": "2026-08-12",
-    "allotment": "2026-08-13",
-    "refunds": "2026-08-14",
-    "demat": "2026-08-14",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 768,
    "priceHigh": 807,
@@ -5830,15 +5268,11 @@
    "timetable": {
     "open": "2026-08-07",
     "close": "2026-08-11",
-    "allotment": "2026-08-12",
-    "refunds": "2026-08-13",
-    "demat": "2026-08-13",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-14",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 151,
    "priceHigh": 159,
@@ -5867,15 +5301,11 @@
    "timetable": {
     "open": "2026-08-07",
     "close": "2026-08-11",
-    "allotment": "2026-08-12",
-    "refunds": "2026-08-13",
-    "demat": "2026-08-13",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-14",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 166,
    "priceHigh": 175,
@@ -5909,15 +5339,11 @@
    "timetable": {
     "open": "2026-08-07",
     "close": "2026-08-11",
-    "allotment": "2026-08-12",
-    "refunds": "2026-08-13",
-    "demat": "2026-08-13",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-14",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 200,
    "priceHigh": 212,
@@ -5951,15 +5377,11 @@
    "timetable": {
     "open": "2026-08-05",
     "close": "2026-08-07",
-    "allotment": "2026-08-10",
-    "refunds": "2026-08-11",
-    "demat": "2026-08-11",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-12",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 50,
    "priceHigh": 53,
@@ -5993,15 +5415,11 @@
    "timetable": {
     "open": "2026-08-03",
     "close": "2026-08-05",
-    "allotment": "2026-08-06",
-    "refunds": "2026-08-07",
-    "demat": "2026-08-07",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-10",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 257,
    "priceHigh": 270,
@@ -6035,15 +5453,11 @@
    "timetable": {
     "open": "2026-07-30",
     "close": "2026-08-03",
-    "allotment": "2026-08-04",
-    "refunds": "2026-08-05",
-    "demat": "2026-08-05",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-06",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 214,
    "priceHigh": 225,
@@ -6077,15 +5491,11 @@
    "timetable": {
     "open": "2026-07-30",
     "close": "2026-08-03",
-    "allotment": "2026-08-04",
-    "refunds": "2026-08-05",
-    "demat": "2026-08-05",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-06",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 400,
    "priceHigh": 425,
@@ -6119,15 +5529,11 @@
    "timetable": {
     "open": "2026-07-29",
     "close": "2026-07-31",
-    "allotment": "2026-08-03",
-    "refunds": "2026-08-04",
-    "demat": "2026-08-04",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 560,
    "priceHigh": 590,
@@ -6161,15 +5567,11 @@
    "timetable": {
     "open": "2026-07-27",
     "close": "2026-07-29",
-    "allotment": "2026-07-30",
-    "refunds": "2026-07-31",
-    "demat": "2026-07-31",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-08-03",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 65,
    "priceHigh": 69,
@@ -6203,15 +5605,11 @@
    "timetable": {
     "open": "2026-07-23",
     "close": "2026-07-27",
-    "allotment": "2026-07-28",
-    "refunds": "2026-07-29",
-    "demat": "2026-07-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 461,
    "priceHigh": 485,
@@ -6245,15 +5643,11 @@
    "timetable": {
     "open": "2026-07-23",
     "close": "2026-07-27",
-    "allotment": "2026-07-28",
-    "refunds": "2026-07-29",
-    "demat": "2026-07-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 404,
    "priceHigh": 425,
@@ -6287,15 +5681,11 @@
    "timetable": {
     "open": "2026-07-23",
     "close": "2026-07-27",
-    "allotment": "2026-07-28",
-    "refunds": "2026-07-29",
-    "demat": "2026-07-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 120,
    "priceHigh": 127,
@@ -6329,15 +5719,11 @@
    "timetable": {
     "open": "2026-07-21",
     "close": "2026-07-23",
-    "allotment": "2026-07-24",
-    "refunds": "2026-07-27",
-    "demat": "2026-07-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-28",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 72,
    "priceHigh": 77,
@@ -6371,15 +5757,11 @@
    "timetable": {
     "open": "2026-07-17",
     "close": "2026-07-21",
-    "allotment": "2026-07-22",
-    "refunds": "2026-07-23",
-    "demat": "2026-07-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 402,
    "priceHigh": 424,
@@ -6413,15 +5795,11 @@
    "timetable": {
     "open": "2026-07-14",
     "close": "2026-07-16",
-    "allotment": "2026-07-17",
-    "refunds": "2026-07-20",
-    "demat": "2026-07-20",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-21",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 100,
    "priceHigh": 105,
@@ -6455,15 +5833,11 @@
    "timetable": {
     "open": "2026-07-14",
     "close": "2026-07-16",
-    "allotment": "2026-07-17",
-    "refunds": "2026-07-20",
-    "demat": "2026-07-20",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-21",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 545,
    "priceHigh": 574,
@@ -6497,15 +5871,11 @@
    "timetable": {
     "open": "2026-07-09",
     "close": "2026-07-13",
-    "allotment": "2026-07-14",
-    "refunds": "2026-07-15",
-    "demat": "2026-07-15",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 62,
    "priceHigh": 66,
@@ -6539,15 +5909,11 @@
    "timetable": {
     "open": "2026-07-09",
     "close": "2026-07-13",
-    "allotment": "2026-07-14",
-    "refunds": "2026-07-15",
-    "demat": "2026-07-15",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 203,
    "priceHigh": 214,
@@ -6581,15 +5947,11 @@
    "timetable": {
     "open": "2026-07-08",
     "close": "2026-07-10",
-    "allotment": "2026-07-13",
-    "refunds": "2026-07-14",
-    "demat": "2026-07-14",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-15",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 398,
    "priceHigh": 419,
@@ -6623,15 +5985,11 @@
    "timetable": {
     "open": "2026-07-03",
     "close": "2026-07-07",
-    "allotment": "2026-07-08",
-    "refunds": "2026-07-09",
-    "demat": "2026-07-09",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-10",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 94,
    "priceHigh": 99,
@@ -6665,15 +6023,11 @@
    "timetable": {
     "open": "2026-07-01",
     "close": "2026-07-03",
-    "allotment": "2026-07-06",
-    "refunds": "2026-07-07",
-    "demat": "2026-07-07",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-08",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 161,
    "priceHigh": 170,
@@ -6707,15 +6061,11 @@
    "timetable": {
     "open": "2026-06-30",
     "close": "2026-07-02",
-    "allotment": "2026-07-03",
-    "refunds": "2026-07-06",
-    "demat": "2026-07-06",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-07",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 220,
    "priceHigh": 220,
@@ -6749,15 +6099,11 @@
    "timetable": {
     "open": "2026-06-30",
     "close": "2026-07-02",
-    "allotment": "2026-07-03",
-    "refunds": "2026-07-06",
-    "demat": "2026-07-06",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-07",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 150,
    "priceHigh": 158,
@@ -6791,15 +6137,11 @@
    "timetable": {
     "open": "2026-06-29",
     "close": "2026-07-01",
-    "allotment": "2026-07-02",
-    "refunds": "2026-07-03",
-    "demat": "2026-07-03",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-06",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 125,
    "priceHigh": 136,
@@ -6833,16 +6175,11 @@
    "timetable": {
     "open": "2026-06-25",
     "close": "2026-06-30",
-    "allotment": "2026-07-01",
-    "refunds": "2026-07-02",
-    "demat": "2026-07-02",
-    "listing": "2026-07-03",
-    "expected": {
-     "listing": true,
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
+    "listing": null,
+    "expected": {}
    },
    "priceLow": 94,
    "priceHigh": 99,
@@ -6871,15 +6208,11 @@
    "timetable": {
     "open": "2026-06-24",
     "close": "2026-06-29",
-    "allotment": "2026-06-30",
-    "refunds": "2026-07-01",
-    "demat": "2026-07-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 107,
    "priceHigh": 113,
@@ -6913,16 +6246,11 @@
    "timetable": {
     "open": "2026-06-24",
     "close": "2026-06-29",
-    "allotment": "2026-06-30",
-    "refunds": "2026-07-01",
-    "demat": "2026-07-01",
-    "listing": "2026-07-02",
-    "expected": {
-     "listing": true,
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
+    "listing": null,
+    "expected": {}
    },
    "priceLow": 207,
    "priceHigh": 212,
@@ -6951,15 +6279,11 @@
    "timetable": {
     "open": "2026-06-23",
     "close": "2026-06-25",
-    "allotment": "2026-06-29",
-    "refunds": "2026-06-30",
-    "demat": "2026-06-30",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 130,
    "priceHigh": 138,
@@ -6993,15 +6317,11 @@
    "timetable": {
     "open": "2026-06-23",
     "close": "2026-06-25",
-    "allotment": "2026-06-29",
-    "refunds": "2026-06-30",
-    "demat": "2026-06-30",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 51,
    "priceHigh": 53,
@@ -7035,15 +6355,11 @@
    "timetable": {
     "open": "2026-06-23",
     "close": "2026-06-25",
-    "allotment": "2026-06-29",
-    "refunds": "2026-06-30",
-    "demat": "2026-06-30",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-07-01",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 769,
    "priceHigh": 808,
@@ -7077,15 +6393,11 @@
    "timetable": {
     "open": "2026-06-19",
     "close": "2026-06-23",
-    "allotment": "2026-06-24",
-    "refunds": "2026-06-25",
-    "demat": "2026-06-25",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-06-29",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 144,
    "priceHigh": 152,
@@ -7119,15 +6431,11 @@
    "timetable": {
     "open": "2026-06-18",
     "close": "2026-06-22",
-    "allotment": "2026-06-23",
-    "refunds": "2026-06-24",
-    "demat": "2026-06-24",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-06-25",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 196,
    "priceHigh": 208,
@@ -7161,15 +6469,11 @@
    "timetable": {
     "open": "2026-06-17",
     "close": "2026-06-19",
-    "allotment": "2026-06-22",
-    "refunds": "2026-06-23",
-    "demat": "2026-06-23",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-06-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 193,
    "priceHigh": 203,
@@ -7203,15 +6507,11 @@
    "timetable": {
     "open": "2026-06-10",
     "close": "2026-06-12",
-    "allotment": "2026-06-15",
-    "refunds": "2026-06-16",
-    "demat": "2026-06-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-06-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 62,
    "priceHigh": 66,
@@ -7245,15 +6545,11 @@
    "timetable": {
     "open": "2026-06-05",
     "close": "2026-06-09",
-    "allotment": "2026-06-10",
-    "refunds": "2026-06-11",
-    "demat": "2026-06-11",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-06-12",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 110,
    "priceHigh": 116,
@@ -7287,15 +6583,11 @@
    "timetable": {
     "open": "2026-06-05",
     "close": "2026-06-09",
-    "allotment": "2026-06-10",
-    "refunds": "2026-06-11",
-    "demat": "2026-06-11",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-06-12",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 42,
    "priceHigh": 45,
@@ -7329,15 +6621,11 @@
    "timetable": {
     "open": "2026-06-03",
     "close": "2026-06-05",
-    "allotment": "2026-06-08",
-    "refunds": "2026-06-09",
-    "demat": "2026-06-09",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-06-10",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 182,
    "priceHigh": 192,
@@ -7371,15 +6659,11 @@
    "timetable": {
     "open": "2026-05-21",
     "close": "2026-05-25",
-    "allotment": "2026-05-26",
-    "refunds": "2026-05-27",
-    "demat": "2026-05-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-05-29",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 132,
    "priceHigh": 139,
@@ -7413,15 +6697,11 @@
    "timetable": {
     "open": "2026-05-21",
     "close": "2026-05-25",
-    "allotment": "2026-05-26",
-    "refunds": "2026-05-27",
-    "demat": "2026-05-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-05-29",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 326,
    "priceHigh": 343,
@@ -7455,15 +6735,11 @@
    "timetable": {
     "open": "2026-05-19",
     "close": "2026-05-21",
-    "allotment": "2026-05-22",
-    "refunds": "2026-05-25",
-    "demat": "2026-05-25",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-05-26",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 61,
    "priceHigh": 63,
@@ -7497,15 +6773,11 @@
    "timetable": {
     "open": "2026-05-18",
     "close": "2026-05-20",
-    "allotment": "2026-05-21",
-    "refunds": "2026-05-22",
-    "demat": "2026-05-22",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-05-25",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 52,
    "priceHigh": 55,
@@ -7539,15 +6811,11 @@
    "timetable": {
     "open": "2026-05-12",
     "close": "2026-05-14",
-    "allotment": "2026-05-15",
-    "refunds": "2026-05-18",
-    "demat": "2026-05-18",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-05-19",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 47,
    "priceHigh": 50,
@@ -7581,15 +6849,11 @@
    "timetable": {
     "open": "2026-05-08",
     "close": "2026-05-12",
-    "allotment": "2026-05-13",
-    "refunds": "2026-05-14",
-    "demat": "2026-05-14",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-05-15",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 174,
    "priceHigh": 183,
@@ -7623,15 +6887,11 @@
    "timetable": {
     "open": "2026-05-04",
     "close": "2026-05-06",
-    "allotment": "2026-05-07",
-    "refunds": "2026-05-08",
-    "demat": "2026-05-08",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-05-11",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 95,
    "priceHigh": 98,
@@ -7665,15 +6925,11 @@
    "timetable": {
     "open": "2026-04-30",
     "close": "2026-05-05",
-    "allotment": "2026-05-06",
-    "refunds": "2026-05-07",
-    "demat": "2026-05-07",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-05-08",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 162,
    "priceHigh": 171,
@@ -7707,15 +6963,11 @@
    "timetable": {
     "open": "2026-04-27",
     "close": "2026-04-29",
-    "allotment": "2026-04-30",
-    "refunds": "2026-05-04",
-    "demat": "2026-05-04",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-05-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 130,
    "priceHigh": 135,
@@ -7749,15 +7001,11 @@
    "timetable": {
     "open": "2026-04-23",
     "close": "2026-04-27",
-    "allotment": "2026-04-28",
-    "refunds": "2026-04-29",
-    "demat": "2026-04-29",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-04-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 163,
    "priceHigh": 172,
@@ -7791,15 +7039,11 @@
    "timetable": {
     "open": "2026-04-09",
     "close": "2026-04-13",
-    "allotment": "2026-04-15",
-    "refunds": "2026-04-16",
-    "demat": "2026-04-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-04-17",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 166,
    "priceHigh": 175,
@@ -7833,15 +7077,11 @@
    "timetable": {
     "open": "2026-03-25",
     "close": "2026-03-30",
-    "allotment": "2026-04-01",
-    "refunds": "2026-04-02",
-    "demat": "2026-04-02",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-04-07",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 528,
    "priceHigh": 555,
@@ -7875,15 +7115,11 @@
    "timetable": {
     "open": "2026-03-24",
     "close": "2026-03-27",
-    "allotment": "2026-03-30",
-    "refunds": "2026-04-01",
-    "demat": "2026-04-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-04-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 201,
    "priceHigh": 212,
@@ -7917,15 +7153,11 @@
    "timetable": {
     "open": "2026-03-24",
     "close": "2026-03-27",
-    "allotment": "2026-03-30",
-    "refunds": "2026-04-01",
-    "demat": "2026-04-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-04-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 375,
    "priceHigh": 395,
@@ -7959,15 +7191,11 @@
    "timetable": {
     "open": "2026-03-24",
     "close": "2026-03-27",
-    "allotment": "2026-03-30",
-    "refunds": "2026-04-01",
-    "demat": "2026-04-01",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-04-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 372,
    "priceHigh": 392,
@@ -8001,15 +7229,11 @@
    "timetable": {
     "open": "2026-03-20",
     "close": "2026-03-24",
-    "allotment": "2026-03-25",
-    "refunds": "2026-03-27",
-    "demat": "2026-03-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-30",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 163,
    "priceHigh": 172,
@@ -8043,15 +7267,11 @@
    "timetable": {
     "open": "2026-03-16",
     "close": "2026-03-18",
-    "allotment": "2026-03-19",
-    "refunds": "2026-03-20",
-    "demat": "2026-03-20",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-24",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 304,
    "priceHigh": 320,
@@ -8085,15 +7305,11 @@
    "timetable": {
     "open": "2026-03-11",
     "close": "2026-03-13",
-    "allotment": "2026-03-16",
-    "refunds": "2026-03-17",
-    "demat": "2026-03-17",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-18",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 104,
    "priceHigh": 110,
@@ -8127,15 +7343,11 @@
    "timetable": {
     "open": "2026-03-10",
     "close": "2026-03-17",
-    "allotment": "2026-03-18",
-    "refunds": "2026-03-19",
-    "demat": "2026-03-19",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-23",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 494,
    "priceHigh": 519,
@@ -8169,15 +7381,11 @@
    "timetable": {
     "open": "2026-03-09",
     "close": "2026-03-11",
-    "allotment": "2026-03-12",
-    "refunds": "2026-03-13",
-    "demat": "2026-03-13",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-19",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 116,
    "priceHigh": 122,
@@ -8211,15 +7419,11 @@
    "timetable": {
     "open": "2026-03-06",
     "close": "2026-03-10",
-    "allotment": "2026-03-11",
-    "refunds": "2026-03-12",
-    "demat": "2026-03-12",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-13",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 91,
    "priceHigh": 98,
@@ -8253,15 +7457,11 @@
    "timetable": {
     "open": "2026-03-04",
     "close": "2026-03-06",
-    "allotment": "2026-03-09",
-    "refunds": "2026-03-10",
-    "demat": "2026-03-10",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-11",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 1287,
    "priceHigh": 1352,
@@ -8295,15 +7495,11 @@
    "timetable": {
     "open": "2026-02-27",
     "close": "2026-03-04",
-    "allotment": "2026-03-05",
-    "refunds": "2026-03-06",
-    "demat": "2026-03-06",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-09",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 106,
    "priceHigh": 112,
@@ -8337,15 +7533,11 @@
    "timetable": {
     "open": "2026-02-26",
     "close": "2026-03-02",
-    "allotment": "2026-03-04",
-    "refunds": "2026-03-05",
-    "demat": "2026-03-05",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-06",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 71,
    "priceHigh": 72,
@@ -8379,15 +7571,11 @@
    "timetable": {
     "open": "2026-02-25",
     "close": "2026-02-27",
-    "allotment": "2026-03-02",
-    "refunds": "2026-03-04",
-    "demat": "2026-03-04",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 216,
    "priceHigh": 227,
@@ -8421,15 +7609,11 @@
    "timetable": {
     "open": "2026-02-25",
     "close": "2026-02-27",
-    "allotment": "2026-03-02",
-    "refunds": "2026-03-04",
-    "demat": "2026-03-04",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-05",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 138,
    "priceHigh": 145,
@@ -8463,15 +7647,11 @@
    "timetable": {
     "open": "2026-02-24",
     "close": "2026-02-26",
-    "allotment": "2026-02-27",
-    "refunds": "2026-03-02",
-    "demat": "2026-03-02",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-04",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 367,
    "priceHigh": 386,
@@ -8505,15 +7685,11 @@
    "timetable": {
     "open": "2026-02-23",
     "close": "2026-02-25",
-    "allotment": "2026-02-26",
-    "refunds": "2026-02-27",
-    "demat": "2026-02-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 1000,
    "priceHigh": 1053,
@@ -8547,15 +7723,11 @@
    "timetable": {
     "open": "2026-02-23",
     "close": "2026-02-25",
-    "allotment": "2026-02-26",
-    "refunds": "2026-02-27",
-    "demat": "2026-02-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 75,
    "priceHigh": 80,
@@ -8589,15 +7761,11 @@
    "timetable": {
     "open": "2026-02-23",
     "close": "2026-02-25",
-    "allotment": "2026-02-26",
-    "refunds": "2026-02-27",
-    "demat": "2026-02-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-03-02",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 95,
    "priceHigh": 104,
@@ -8631,15 +7799,11 @@
    "timetable": {
     "open": "2026-02-20",
     "close": "2026-02-24",
-    "allotment": "2026-02-25",
-    "refunds": "2026-02-26",
-    "demat": "2026-02-26",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-02-27",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 75,
    "priceHigh": 79,
@@ -8673,15 +7837,11 @@
    "timetable": {
     "open": "2026-02-20",
     "close": "2026-02-24",
-    "allotment": "2026-02-25",
-    "refunds": "2026-02-26",
-    "demat": "2026-02-26",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-02-27",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 65,
    "priceHigh": 69,
@@ -8715,15 +7875,11 @@
    "timetable": {
     "open": "2026-02-12",
     "close": "2026-02-16",
-    "allotment": "2026-02-17",
-    "refunds": "2026-02-18",
-    "demat": "2026-02-18",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-02-19",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 111,
    "priceHigh": 117,
@@ -8757,15 +7913,11 @@
    "timetable": {
     "open": "2026-02-09",
     "close": "2026-02-11",
-    "allotment": "2026-02-12",
-    "refunds": "2026-02-13",
-    "demat": "2026-02-13",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-02-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 122,
    "priceHigh": 129,
@@ -8799,15 +7951,11 @@
    "timetable": {
     "open": "2026-02-09",
     "close": "2026-02-11",
-    "allotment": "2026-02-12",
-    "refunds": "2026-02-13",
-    "demat": "2026-02-13",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-02-16",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 857,
    "priceHigh": 900,
@@ -8841,15 +7989,11 @@
    "timetable": {
     "open": "2026-02-06",
     "close": "2026-02-10",
-    "allotment": "2026-02-11",
-    "refunds": "2026-02-12",
-    "demat": "2026-02-12",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-02-13",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 102,
    "priceHigh": 108,
@@ -8883,15 +8027,11 @@
    "timetable": {
     "open": "2026-02-04",
     "close": "2026-02-06",
-    "allotment": "2026-02-09",
-    "refunds": "2026-02-10",
-    "demat": "2026-02-10",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-02-11",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 167,
    "priceHigh": 176,
@@ -8925,15 +8065,11 @@
    "timetable": {
     "open": "2026-02-04",
     "close": "2026-02-06",
-    "allotment": "2026-02-09",
-    "refunds": "2026-02-10",
-    "demat": "2026-02-10",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-02-11",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 83,
    "priceHigh": 88,
@@ -8967,16 +8103,11 @@
    "timetable": {
     "open": "2026-02-04",
     "close": "2026-02-06",
-    "allotment": "2026-02-09",
-    "refunds": "2026-02-10",
-    "demat": "2026-02-10",
-    "listing": "2026-02-11",
-    "expected": {
-     "listing": true,
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
+    "listing": null,
+    "expected": {}
    },
    "priceLow": 52,
    "priceHigh": 55,
@@ -9005,15 +8136,11 @@
    "timetable": {
     "open": "2026-01-30",
     "close": "2026-02-03",
-    "allotment": "2026-02-04",
-    "refunds": "2026-02-05",
-    "demat": "2026-02-05",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-02-06",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 155,
    "priceHigh": 163,
@@ -9047,15 +8174,11 @@
    "timetable": {
     "open": "2026-01-21",
     "close": "2026-01-23",
-    "allotment": "2026-01-27",
-    "refunds": "2026-01-28",
-    "demat": "2026-01-28",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-01-29",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 128,
    "priceHigh": 135,
@@ -9089,15 +8212,11 @@
    "timetable": {
     "open": "2026-01-20",
     "close": "2026-01-22",
-    "allotment": "2026-01-23",
-    "refunds": "2026-01-27",
-    "demat": "2026-01-27",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-01-28",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 118,
    "priceHigh": 124,
@@ -9131,15 +8250,11 @@
    "timetable": {
     "open": "2026-01-14",
     "close": "2026-01-19",
-    "allotment": "2026-01-20",
-    "refunds": "2026-01-21",
-    "demat": "2026-01-21",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-01-22",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 55,
    "priceHigh": 57,
@@ -9173,15 +8288,11 @@
    "timetable": {
     "open": "2026-01-13",
     "close": "2026-01-16",
-    "allotment": "2026-01-19",
-    "refunds": "2026-01-20",
-    "demat": "2026-01-20",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-01-21",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 343,
    "priceHigh": 361,
@@ -9215,15 +8326,11 @@
    "timetable": {
     "open": "2026-01-12",
     "close": "2026-01-14",
-    "allotment": "2026-01-16",
-    "refunds": "2026-01-19",
-    "demat": "2026-01-19",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-01-20",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 56,
    "priceHigh": 59,
@@ -9257,15 +8364,11 @@
    "timetable": {
     "open": "2026-01-09",
     "close": "2026-01-13",
-    "allotment": "2026-01-14",
-    "refunds": "2026-01-16",
-    "demat": "2026-01-16",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-01-19",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 21,
    "priceHigh": 23,
@@ -9299,15 +8402,11 @@
    "timetable": {
     "open": "2026-01-07",
     "close": "2026-01-09",
-    "allotment": "2026-01-12",
-    "refunds": "2026-01-13",
-    "demat": "2026-01-13",
+    "allotment": null,
+    "refunds": null,
+    "demat": null,
     "listing": "2026-01-14",
-    "expected": {
-     "demat": true,
-     "refunds": true,
-     "allotment": true
-    }
+    "expected": {}
    },
    "priceLow": 41,
    "priceHigh": 41,
