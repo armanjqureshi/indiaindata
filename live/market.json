@@ -145,29 +145,29 @@
   },
   "dii-net": {
    "label": "DII net (cash market)",
-   "value": 2479.38,
-   "prev": -2094.09,
-   "change": 4573.47,
-   "changePct": -218.4,
-   "asOf": "2026-12-30",
+   "value": 1282.5,
+   "prev": 2479.38,
+   "change": -1196.88,
+   "changePct": -48.27,
+   "asOf": "2026-12-31",
    "unit": "₹ cr",
    "source": "NSE provisional FII/DII trading data (NSE, BSE and MSEI combined)",
    "sourceUrl": "https://www.nseindia.com/reports/fii-dii",
-   "note": "Buy ₹43576.54 cr, sell ₹41097.16 cr",
-   "updatedAt": "2026-12-30T13:40:43.624Z"
+   "note": "Buy ₹14878.33 cr, sell ₹13595.83 cr",
+   "updatedAt": "2026-12-31T20:39:37.639Z"
   },
   "fii-net": {
    "label": "FII/FPI net (cash market)",
-   "value": -369.08,
-   "prev": 4731.02,
-   "change": -5100.1,
-   "changePct": -107.8,
-   "asOf": "2026-12-30",
+   "value": 1492.62,
+   "prev": -369.08,
+   "change": 1861.7,
+   "changePct": -504.42,
+   "asOf": "2026-12-31",
    "unit": "₹ cr",
    "source": "NSE provisional FII/DII trading data (NSE, BSE and MSEI combined)",
    "sourceUrl": "https://www.nseindia.com/reports/fii-dii",
-   "note": "Buy ₹13379.39 cr, sell ₹13748.47 cr",
-   "updatedAt": "2026-12-30T13:40:43.624Z"
+   "note": "Buy ₹8812.41 cr, sell ₹7319.79 cr",
+   "updatedAt": "2026-12-31T20:39:37.646Z"
   },
   "brent-spot": {
    "label": "Brent crude spot (FOB)",
@@ -8757,6 +8757,10 @@
    [
     "2026-12-30",
     2479.38
+   ],
+   [
+    "2026-12-31",
+    1282.5
    ]
   ],
   "fii-net": [
@@ -8951,6 +8955,10 @@
    [
     "2026-12-30",
     -369.08
+   ],
+   [
+    "2026-12-31",
+    1492.62
    ]
   ],
   "brent-spot": [
@@ -10236,6 +10244,6 @@
    ]
   ]
  },
- "updatedAt": "2026-12-31T13:40:58.515Z",
+ "updatedAt": "2026-12-31T20:39:52.419Z",
  "session": "2026-12-31"
 }
