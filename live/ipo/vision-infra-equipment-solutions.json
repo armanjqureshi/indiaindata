@@ -1,0 +1,20 @@
+{
+ "subscription": null,
+ "lotSize": null,
+ "faceValue": null,
+ "issueType": null,
+ "issueSizeText": null,
+ "issueSize": null,
+ "employeeDiscount": null,
+ "retailMax": null,
+ "leadManagers": [],
+ "registrar": null,
+ "registrarContact": null,
+ "marketTimings": null,
+ "documents": {},
+ "fetchedAt": "2027-01-01T00:36:24.267Z",
+ "slug": "vision-infra-equipment-solutions",
+ "symbol": "1140VIES30",
+ "board": "sme",
+ "name": "Vision Infra Equipment Solutions Limited"
+}
